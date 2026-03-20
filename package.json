@@ -25,6 +25,9 @@
   },
   "scripts": {
     "dev": "remotion studio",
+    "dev:log": "powershell -ExecutionPolicy Bypass -File scripts/dev-with-log.ps1",
+    "dev:status": "powershell -ExecutionPolicy Bypass -File scripts/dev-status.ps1",
+    "dev:stop": "powershell -ExecutionPolicy Bypass -File scripts/dev-stop.ps1",
     "build": "remotion bundle",
     "upgrade": "remotion upgrade",
     "lint": "eslint src && tsc"

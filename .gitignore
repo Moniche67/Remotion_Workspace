@@ -2,6 +2,15 @@ node_modules
 dist
 .DS_Store
 .env
+.agents/
+.codex/
+.cursor/
+public/
 
 # Ignore the output video from Git but not videos you import into src/.
 out
+
+build
+logs/
+tmp-remotion-dev.out.log
+tmp-remotion-dev.err.log

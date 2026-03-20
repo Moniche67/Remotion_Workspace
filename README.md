@@ -1,37 +1,94 @@
-# Remotion video
+# Remotion Workspace
 
-<p align="center">
-  <a href="https://github.com/remotion-dev/logo">
-    <picture>
-      <source media="(prefers-color-scheme: dark)" srcset="https://github.com/remotion-dev/logo/raw/main/animated-logo-banner-dark.apng">
-      <img alt="Animated Remotion Logo" src="https://github.com/remotion-dev/logo/raw/main/animated-logo-banner-light.gif">
-    </picture>
-  </a>
-</p>
-
-Welcome to your Remotion project!
+English close-reading video project built with Remotion.
 
 ## Commands
 
-**Install Dependencies**
+**Install dependencies**
 
 ```console
 npm i
 ```
 
-**Start Preview**
+**Start preview**
 
 ```console
 npm run dev
 ```
 
+**Start preview with logs**
+
+```console
+npm run dev:log
+```
+
+**Check preview status**
+
+```console
+npm run dev:status
+```
+
+**Stop preview**
+
+```console
+npm run dev:stop
+```
+
+This writes startup logs and status to:
+
+```console
+logs/remotion/studio-status.json
+logs/remotion/studio-out.log
+logs/remotion/studio-err.log
+```
+
+**Lint**
+
+```console
+npm run lint
+```
+
 **Render video**
 
 ```console
-npx remotion render
+npx remotion render src/index.ts CloseReadingVideo out/HPS01Chapter1_01.mp4 --codec=h264
 ```
 
-**Upgrade Remotion**
+## Assets
+
+`public/` is ignored by Git in this repository. Before running preview or rendering, prepare the required runtime assets locally under [`public/`](./public).
+
+Current project assets expected by the code include:
+
+- `paper-bg.png`
+- `intro-cover3.png`
+- `witch-sticker.png`
+- `HPS01Chapter1_01-speech.mp3`
+
+Optional or legacy assets that may also exist in local workflows:
+
+- `intro-cover.png`
+- `cover.jpg`
+- `HPS01Chapter1_01.mp3`
+
+If these files are missing, Remotion preview/render will fail with missing static asset errors.
+
+## Output
+
+Default social master export target:
+
+- `1080 x 1920`
+- `30 fps`
+- `MP4`
+- `H.264`
+
+Primary output path used in this project:
+
+```console
+out/HPS01Chapter1_01.mp4
+```
+
+## Upgrade Remotion
 
 ```console
 npx remotion upgrade
@@ -40,15 +97,3 @@ npx remotion upgrade
 ## Docs
 
 Get started with Remotion by reading the [fundamentals page](https://www.remotion.dev/docs/the-fundamentals).
-
-## Help
-
-We provide help on our [Discord server](https://discord.gg/6VzzNDwUwV).
-
-## Issues
-
-Found an issue with Remotion? [File an issue here](https://github.com/remotion-dev/remotion/issues/new).
-
-## License
-
-Note that for some entities a company license is needed. [Read the terms here](https://github.com/remotion-dev/remotion/blob/main/LICENSE.md).
