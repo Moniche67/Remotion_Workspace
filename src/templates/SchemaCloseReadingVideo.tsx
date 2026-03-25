@@ -22,6 +22,15 @@ import type {
 
 import '../index.css';
 
+type BackgroundMode = 'paper' | 'poster' | 'solid';
+
+const ACTIVE_BACKGROUND_MODE: BackgroundMode = 'poster';
+
+const BACKGROUND_ASSETS = {
+  paper: 'paper-bg.png',
+  poster: 'hp-collage-poster-7.png',
+} as const;
+
 interface SchemaNote {
   id: string;
   type: string;
@@ -230,29 +239,39 @@ const ReadingCanvas: React.FC<{
   subtitle,
   opacity,
 }) => {
+  const backgroundMode = ACTIVE_BACKGROUND_MODE as BackgroundMode;
+  const backgroundImage =
+    backgroundMode === 'paper'
+      ? BACKGROUND_ASSETS.paper
+      : backgroundMode === 'poster'
+        ? BACKGROUND_ASSETS.poster
+        : null;
+
   return (
     <AbsoluteFill style={{opacity}}>
       <AbsoluteFill
         style={{
           width: '100%',
           height: '100%',
-          backgroundColor: '#F0F2ED',
+          backgroundColor: backgroundMode === 'solid' ? '#F0F2ED' : 'transparent',
           boxSizing: 'border-box',
           overflow: 'hidden',
         }}
       >
-        <Img
-          src={staticFile('paper-bg.png')}
-          style={{
-            position: 'absolute',
-            inset: 0,
-            width: '100%',
-            height: '100%',
-            objectFit: 'cover',
-            opacity: 0.2,
-            mixBlendMode: 'multiply',
-          }}
-        />
+        {backgroundImage ? (
+          <Img
+            src={staticFile(backgroundImage)}
+            style={{
+              position: 'absolute',
+              inset: 0,
+              width: '100%',
+              height: '100%',
+              objectFit: 'cover',
+              opacity: backgroundMode === 'paper' ? 0.2 : 1,
+              mixBlendMode: backgroundMode === 'paper' ? 'multiply' : 'normal',
+            }}
+          />
+        ) : null}
         <AbsoluteFill
           style={{
             background:
