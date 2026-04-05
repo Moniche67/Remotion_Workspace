@@ -1,0 +1,2965 @@
+{
+  "version": "1.1",
+  "id": "hps01_ch01_08",
+  "meta": {
+    "series": "Harry Potter Close Reading",
+    "sourceName": "HPS01Chapter1_08",
+    "sourceTimelineFile": "HPS01Chapter1_08.srt",
+    "sourceAudioFile": "HPS01Chapter1_08.wav",
+    "chapter": 1,
+    "episode": 8,
+    "chapterTitle": "Chapter 1",
+    "generatedFrom": "tag-based schema-v1.1 conversion from SRT + marked Markdown; segment types and noteId assignments are derived from interleaved Markdown tags."
+  },
+  "text": "But on the edge of town, drills were driven out of his mind by something else. As he sat in the usual morning traffic jam, he couldn’t help noticing that there seemed to be a lot of strangely dressed people about. People in cloaks. Mr. Dursley couldn’t bear people who dressed in funny clothes — the getups you saw on young people! He supposed this was some stupid new fashion. He drummed his fingers on the steering wheel and his eyes fell on a huddle of these weirdos standing quite close by. They were whispering excitedly together. Mr. Dursley was enraged to see that a couple of them weren’t young at all; why, that man had to be older than he was, and wearing an emerald-green cloak! The nerve of him! But then it struck Mr. Dursley that this was probably some silly stunt — these people were obviously collecting for something … yes, that would be it. The traffic moved on and a few minutes later, Mr. Dursley arrived in the Grunnings parking lot, his mind back on drills.",
+  "sentences": [
+    {
+      "id": "s001",
+      "range": [
+        0,
+        15
+      ],
+      "text": "But on the edge of town, drills were driven out of his mind by something else."
+    },
+    {
+      "id": "s002",
+      "range": [
+        16,
+        40
+      ],
+      "text": "As he sat in the usual morning traffic jam, he couldn’t help noticing that there seemed to be a lot of strangely dressed people about."
+    },
+    {
+      "id": "s003",
+      "range": [
+        41,
+        43
+      ],
+      "text": "People in cloaks."
+    },
+    {
+      "id": "s004",
+      "range": [
+        44,
+        61
+      ],
+      "text": "Mr. Dursley couldn’t bear people who dressed in funny clothes — the getups you saw on young people!"
+    },
+    {
+      "id": "s005",
+      "range": [
+        62,
+        69
+      ],
+      "text": "He supposed this was some stupid new fashion."
+    },
+    {
+      "id": "s006",
+      "range": [
+        70,
+        91
+      ],
+      "text": "He drummed his fingers on the steering wheel and his eyes fell on a huddle of these weirdos standing quite close by."
+    },
+    {
+      "id": "s007",
+      "range": [
+        92,
+        96
+      ],
+      "text": "They were whispering excitedly together."
+    },
+    {
+      "id": "s008",
+      "range": [
+        97,
+        126
+      ],
+      "text": "Mr. Dursley was enraged to see that a couple of them weren’t young at all; why, that man had to be older than he was, and wearing an emerald-green cloak!"
+    },
+    {
+      "id": "s009",
+      "range": [
+        127,
+        130
+      ],
+      "text": "The nerve of him!"
+    },
+    {
+      "id": "s010",
+      "range": [
+        131,
+        157
+      ],
+      "text": "But then it struck Mr. Dursley that this was probably some silly stunt — these people were obviously collecting for something … yes, that would be it."
+    },
+    {
+      "id": "s011",
+      "range": [
+        158,
+        179
+      ],
+      "text": "The traffic moved on and a few minutes later, Mr. Dursley arrived in the Grunnings parking lot, his mind back on drills."
+    }
+  ],
+  "words": [
+    {
+      "text": "But",
+      "phonetic": "/bət/"
+    },
+    {
+      "text": "on",
+      "phonetic": "/ɔn/"
+    },
+    {
+      "text": "the",
+      "phonetic": "/ðə/"
+    },
+    {
+      "text": "edge",
+      "phonetic": "/ɛʤ/"
+    },
+    {
+      "text": "of",
+      "phonetic": "/əv/"
+    },
+    {
+      "text": "town,",
+      "phonetic": "/taʊn/"
+    },
+    {
+      "text": "drills",
+      "phonetic": "/drɪlz/"
+    },
+    {
+      "text": "were",
+      "phonetic": "/wər/"
+    },
+    {
+      "text": "driven",
+      "phonetic": "/ˈdrɪvən/"
+    },
+    {
+      "text": "out",
+      "phonetic": "/aʊt/"
+    },
+    {
+      "text": "of",
+      "phonetic": "/əv/"
+    },
+    {
+      "text": "his",
+      "phonetic": "/hɪz/"
+    },
+    {
+      "text": "mind",
+      "phonetic": "/maɪnd/"
+    },
+    {
+      "text": "by",
+      "phonetic": "/baɪ/"
+    },
+    {
+      "text": "something",
+      "phonetic": "/ˈsəmθɪŋ/"
+    },
+    {
+      "text": "else.",
+      "phonetic": "/ɛls/"
+    },
+    {
+      "text": "As",
+      "phonetic": "/ɛz/"
+    },
+    {
+      "text": "he",
+      "phonetic": "/hi/"
+    },
+    {
+      "text": "sat",
+      "phonetic": "/sæt/"
+    },
+    {
+      "text": "in",
+      "phonetic": "/ɪn/"
+    },
+    {
+      "text": "the",
+      "phonetic": "/ðə/"
+    },
+    {
+      "text": "usual",
+      "phonetic": "/ˈjuʒəwəl/"
+    },
+    {
+      "text": "morning",
+      "phonetic": "/ˈmɔrnɪŋ/"
+    },
+    {
+      "text": "traffic",
+      "phonetic": "/ˈtræfɪk/"
+    },
+    {
+      "text": "jam,",
+      "phonetic": "/ʤæm/"
+    },
+    {
+      "text": "he",
+      "phonetic": "/hi/"
+    },
+    {
+      "text": "couldn’t",
+      "phonetic": ""
+    },
+    {
+      "text": "help",
+      "phonetic": "/hɛlp/"
+    },
+    {
+      "text": "noticing",
+      "phonetic": "/ˈnoʊtɪsɪŋ/"
+    },
+    {
+      "text": "that",
+      "phonetic": "/ðət/"
+    },
+    {
+      "text": "there",
+      "phonetic": "/ðɛr/"
+    },
+    {
+      "text": "seemed",
+      "phonetic": "/simd/"
+    },
+    {
+      "text": "to",
+      "phonetic": "/tɪ/"
+    },
+    {
+      "text": "be",
+      "phonetic": "/bi/"
+    },
+    {
+      "text": "a",
+      "phonetic": "/ə/"
+    },
+    {
+      "text": "lot",
+      "phonetic": "/lɔt/"
+    },
+    {
+      "text": "of",
+      "phonetic": "/əv/"
+    },
+    {
+      "text": "strangely",
+      "phonetic": "/ˈstreɪnʤli/"
+    },
+    {
+      "text": "dressed",
+      "phonetic": "/drɛst/"
+    },
+    {
+      "text": "people",
+      "phonetic": "/ˈpipəl/"
+    },
+    {
+      "text": "about.",
+      "phonetic": "/əˈbaʊt/"
+    },
+    {
+      "text": "People",
+      "phonetic": "/ˈpipəl/"
+    },
+    {
+      "text": "in",
+      "phonetic": "/ɪn/"
+    },
+    {
+      "text": "cloaks.",
+      "phonetic": ""
+    },
+    {
+      "text": "Mr.",
+      "phonetic": "/ˈmɪstər/"
+    },
+    {
+      "text": "Dursley",
+      "phonetic": ""
+    },
+    {
+      "text": "couldn’t",
+      "phonetic": ""
+    },
+    {
+      "text": "bear",
+      "phonetic": "/bɛr/"
+    },
+    {
+      "text": "people",
+      "phonetic": "/ˈpipəl/"
+    },
+    {
+      "text": "who",
+      "phonetic": "/hu/"
+    },
+    {
+      "text": "dressed",
+      "phonetic": "/drɛst/"
+    },
+    {
+      "text": "in",
+      "phonetic": "/ɪn/"
+    },
+    {
+      "text": "funny",
+      "phonetic": "/ˈfəni/"
+    },
+    {
+      "text": "clothes",
+      "phonetic": "/kloʊðz/"
+    },
+    {
+      "text": "—",
+      "phonetic": ""
+    },
+    {
+      "text": "the",
+      "phonetic": "/ðə/"
+    },
+    {
+      "text": "getups",
+      "phonetic": ""
+    },
+    {
+      "text": "you",
+      "phonetic": "/ju/"
+    },
+    {
+      "text": "saw",
+      "phonetic": "/sɔ/"
+    },
+    {
+      "text": "on",
+      "phonetic": "/ɔn/"
+    },
+    {
+      "text": "young",
+      "phonetic": "/jəŋ/"
+    },
+    {
+      "text": "people!",
+      "phonetic": "/ˈpipəl/"
+    },
+    {
+      "text": "He",
+      "phonetic": "/hi/"
+    },
+    {
+      "text": "supposed",
+      "phonetic": "/səˈpoʊzd/"
+    },
+    {
+      "text": "this",
+      "phonetic": "/ðɪs/"
+    },
+    {
+      "text": "was",
+      "phonetic": "/wɑz/"
+    },
+    {
+      "text": "some",
+      "phonetic": "/səm/"
+    },
+    {
+      "text": "stupid",
+      "phonetic": "/ˈstupɪd/"
+    },
+    {
+      "text": "new",
+      "phonetic": "/nu/"
+    },
+    {
+      "text": "fashion.",
+      "phonetic": "/ˈfæʃən/"
+    },
+    {
+      "text": "He",
+      "phonetic": "/hi/"
+    },
+    {
+      "text": "drummed",
+      "phonetic": "/drəmd/"
+    },
+    {
+      "text": "his",
+      "phonetic": "/hɪz/"
+    },
+    {
+      "text": "fingers",
+      "phonetic": "/ˈfɪŋgərz/"
+    },
+    {
+      "text": "on",
+      "phonetic": "/ɔn/"
+    },
+    {
+      "text": "the",
+      "phonetic": "/ðə/"
+    },
+    {
+      "text": "steering",
+      "phonetic": "/ˈstɪrɪŋ/"
+    },
+    {
+      "text": "wheel",
+      "phonetic": "/wil/"
+    },
+    {
+      "text": "and",
+      "phonetic": "/ənd/"
+    },
+    {
+      "text": "his",
+      "phonetic": "/hɪz/"
+    },
+    {
+      "text": "eyes",
+      "phonetic": "/aɪz/"
+    },
+    {
+      "text": "fell",
+      "phonetic": "/fɛl/"
+    },
+    {
+      "text": "on",
+      "phonetic": "/ɔn/"
+    },
+    {
+      "text": "a",
+      "phonetic": "/ə/"
+    },
+    {
+      "text": "huddle",
+      "phonetic": "/ˈhədəl/"
+    },
+    {
+      "text": "of",
+      "phonetic": "/əv/"
+    },
+    {
+      "text": "these",
+      "phonetic": "/ðiz/"
+    },
+    {
+      "text": "weirdos",
+      "phonetic": "/ˈwɪrdoʊz/"
+    },
+    {
+      "text": "standing",
+      "phonetic": "/ˈstændɪŋ/"
+    },
+    {
+      "text": "quite",
+      "phonetic": "/kwaɪt/"
+    },
+    {
+      "text": "close",
+      "phonetic": "/kloʊz/"
+    },
+    {
+      "text": "by.",
+      "phonetic": "/baɪ/"
+    },
+    {
+      "text": "They",
+      "phonetic": "/ðeɪ/"
+    },
+    {
+      "text": "were",
+      "phonetic": "/wər/"
+    },
+    {
+      "text": "whispering",
+      "phonetic": "/ˈwɪspərɪŋ/"
+    },
+    {
+      "text": "excitedly",
+      "phonetic": "/ɪkˈsaɪtədli/"
+    },
+    {
+      "text": "together.",
+      "phonetic": "/təˈgɛðər/"
+    },
+    {
+      "text": "Mr.",
+      "phonetic": "/ˈmɪstər/"
+    },
+    {
+      "text": "Dursley",
+      "phonetic": ""
+    },
+    {
+      "text": "was",
+      "phonetic": "/wɑz/"
+    },
+    {
+      "text": "enraged",
+      "phonetic": "/ɪnˈreɪʤd/"
+    },
+    {
+      "text": "to",
+      "phonetic": "/tɪ/"
+    },
+    {
+      "text": "see",
+      "phonetic": "/si/"
+    },
+    {
+      "text": "that",
+      "phonetic": "/ðət/"
+    },
+    {
+      "text": "a",
+      "phonetic": "/ə/"
+    },
+    {
+      "text": "couple",
+      "phonetic": "/ˈkəpəl/"
+    },
+    {
+      "text": "of",
+      "phonetic": "/əv/"
+    },
+    {
+      "text": "them",
+      "phonetic": "/ðɛm/"
+    },
+    {
+      "text": "weren’t",
+      "phonetic": ""
+    },
+    {
+      "text": "young",
+      "phonetic": "/jəŋ/"
+    },
+    {
+      "text": "at",
+      "phonetic": "/æt/"
+    },
+    {
+      "text": "all;",
+      "phonetic": "/ɔl/"
+    },
+    {
+      "text": "why,",
+      "phonetic": "/waɪ/"
+    },
+    {
+      "text": "that",
+      "phonetic": "/ðət/"
+    },
+    {
+      "text": "man",
+      "phonetic": "/mæn/"
+    },
+    {
+      "text": "had",
+      "phonetic": "/hæd/"
+    },
+    {
+      "text": "to",
+      "phonetic": "/tɪ/"
+    },
+    {
+      "text": "be",
+      "phonetic": "/bi/"
+    },
+    {
+      "text": "older",
+      "phonetic": "/ˈoʊldər/"
+    },
+    {
+      "text": "than",
+      "phonetic": "/ðən/"
+    },
+    {
+      "text": "he",
+      "phonetic": "/hi/"
+    },
+    {
+      "text": "was,",
+      "phonetic": "/wɑz/"
+    },
+    {
+      "text": "and",
+      "phonetic": "/ənd/"
+    },
+    {
+      "text": "wearing",
+      "phonetic": "/ˈwɛrɪŋ/"
+    },
+    {
+      "text": "an",
+      "phonetic": "/ən/"
+    },
+    {
+      "text": "emerald-green",
+      "phonetic": ""
+    },
+    {
+      "text": "cloak!",
+      "phonetic": "/kloʊk/"
+    },
+    {
+      "text": "The",
+      "phonetic": "/ðə/"
+    },
+    {
+      "text": "nerve",
+      "phonetic": "/nərv/"
+    },
+    {
+      "text": "of",
+      "phonetic": "/əv/"
+    },
+    {
+      "text": "him!",
+      "phonetic": "/ɪm/"
+    },
+    {
+      "text": "But",
+      "phonetic": "/bət/"
+    },
+    {
+      "text": "then",
+      "phonetic": "/ðɛn/"
+    },
+    {
+      "text": "it",
+      "phonetic": "/ɪt/"
+    },
+    {
+      "text": "struck",
+      "phonetic": "/strək/"
+    },
+    {
+      "text": "Mr.",
+      "phonetic": "/ˈmɪstər/"
+    },
+    {
+      "text": "Dursley",
+      "phonetic": ""
+    },
+    {
+      "text": "that",
+      "phonetic": "/ðət/"
+    },
+    {
+      "text": "this",
+      "phonetic": "/ðɪs/"
+    },
+    {
+      "text": "was",
+      "phonetic": "/wɑz/"
+    },
+    {
+      "text": "probably",
+      "phonetic": "/ˈprɑbəˌbli/"
+    },
+    {
+      "text": "some",
+      "phonetic": "/səm/"
+    },
+    {
+      "text": "silly",
+      "phonetic": "/ˈsɪli/"
+    },
+    {
+      "text": "stunt",
+      "phonetic": "/stənt/"
+    },
+    {
+      "text": "—",
+      "phonetic": ""
+    },
+    {
+      "text": "these",
+      "phonetic": "/ðiz/"
+    },
+    {
+      "text": "people",
+      "phonetic": "/ˈpipəl/"
+    },
+    {
+      "text": "were",
+      "phonetic": "/wər/"
+    },
+    {
+      "text": "obviously",
+      "phonetic": "/ˈɑbviəsli/"
+    },
+    {
+      "text": "collecting",
+      "phonetic": "/kəˈlɛktɪŋ/"
+    },
+    {
+      "text": "for",
+      "phonetic": "/fər/"
+    },
+    {
+      "text": "something",
+      "phonetic": "/ˈsəmθɪŋ/"
+    },
+    {
+      "text": "…",
+      "phonetic": ""
+    },
+    {
+      "text": "yes,",
+      "phonetic": "/jɛs/"
+    },
+    {
+      "text": "that",
+      "phonetic": "/ðət/"
+    },
+    {
+      "text": "would",
+      "phonetic": "/wʊd/"
+    },
+    {
+      "text": "be",
+      "phonetic": "/bi/"
+    },
+    {
+      "text": "it.",
+      "phonetic": "/ɪt/"
+    },
+    {
+      "text": "The",
+      "phonetic": "/ðə/"
+    },
+    {
+      "text": "traffic",
+      "phonetic": "/ˈtræfɪk/"
+    },
+    {
+      "text": "moved",
+      "phonetic": "/muvd/"
+    },
+    {
+      "text": "on",
+      "phonetic": "/ɔn/"
+    },
+    {
+      "text": "and",
+      "phonetic": "/ənd/"
+    },
+    {
+      "text": "a",
+      "phonetic": "/ə/"
+    },
+    {
+      "text": "few",
+      "phonetic": "/fju/"
+    },
+    {
+      "text": "minutes",
+      "phonetic": "/ˈmɪnəts/"
+    },
+    {
+      "text": "later,",
+      "phonetic": "/ˈleɪtər/"
+    },
+    {
+      "text": "Mr.",
+      "phonetic": "/ˈmɪstər/"
+    },
+    {
+      "text": "Dursley",
+      "phonetic": ""
+    },
+    {
+      "text": "arrived",
+      "phonetic": "/əraɪvd/"
+    },
+    {
+      "text": "in",
+      "phonetic": "/ɪn/"
+    },
+    {
+      "text": "the",
+      "phonetic": "/ðə/"
+    },
+    {
+      "text": "Grunnings",
+      "phonetic": ""
+    },
+    {
+      "text": "parking",
+      "phonetic": "/ˈpɑrkɪŋ/"
+    },
+    {
+      "text": "lot,",
+      "phonetic": "/lɔt/"
+    },
+    {
+      "text": "his",
+      "phonetic": "/hɪz/"
+    },
+    {
+      "text": "mind",
+      "phonetic": "/maɪnd/"
+    },
+    {
+      "text": "back",
+      "phonetic": "/bæk/"
+    },
+    {
+      "text": "on",
+      "phonetic": "/ɔn/"
+    },
+    {
+      "text": "drills.",
+      "phonetic": "/drɪlz/"
+    }
+  ],
+  "notes": [
+    {
+      "id": "n001",
+      "type": "PHRASE",
+      "title": "on the edge of town",
+      "description": "固定短语，意思是“在城镇边缘、城郊地带”，交代场景位置。",
+      "focusIndices": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ]
+    },
+    {
+      "id": "n002",
+      "type": "PHRASE",
+      "title": "drills were driven out of his mind",
+      "description": "这是被动语态，也就是他被别的事吸引，彻底把钻头生意抛到了脑后；drive sth out of one's mind是核心短语，意为“把某事从脑海中赶走、不再想某事”。",
+      "focusIndices": [
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12
+      ]
+    },
+    {
+      "id": "n003",
+      "type": "TRANSLATION",
+      "title": "句子翻译",
+      "description": "整句意思是说：可到了城郊，另一件事彻底让他把钻头生意抛到了脑后。",
+      "focusIndices": []
+    },
+    {
+      "id": "n004",
+      "type": "GRAMMAR",
+      "title": "As",
+      "description": "引导时间状语从句，意为“当……的时候”。",
+      "focusIndices": [
+        16
+      ],
+      "blocks": []
+    },
+    {
+      "id": "n005",
+      "type": "PHRASE",
+      "title": "usual morning traffic jam",
+      "description": "固定表达，指“早高峰常见的交通堵塞”，贴合日常通勤场景。 再给大家补充几个日常通勤说堵车的地道高频口语： morning rush hour traffic（早高峰车流/早高峰堵车，最常用）",
+      "focusIndices": [
+        21,
+        22,
+        23,
+        24
+      ]
+    },
+    {
+      "id": "n006",
+      "type": "PHRASE",
+      "title": "couldn’t help doing sth",
+      "description": "高频固定句型，意思是“忍不住做某事、情不自禁做某事”。",
+      "focusIndices": []
+    },
+    {
+      "id": "n007",
+      "type": "PHRASE",
+      "title": "strangely dressed people",
+      "description": "副词strangely修饰形容词dressed，构成复合形容词，意为“穿着怪异的人”；about此处是副词，表“到处、四周”。",
+      "focusIndices": [
+        37,
+        38,
+        39
+      ]
+    },
+    {
+      "id": "n008",
+      "type": "TRANSLATION",
+      "title": "句子翻译",
+      "description": "整句意思是说：他像往常一样堵在早高峰车流里，忍不住注意到四周到处都是穿着怪异的人。",
+      "focusIndices": []
+    },
+    {
+      "id": "n009",
+      "type": "GRAMMAR",
+      "title": "Untitled Note",
+      "description": "这是省略句，完整句式是There are people in cloaks，用来单独强调、突出画面；**cloaks** 是名词，意为“斗篷、披风”，是魔法世界人物的典型装扮。",
+      "focusIndices": [],
+      "blocks": []
+    },
+    {
+      "id": "n010",
+      "type": "TRANSLATION",
+      "title": "句子翻译",
+      "description": "整句意思是说：这些人都披着斗篷。",
+      "focusIndices": []
+    },
+    {
+      "id": "n011",
+      "type": "PHRASE",
+      "title": "couldn’t bear",
+      "description": "bear此处意为“忍受、容忍”，couldn't bear sb就是“无法忍受某人”，前面讲过，这里就不赘述了。",
+      "focusIndices": [
+        46,
+        47
+      ]
+    },
+    {
+      "id": "n012",
+      "type": "PHRASE",
+      "title": "who dressed in funny clothes",
+      "description": "定语从句，修饰people，指“穿着滑稽衣服的人”。",
+      "focusIndices": [
+        49,
+        50,
+        51,
+        52,
+        53
+      ]
+    },
+    {
+      "id": "n013",
+      "type": "PHRASE",
+      "title": "getups",
+      "description": "**可数名词**，单数形式是**getup**，属于非常口语化的表达。它多指刻意扮出来的造型，专门用来形容夸张、怪异、花哨甚至不合时宜的装束/打扮/行头，带点吐槽、嫌弃的语气，不是普通的穿搭。 近义表达有outfit、costume，但getup的贬义吐槽感更强。 举个例子：Look at her strange getup for the party!（瞧瞧她为派对穿的那身怪异行头！） 整段里就是吐槽年轻人那种花里胡哨、不符合常规的打扮，强化德思礼先生的刻板和反感。",
+      "focusIndices": [
+        56
+      ]
+    },
+    {
+      "id": "n014",
+      "type": "TRANSLATION",
+      "title": "句子翻译",
+      "description": "整句意思是说：德思礼先生最受不了穿得怪里怪气的人——就是年轻人那种花里胡哨的打扮！",
+      "focusIndices": []
+    },
+    {
+      "id": "n015",
+      "type": "PHRASE",
+      "title": "supposed",
+      "description": "动词原形suppose，意为“认为、猜想、觉得”，口语常用。",
+      "focusIndices": [
+        63
+      ]
+    },
+    {
+      "id": "n016",
+      "type": "PHRASE",
+      "title": "stupid new fashion",
+      "description": "stupid此处带贬义，意为“荒唐的、无聊的”，fashion指“时尚、潮流”，体现他对这种装扮的不屑。",
+      "focusIndices": [
+        67,
+        68,
+        69
+      ]
+    },
+    {
+      "id": "n017",
+      "type": "TRANSLATION",
+      "title": "句子翻译",
+      "description": "整句意思是说：他心想，这估计是什么无聊的新潮时尚。",
+      "focusIndices": []
+    },
+    {
+      "id": "n018",
+      "type": "PHRASE",
+      "title": "drummed his fingers on sth",
+      "description": "固定短语，意为“用手指在……上轻轻敲打、叩击”，常用来表达不耐烦、烦躁的情绪。",
+      "focusIndices": [
+        71,
+        72,
+        73,
+        74,
+        75
+      ]
+    },
+    {
+      "id": "n019",
+      "type": "PHRASE",
+      "title": "steering wheel",
+      "description": "固定表达，指“（汽车）方向盘”，通勤场景高频词。",
+      "focusIndices": [
+        76,
+        77
+      ]
+    },
+    {
+      "id": "n020",
+      "type": "PHRASE",
+      "title": "fell on",
+      "description": "固定短语，意为“落在、目光投向”。",
+      "focusIndices": [
+        81,
+        82
+      ]
+    },
+    {
+      "id": "n021",
+      "type": "PHRASE",
+      "title": "a huddle of",
+      "description": "意为“一群、一伙（挤在一起的人）”，weirdos是口语贬义名词，指“怪人、异类”。",
+      "focusIndices": [
+        83,
+        84,
+        85
+      ]
+    },
+    {
+      "id": "n022",
+      "type": "TRANSLATION",
+      "title": "句子翻译",
+      "description": "整句意思是说：他用手指不耐烦地敲着方向盘，目光落在不远处挤在一起的这群怪人身上。",
+      "focusIndices": []
+    },
+    {
+      "id": "n023",
+      "type": "PHRASE",
+      "title": "whispering",
+      "description": "动词原形whisper，意为“低声说、窃窃私语”；excitedly修饰动作，表“兴奋地交头接耳”。",
+      "focusIndices": [
+        94
+      ]
+    },
+    {
+      "id": "n024",
+      "type": "TRANSLATION",
+      "title": "句子翻译",
+      "description": "整句意思是说：他们凑在一起，兴奋地低声嘀咕着。",
+      "focusIndices": []
+    },
+    {
+      "id": "n025",
+      "type": "PHRASE",
+      "title": "enraged",
+      "description": "形容词，也可作动词过去式/过去分词；词根是rage（名词，意为“暴怒、狂怒”），加-en后缀变成动词enrage（使暴怒、激怒），再加-d变成形容词enraged，专门形容人**怒不可遏、勃然大怒、怒火中烧**的状态。 语气对比：日常用angry（生气的，通用），mad（气愤的，口语），furious（暴怒的），而enraged语气极强，侧重“被某事彻底激怒、难以克制的愤怒”，精准体现德思礼先生看到老人穿斗篷时的反感与怒火。 常用搭配：be enraged at/by sth（因某事暴怒）；be enraged to do sth（做某事时怒火中烧） 举个例子：He was enraged by the rude words.（他被这些粗话激怒了）",
+      "focusIndices": [
+        100
+      ]
+    },
+    {
+      "id": "n026",
+      "type": "PHRASE",
+      "title": "a couple of",
+      "description": "固定短语，意为“几个、两三个”；**not...at all**：意为“一点也不、根本不”，表强调。",
+      "focusIndices": [
+        104,
+        105,
+        106
+      ]
+    },
+    {
+      "id": "n027",
+      "type": "PHRASE",
+      "title": "emerald-green",
+      "description": "复合形容词，意为“翠绿色的、祖母绿的”，细致描写斗篷颜色。",
+      "focusIndices": [
+        125
+      ]
+    },
+    {
+      "id": "n028",
+      "type": "TRANSLATION",
+      "title": "句子翻译",
+      "description": "整句意思是说：德思礼先生一看气不打一处来，这群人里压根没几个年轻人；好家伙，有个男人年纪比他还大，居然披着一件翠绿色的斗篷！",
+      "focusIndices": []
+    },
+    {
+      "id": "n029",
+      "type": "GRAMMAR",
+      "title": "Untitled Note",
+      "description": "这是口语化感叹句，固定表达，意为“好大的胆子、真不要脸、太放肆了”，体现他极度愤怒、鄙夷的情绪。",
+      "focusIndices": [],
+      "blocks": []
+    },
+    {
+      "id": "n030",
+      "type": "TRANSLATION",
+      "title": "句子翻译",
+      "description": "整句意思是说：简直太离谱了！",
+      "focusIndices": []
+    },
+    {
+      "id": "n031",
+      "type": "PHRASE",
+      "title": "it struck sb that...",
+      "description": "译为**某人突然想到、某人猛然意识到**，语气偏书面，文学作品和日常口语都能用。 这里稍微扩展下同义高频表达（都表示“突然想到、猛然意识到”，场景全覆盖）",
+      "focusIndices": []
+    },
+    {
+      "id": "n032",
+      "type": "PHRASE",
+      "title": "stunt",
+      "description": "本义是“特技、惊险动作”，日常口语里多表示**噱头、滑稽表演、造势活动、刻意博眼球的行为**，带贬义或调侃语气，和原文德思礼先生吐槽的语境完全契合。 举个例子：This is just a publicity stunt for the new product.（这只是新品的宣传噱头罢了） 举个例子：The movie has amazing car stunts.（这部电影的飞车特技超精彩）这里的stunt 就是指特技",
+      "focusIndices": [
+        143
+      ]
+    },
+    {
+      "id": "n033",
+      "type": "PHRASE",
+      "title": "silly stunt",
+      "description": "连用，就是“无聊的噱头、荒唐的作秀”，精准体现德思礼先生的不屑心态。",
+      "focusIndices": [
+        142,
+        143
+      ]
+    },
+    {
+      "id": "n034",
+      "type": "PHRASE",
+      "title": "collecting for something",
+      "description": "固定短语，意为“为某事募捐、筹钱”，是德思礼先生给自己找的合理解释，用来自我安慰这些怪人只是在做公益筹款，不是什么诡异存在。 日常募捐、筹钱的高频地道表达还有： 1.**raise money for...**（最通用，为……筹款） 举个例子：We are raising money for homeless animals.（我们在为流浪动物筹款） 2. **collect donations for...**（募集捐款，更正式一点） 3. **fundraise for...**（动词，募捐、筹资，公益场景常用） 4. **take up a collection for...**（口语常用，凑钱、募捐）",
+      "focusIndices": [
+        149,
+        150,
+        151
+      ]
+    },
+    {
+      "id": "n035",
+      "type": "TRANSLATION",
+      "title": "句子翻译",
+      "description": "整句意思是说：但他转念一想，这估计是什么无聊的噱头——这些人显然是在为某事募捐……对，肯定是这样。",
+      "focusIndices": []
+    },
+    {
+      "id": "n036",
+      "type": "PHRASE",
+      "title": "traffic moved on",
+      "description": "先重点讲**traffic**这个词，这里不表示抽象的“交通”，而是特指**路上行驶的所有车辆、车流**，是是集合统称，涵盖路上所有机动车（轿车、货车等），描述整体车流状态，原文是堵车后“整体车流往前挪”。延伸用法有：heavy traffic（车流量大、堵车），light traffic（车流稀少）",
+      "focusIndices": [
+        159,
+        160,
+        161
+      ]
+    },
+    {
+      "id": "n037",
+      "type": "PHRASE",
+      "title": "parking lot",
+      "description": "固定短语，意为“停车场”；Grunnings是德思礼先生上班的公司名，直接保留即可。",
+      "focusIndices": [
+        173,
+        174
+      ]
+    },
+    {
+      "id": "n038",
+      "type": "PHRASE",
+      "title": "his mind back on drills",
+      "description": "独立主格结构，意为“心思又回到了钻头生意上”，首尾呼应。",
+      "focusIndices": [
+        175,
+        176,
+        177,
+        178,
+        179
+      ]
+    },
+    {
+      "id": "n039",
+      "type": "TRANSLATION",
+      "title": "句子翻译",
+      "description": "整句意思是说：车流终于动了，几分钟后，德思礼先生抵达了格朗宁公司的停车场，心思也重新回到了钻头生意上。",
+      "focusIndices": []
+    },
+    {
+      "id": "n040",
+      "type": "SUMMARY",
+      "title": "SUMMARY",
+      "description": "这段话承接上文的魔法异象，通过德思礼先生遇到披斗篷怪人的情节，进一步铺垫魔法世界的降临；作者用他的烦躁、鄙夷到自我安慰的心理，再次强化他排斥怪异、固守平庸的性格，同时让麻瓜世界与魔法世界的碰撞更明显，为后续剧情推进埋下伏笔。"
+    }
+  ],
+  "audioTimeline": {
+    "audioSrc": "HPS01Chapter1_08.wav",
+    "durationSec": 831.566,
+    "segmentCount": 121,
+    "hasWordTimestamps": false,
+    "source": "srt_best_effort_conversion",
+    "sourceTimelineFile": "HPS01Chapter1_08.srt",
+    "sourceAudioFile": "HPS01Chapter1_08.wav",
+    "correction": {
+      "status": "converted_from_source",
+      "method": "best_effort_srt_to_schema_v1"
+    },
+    "segments": [
+      {
+        "id": "seg_001",
+        "sourceSegmentIndex": 0,
+        "startSec": 0.2,
+        "endSec": 4.533,
+        "subtitle": "今天我们继续精读哈利波特与魔法石第一章。",
+        "sourceText": "今天我们继续精读哈利波特与魔法石第一章。",
+        "type": "INTRO"
+      },
+      {
+        "id": "seg_002",
+        "sourceSegmentIndex": 1,
+        "startSec": 4.833,
+        "endSec": 5.733,
+        "subtitle": "先看第一句。",
+        "sourceText": "先看第一句。",
+        "type": "READING_CUE"
+      },
+      {
+        "id": "seg_003",
+        "sourceSegmentIndex": 2,
+        "startSec": 6.233,
+        "endSec": 12.066,
+        "subtitle": "But on the edge of town, drills were driven out of his mind by something else.",
+        "sourceText": "But on the edge of town, drills were driven out of his mind by something else.",
+        "type": "SENTENCE_READ",
+        "wordRange": [
+          0,
+          15
+        ],
+        "sentenceId": "s001",
+        "highlightMode": "progressive",
+        "progressUnit": "word"
+      },
+      {
+        "id": "seg_004",
+        "sourceSegmentIndex": 3,
+        "startSec": 12.733,
+        "endSec": 20.6,
+        "subtitle": "on the edge of town：固定短语，意思是“在城镇边缘、城郊地带”，交代场景位置。",
+        "sourceText": "on the edge of town：固定短语，意思是“在城镇边缘、城郊地带”，交代场景位置。",
+        "type": "PHRASE_EXPLAIN",
+        "noteId": "n001",
+        "sentenceId": "s001",
+        "focusIndices": [
+          1,
+          2,
+          3,
+          4,
+          5
+        ],
+        "highlightMode": "focus"
+      },
+      {
+        "id": "seg_005",
+        "sourceSegmentIndex": 4,
+        "startSec": 21.2,
+        "endSec": 31.233,
+        "subtitle": "drills were driven out of his mind：这是被动语态，也就是他被别的事吸引，彻底把钻头生意抛到了脑后；",
+        "sourceText": "drills were driven out of his mind：这是被动语态，也就是他被别的事吸引，彻底把钻头生意抛到了脑后；",
+        "type": "PHRASE_EXPLAIN",
+        "noteId": "n002",
+        "sentenceId": "s001",
+        "focusIndices": [
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12
+        ],
+        "highlightMode": "focus"
+      },
+      {
+        "id": "seg_006",
+        "sourceSegmentIndex": 5,
+        "startSec": 31.833,
+        "endSec": 40.5,
+        "subtitle": "drive sth out of one's mind是核心短语，意为“把某事从脑海中赶走、不再想某事”。",
+        "sourceText": "drive sth out of one's mind是核心短语，意为“把某事从脑海中赶走、不再想某事”。",
+        "type": "PHRASE_EXPLAIN",
+        "noteId": "n002",
+        "sentenceId": "s001",
+        "focusIndices": [
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12
+        ],
+        "highlightMode": "focus"
+      },
+      {
+        "id": "seg_007",
+        "sourceSegmentIndex": 6,
+        "startSec": 41.333,
+        "endSec": 49.333,
+        "subtitle": "举个例子：The loud noise drove the sleep out of my mind.（嘈杂的噪音让我睡意全无）",
+        "sourceText": "举个例子：The loud noise drove the sleep out of my mind.（嘈杂的噪音让我睡意全无）",
+        "type": "PHRASE_EXPLAIN",
+        "noteId": "n002",
+        "sentenceId": "s001",
+        "focusIndices": [
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12
+        ],
+        "highlightMode": "focus"
+      },
+      {
+        "id": "seg_008",
+        "sourceSegmentIndex": 7,
+        "startSec": 49.866,
+        "endSec": 56.066,
+        "subtitle": "整句意思是说：可到了城郊，另一件事彻底让他把钻头生意抛到了脑后。",
+        "sourceText": "整句意思是说：可到了城郊，另一件事彻底让他把钻头生意抛到了脑后。",
+        "type": "MEANING_EXPLAIN",
+        "noteId": "n003",
+        "sentenceId": "s001",
+        "wordRange": [
+          0,
+          15
+        ],
+        "highlightMode": "progressive",
+        "progressUnit": "word"
+      },
+      {
+        "id": "seg_009",
+        "sourceSegmentIndex": 8,
+        "startSec": 57.1,
+        "endSec": 58.066,
+        "subtitle": "先看第二句。",
+        "sourceText": "先看第二句。",
+        "type": "READING_CUE"
+      },
+      {
+        "id": "seg_010",
+        "sourceSegmentIndex": 9,
+        "startSec": 58.566,
+        "endSec": 67.866,
+        "subtitle": "As he sat in the usual morning traffic jam, he couldn't help noticing that there seemed to be a lot of strangely dressed people about.",
+        "sourceText": "As he sat in the usual morning traffic jam, he couldn't help noticing that there seemed to be a lot of strangely dressed people about.",
+        "type": "SENTENCE_READ",
+        "wordRange": [
+          16,
+          40
+        ],
+        "sentenceId": "s002",
+        "highlightMode": "progressive",
+        "progressUnit": "word"
+      },
+      {
+        "id": "seg_011",
+        "sourceSegmentIndex": 10,
+        "startSec": 68.466,
+        "endSec": 71.8,
+        "subtitle": "As：引导时间状语从句，意为“当……",
+        "sourceText": "As：引导时间状语从句，意为“当……",
+        "type": "GRAMMAR_EXPLAIN",
+        "noteId": "n004",
+        "sentenceId": "s002",
+        "grammarBlocks": [],
+        "highlightMode": "grammar"
+      },
+      {
+        "id": "seg_012",
+        "sourceSegmentIndex": 11,
+        "startSec": 72.033,
+        "endSec": 73.0,
+        "subtitle": "的时候”。",
+        "sourceText": "的时候”。",
+        "type": "GRAMMAR_EXPLAIN",
+        "noteId": "n004",
+        "sentenceId": "s002",
+        "grammarBlocks": [],
+        "highlightMode": "grammar"
+      },
+      {
+        "id": "seg_013",
+        "sourceSegmentIndex": 12,
+        "startSec": 73.6,
+        "endSec": 81.433,
+        "subtitle": "usual morning traffic jam：固定表达，指“早高峰常见的交通堵塞”，贴合日常通勤场景。",
+        "sourceText": "usual morning traffic jam：固定表达，指“早高峰常见的交通堵塞”，贴合日常通勤场景。",
+        "type": "PHRASE_EXPLAIN",
+        "noteId": "n005",
+        "sentenceId": "s002",
+        "focusIndices": [
+          21,
+          22,
+          23,
+          24
+        ],
+        "highlightMode": "focus"
+      },
+      {
+        "id": "seg_014",
+        "sourceSegmentIndex": 13,
+        "startSec": 81.833,
+        "endSec": 86.8,
+        "subtitle": "再给大家补充几个日常通勤说堵车的地道高频口语：",
+        "sourceText": "再给大家补充几个日常通勤说堵车的地道高频口语：",
+        "type": "PHRASE_EXPLAIN",
+        "noteId": "n005",
+        "sentenceId": "s002",
+        "focusIndices": [
+          21,
+          22,
+          23,
+          24
+        ],
+        "highlightMode": "focus"
+      },
+      {
+        "id": "seg_015",
+        "sourceSegmentIndex": 14,
+        "startSec": 87.133,
+        "endSec": 92.933,
+        "subtitle": "morning rush hour traffic（早高峰车流/早高峰堵车，最常用）",
+        "sourceText": "morning rush hour traffic（早高峰车流/早高峰堵车，最常用）",
+        "type": "PHRASE_EXPLAIN",
+        "noteId": "n005",
+        "sentenceId": "s002",
+        "focusIndices": [
+          21,
+          22,
+          23,
+          24
+        ],
+        "highlightMode": "focus"
+      },
+      {
+        "id": "seg_016",
+        "sourceSegmentIndex": 15,
+        "startSec": 93.166,
+        "endSec": 97.5,
+        "subtitle": "be stuck in traffic（堵在路上，口语万能句）",
+        "sourceText": "be stuck in traffic（堵在路上，口语万能句）",
+        "type": "PHRASE_EXPLAIN",
+        "noteId": "n005",
+        "sentenceId": "s002",
+        "focusIndices": [
+          21,
+          22,
+          23,
+          24
+        ],
+        "highlightMode": "focus"
+      },
+      {
+        "id": "seg_017",
+        "sourceSegmentIndex": 16,
+        "startSec": 97.733,
+        "endSec": 101.633,
+        "subtitle": "hit traffic（遇上堵车，极简表达）",
+        "sourceText": "hit traffic（遇上堵车，极简表达）",
+        "type": "PHRASE_EXPLAIN",
+        "noteId": "n005",
+        "sentenceId": "s002",
+        "focusIndices": [
+          21,
+          22,
+          23,
+          24
+        ],
+        "highlightMode": "focus"
+      },
+      {
+        "id": "seg_018",
+        "sourceSegmentIndex": 17,
+        "startSec": 101.7,
+        "endSec": 108.6,
+        "subtitle": "举个例子：I was stuck in morning rush hour traffic today.（我今天早高峰堵在路上了）",
+        "sourceText": "举个例子：I was stuck in morning rush hour traffic today.（我今天早高峰堵在路上了）",
+        "type": "PHRASE_EXPLAIN",
+        "noteId": "n005",
+        "sentenceId": "s002",
+        "focusIndices": [
+          21,
+          22,
+          23,
+          24
+        ],
+        "highlightMode": "focus"
+      },
+      {
+        "id": "seg_019",
+        "sourceSegmentIndex": 18,
+        "startSec": 108.766,
+        "endSec": 116.566,
+        "subtitle": "couldn't help doing sth：高频固定句型，意思是“忍不住做某事、情不自禁做某事”。",
+        "sourceText": "couldn't help doing sth：高频固定句型，意思是“忍不住做某事、情不自禁做某事”。",
+        "type": "PHRASE_EXPLAIN",
+        "noteId": "n006",
+        "sentenceId": "s002",
+        "highlightMode": "focus"
+      },
+      {
+        "id": "seg_020",
+        "sourceSegmentIndex": 19,
+        "startSec": 117.0,
+        "endSec": 123.9,
+        "subtitle": "举个例子：I couldn't help laughing when I saw the joke.（看到这个笑话，我忍不住笑了）",
+        "sourceText": "举个例子：I couldn't help laughing when I saw the joke.（看到这个笑话，我忍不住笑了）",
+        "type": "PHRASE_EXPLAIN",
+        "noteId": "n006",
+        "sentenceId": "s002",
+        "highlightMode": "focus"
+      },
+      {
+        "id": "seg_021",
+        "sourceSegmentIndex": 20,
+        "startSec": 124.433,
+        "endSec": 134.366,
+        "subtitle": "strangely dressed people：副词strangely修饰形容词dressed，构成复合形容词，意为“穿着怪异的人”；",
+        "sourceText": "strangely dressed people：副词strangely修饰形容词dressed，构成复合形容词，意为“穿着怪异的人”；",
+        "type": "PHRASE_EXPLAIN",
+        "noteId": "n007",
+        "sentenceId": "s002",
+        "focusIndices": [
+          37,
+          38,
+          39
+        ],
+        "highlightMode": "focus"
+      },
+      {
+        "id": "seg_022",
+        "sourceSegmentIndex": 21,
+        "startSec": 134.8,
+        "endSec": 139.266,
+        "subtitle": "about此处是副词，表“到处、四周”。",
+        "sourceText": "about此处是副词，表“到处、四周”。",
+        "type": "PHRASE_EXPLAIN",
+        "noteId": "n007",
+        "sentenceId": "s002",
+        "focusIndices": [
+          37,
+          38,
+          39
+        ],
+        "highlightMode": "focus"
+      },
+      {
+        "id": "seg_023",
+        "sourceSegmentIndex": 22,
+        "startSec": 139.7,
+        "endSec": 148.966,
+        "subtitle": "整句意思是说：他像往常一样堵在早高峰车流里，忍不住注意到四周到处都是穿着怪异的人。",
+        "sourceText": "整句意思是说：他像往常一样堵在早高峰车流里，忍不住注意到四周到处都是穿着怪异的人。",
+        "type": "MEANING_EXPLAIN",
+        "noteId": "n008",
+        "wordRange": [
+          16,
+          40
+        ],
+        "sentenceId": "s002",
+        "highlightMode": "progressive",
+        "progressUnit": "word"
+      },
+      {
+        "id": "seg_024",
+        "sourceSegmentIndex": 23,
+        "startSec": 149.366,
+        "endSec": 150.5,
+        "subtitle": "先看第三句。",
+        "sourceText": "先看第三句。",
+        "type": "READING_CUE"
+      },
+      {
+        "id": "seg_025",
+        "sourceSegmentIndex": 24,
+        "startSec": 150.766,
+        "endSec": 152.4,
+        "subtitle": "People in cloaks.",
+        "sourceText": "People in cloaks.",
+        "type": "SENTENCE_READ",
+        "wordRange": [
+          41,
+          43
+        ],
+        "sentenceId": "s003",
+        "highlightMode": "progressive",
+        "progressUnit": "word"
+      },
+      {
+        "id": "seg_026",
+        "sourceSegmentIndex": 25,
+        "startSec": 152.766,
+        "endSec": 160.666,
+        "subtitle": "这是省略句，完整句式是There are people in cloaks，用来单独强调、突出画面；",
+        "sourceText": "这是省略句，完整句式是There are people in cloaks，用来单独强调、突出画面；",
+        "type": "GRAMMAR_EXPLAIN",
+        "noteId": "n009",
+        "sentenceId": "s003",
+        "grammarBlocks": [],
+        "highlightMode": "grammar"
+      },
+      {
+        "id": "seg_027",
+        "sourceSegmentIndex": 26,
+        "startSec": 161.2,
+        "endSec": 167.733,
+        "subtitle": "cloaks 是名词，意为“斗篷、披风”，是魔法世界人物的典型装扮。",
+        "sourceText": "cloaks 是名词，意为“斗篷、披风”，是魔法世界人物的典型装扮。",
+        "type": "GRAMMAR_EXPLAIN",
+        "noteId": "n009",
+        "sentenceId": "s003",
+        "grammarBlocks": [],
+        "highlightMode": "grammar"
+      },
+      {
+        "id": "seg_028",
+        "sourceSegmentIndex": 27,
+        "startSec": 168.3,
+        "endSec": 171.533,
+        "subtitle": "整句意思是说：这些人都披着斗篷。",
+        "sourceText": "整句意思是说：这些人都披着斗篷。",
+        "type": "MEANING_EXPLAIN",
+        "noteId": "n010",
+        "sentenceId": "s003",
+        "highlightMode": "none"
+      },
+      {
+        "id": "seg_029",
+        "sourceSegmentIndex": 28,
+        "startSec": 171.966,
+        "endSec": 172.9,
+        "subtitle": "先看第四句。",
+        "sourceText": "先看第四句。",
+        "type": "READING_CUE"
+      },
+      {
+        "id": "seg_030",
+        "sourceSegmentIndex": 29,
+        "startSec": 173.4,
+        "endSec": 181.1,
+        "subtitle": "Mr. Dursley couldn't bear people who dressed in funny clothes — the getups you saw on young people!",
+        "sourceText": "Mr. Dursley couldn't bear people who dressed in funny clothes — the getups you saw on young people!",
+        "type": "SENTENCE_READ",
+        "wordRange": [
+          44,
+          61
+        ],
+        "sentenceId": "s004",
+        "highlightMode": "progressive",
+        "progressUnit": "word"
+      },
+      {
+        "id": "seg_031",
+        "sourceSegmentIndex": 30,
+        "startSec": 181.533,
+        "endSec": 192.766,
+        "subtitle": "couldn't bear：bear此处意为“忍受、容忍”，couldn't bear sb就是“无法忍受某人”，前面讲过，这里就不赘述了。",
+        "sourceText": "couldn't bear：bear此处意为“忍受、容忍”，couldn't bear sb就是“无法忍受某人”，前面讲过，这里就不赘述了。",
+        "type": "PHRASE_EXPLAIN",
+        "noteId": "n011",
+        "sentenceId": "s004",
+        "focusIndices": [
+          46,
+          47
+        ],
+        "highlightMode": "focus"
+      },
+      {
+        "id": "seg_032",
+        "sourceSegmentIndex": 31,
+        "startSec": 193.2,
+        "endSec": 200.266,
+        "subtitle": "who dressed in funny clothes：定语从句，修饰people，指“穿着滑稽衣服的人”。",
+        "sourceText": "who dressed in funny clothes：定语从句，修饰people，指“穿着滑稽衣服的人”。",
+        "type": "PHRASE_EXPLAIN",
+        "noteId": "n012",
+        "sentenceId": "s004",
+        "focusIndices": [
+          49,
+          50,
+          51,
+          52,
+          53
+        ],
+        "highlightMode": "focus"
+      },
+      {
+        "id": "seg_033",
+        "sourceSegmentIndex": 32,
+        "startSec": 200.7,
+        "endSec": 207.166,
+        "subtitle": "getups：可数名词，单数形式是getup，属于非常口语化的表达。",
+        "sourceText": "getups：可数名词，单数形式是getup，属于非常口语化的表达。",
+        "type": "PHRASE_EXPLAIN",
+        "noteId": "n013",
+        "sentenceId": "s004",
+        "focusIndices": [
+          56
+        ],
+        "highlightMode": "focus"
+      },
+      {
+        "id": "seg_034",
+        "sourceSegmentIndex": 33,
+        "startSec": 207.566,
+        "endSec": 221.166,
+        "subtitle": "它多指刻意扮出来的造型，专门用来形容夸张、怪异、花哨甚至不合时宜的装束/打扮/行头，带点吐槽、嫌弃的语气，不是普通的穿搭。",
+        "sourceText": "它多指刻意扮出来的造型，专门用来形容夸张、怪异、花哨甚至不合时宜的装束/打扮/行头，带点吐槽、嫌弃的语气，不是普通的穿搭。",
+        "type": "PHRASE_EXPLAIN",
+        "noteId": "n013",
+        "sentenceId": "s004",
+        "focusIndices": [
+          56
+        ],
+        "highlightMode": "focus"
+      },
+      {
+        "id": "seg_035",
+        "sourceSegmentIndex": 34,
+        "startSec": 221.5,
+        "endSec": 227.533,
+        "subtitle": "近义表达有outfit、costume，但getup的贬义吐槽感更强。",
+        "sourceText": "近义表达有outfit、costume，但getup的贬义吐槽感更强。",
+        "type": "PHRASE_EXPLAIN",
+        "noteId": "n013",
+        "sentenceId": "s004",
+        "focusIndices": [
+          56
+        ],
+        "highlightMode": "focus"
+      },
+      {
+        "id": "seg_036",
+        "sourceSegmentIndex": 35,
+        "startSec": 227.966,
+        "endSec": 231.633,
+        "subtitle": "举个例子：Look at her strange getup for the party!",
+        "sourceText": "举个例子：Look at her strange getup for the party!",
+        "type": "PHRASE_EXPLAIN",
+        "noteId": "n013",
+        "sentenceId": "s004",
+        "focusIndices": [
+          56
+        ],
+        "highlightMode": "focus"
+      },
+      {
+        "id": "seg_037",
+        "sourceSegmentIndex": 36,
+        "startSec": 232.1,
+        "endSec": 234.9,
+        "subtitle": "（瞧瞧她为派对穿的那身怪异行头！）",
+        "sourceText": "（瞧瞧她为派对穿的那身怪异行头！）",
+        "type": "PHRASE_EXPLAIN",
+        "noteId": "n013",
+        "sentenceId": "s004",
+        "focusIndices": [
+          56
+        ],
+        "highlightMode": "focus"
+      },
+      {
+        "id": "seg_038",
+        "sourceSegmentIndex": 37,
+        "startSec": 235.3,
+        "endSec": 243.6,
+        "subtitle": "整段里就是吐槽年轻人那种花里胡哨、不符合常规的打扮，强化德思礼先生的刻板和反感。",
+        "sourceText": "整段里就是吐槽年轻人那种花里胡哨、不符合常规的打扮，强化德思礼先生的刻板和反感。",
+        "type": "PHRASE_EXPLAIN",
+        "noteId": "n013",
+        "sentenceId": "s004",
+        "focusIndices": [
+          56
+        ],
+        "highlightMode": "focus"
+      },
+      {
+        "id": "seg_039",
+        "sourceSegmentIndex": 38,
+        "startSec": 244.2,
+        "endSec": 251.933,
+        "subtitle": "整句意思是说：德思礼先生最受不了穿得怪里怪气的人——就是年轻人那种花里胡哨的打扮！",
+        "sourceText": "整句意思是说：德思礼先生最受不了穿得怪里怪气的人——就是年轻人那种花里胡哨的打扮！",
+        "type": "MEANING_EXPLAIN",
+        "noteId": "n014",
+        "sentenceId": "s004",
+        "highlightMode": "none"
+      },
+      {
+        "id": "seg_040",
+        "sourceSegmentIndex": 39,
+        "startSec": 252.433,
+        "endSec": 253.566,
+        "subtitle": "先看第五句。",
+        "sourceText": "先看第五句。",
+        "type": "READING_CUE"
+      },
+      {
+        "id": "seg_041",
+        "sourceSegmentIndex": 40,
+        "startSec": 253.833,
+        "endSec": 257.5,
+        "subtitle": "He supposed this was some stupid new fashion.",
+        "sourceText": "He supposed this was some stupid new fashion.",
+        "type": "SENTENCE_READ",
+        "wordRange": [
+          62,
+          69
+        ],
+        "sentenceId": "s005",
+        "highlightMode": "progressive",
+        "progressUnit": "word"
+      },
+      {
+        "id": "seg_042",
+        "sourceSegmentIndex": 41,
+        "startSec": 258.1,
+        "endSec": 265.466,
+        "subtitle": "supposed：动词原形suppose，意为“认为、猜想、觉得”，口语常用。",
+        "sourceText": "supposed：动词原形suppose，意为“认为、猜想、觉得”，口语常用。",
+        "type": "PHRASE_EXPLAIN",
+        "noteId": "n015",
+        "sentenceId": "s005",
+        "focusIndices": [
+          63
+        ],
+        "highlightMode": "focus"
+      },
+      {
+        "id": "seg_043",
+        "sourceSegmentIndex": 42,
+        "startSec": 266.0,
+        "endSec": 277.966,
+        "subtitle": "stupid new fashion：stupid此处带贬义，意为“荒唐的、无聊的”，fashion指“时尚、潮流”，体现他对这种装扮的不屑。",
+        "sourceText": "stupid new fashion：stupid此处带贬义，意为“荒唐的、无聊的”，fashion指“时尚、潮流”，体现他对这种装扮的不屑。",
+        "type": "PHRASE_EXPLAIN",
+        "noteId": "n016",
+        "sentenceId": "s005",
+        "focusIndices": [
+          67,
+          68,
+          69
+        ],
+        "highlightMode": "focus"
+      },
+      {
+        "id": "seg_044",
+        "sourceSegmentIndex": 43,
+        "startSec": 278.6,
+        "endSec": 283.766,
+        "subtitle": "整句意思是说：他心想，这估计是什么无聊的新潮时尚。",
+        "sourceText": "整句意思是说：他心想，这估计是什么无聊的新潮时尚。",
+        "type": "MEANING_EXPLAIN",
+        "noteId": "n017",
+        "sentenceId": "s005",
+        "highlightMode": "none"
+      },
+      {
+        "id": "seg_045",
+        "sourceSegmentIndex": 44,
+        "startSec": 284.166,
+        "endSec": 285.2,
+        "subtitle": "先看第六句。",
+        "sourceText": "先看第六句。",
+        "type": "READING_CUE"
+      },
+      {
+        "id": "seg_046",
+        "sourceSegmentIndex": 45,
+        "startSec": 285.666,
+        "endSec": 294.4,
+        "subtitle": "He drummed his fingers on the steering wheel and his eyes fell on a huddle of these weirdos standing quite close by.",
+        "sourceText": "He drummed his fingers on the steering wheel and his eyes fell on a huddle of these weirdos standing quite close by.",
+        "type": "SENTENCE_READ",
+        "wordRange": [
+          70,
+          91
+        ],
+        "sentenceId": "s006",
+        "highlightMode": "progressive",
+        "progressUnit": "word"
+      },
+      {
+        "id": "seg_047",
+        "sourceSegmentIndex": 46,
+        "startSec": 294.933,
+        "endSec": 300.4,
+        "subtitle": "drummed his fingers on sth：固定短语，意为“用手指在……",
+        "sourceText": "drummed his fingers on sth：固定短语，意为“用手指在……",
+        "type": "PHRASE_EXPLAIN",
+        "noteId": "n018",
+        "sentenceId": "s006",
+        "focusIndices": [
+          71,
+          72,
+          73,
+          74,
+          75
+        ],
+        "highlightMode": "focus"
+      },
+      {
+        "id": "seg_048",
+        "sourceSegmentIndex": 47,
+        "startSec": 300.433,
+        "endSec": 305.9,
+        "subtitle": "上轻轻敲打、叩击”，常用来表达不耐烦、烦躁的情绪。",
+        "sourceText": "上轻轻敲打、叩击”，常用来表达不耐烦、烦躁的情绪。",
+        "type": "PHRASE_EXPLAIN",
+        "noteId": "n018",
+        "sentenceId": "s006",
+        "focusIndices": [
+          71,
+          72,
+          73,
+          74,
+          75
+        ],
+        "highlightMode": "focus"
+      },
+      {
+        "id": "seg_049",
+        "sourceSegmentIndex": 48,
+        "startSec": 306.6,
+        "endSec": 312.7,
+        "subtitle": "steering wheel：固定表达，指“（汽车）方向盘”，通勤场景高频词。",
+        "sourceText": "steering wheel：固定表达，指“（汽车）方向盘”，通勤场景高频词。",
+        "type": "PHRASE_EXPLAIN",
+        "noteId": "n019",
+        "sentenceId": "s006",
+        "focusIndices": [
+          76,
+          77
+        ],
+        "highlightMode": "focus"
+      },
+      {
+        "id": "seg_050",
+        "sourceSegmentIndex": 49,
+        "startSec": 313.5,
+        "endSec": 318.066,
+        "subtitle": "fell on：固定短语，意为“落在、目光投向”。",
+        "sourceText": "fell on：固定短语，意为“落在、目光投向”。",
+        "type": "PHRASE_EXPLAIN",
+        "noteId": "n020",
+        "sentenceId": "s006",
+        "focusIndices": [
+          81,
+          82
+        ],
+        "highlightMode": "focus"
+      },
+      {
+        "id": "seg_051",
+        "sourceSegmentIndex": 50,
+        "startSec": 318.833,
+        "endSec": 328.866,
+        "subtitle": "a huddle of：意为“一群、一伙（挤在一起的人）”，weirdos是口语贬义名词，指“怪人、异类”。",
+        "sourceText": "a huddle of：意为“一群、一伙（挤在一起的人）”，weirdos是口语贬义名词，指“怪人、异类”。",
+        "type": "PHRASE_EXPLAIN",
+        "noteId": "n021",
+        "sentenceId": "s006",
+        "focusIndices": [
+          83,
+          84,
+          85
+        ],
+        "highlightMode": "focus"
+      },
+      {
+        "id": "seg_052",
+        "sourceSegmentIndex": 51,
+        "startSec": 329.666,
+        "endSec": 337.866,
+        "subtitle": "整句意思是说：他用手指不耐烦地敲着方向盘，目光落在不远处挤在一起的这群怪人身上。",
+        "sourceText": "整句意思是说：他用手指不耐烦地敲着方向盘，目光落在不远处挤在一起的这群怪人身上。",
+        "type": "MEANING_EXPLAIN",
+        "noteId": "n022",
+        "sentenceId": "s006",
+        "highlightMode": "none"
+      },
+      {
+        "id": "seg_053",
+        "sourceSegmentIndex": 52,
+        "startSec": 338.333,
+        "endSec": 339.433,
+        "subtitle": "先看第七句。",
+        "sourceText": "先看第七句。",
+        "type": "READING_CUE"
+      },
+      {
+        "id": "seg_054",
+        "sourceSegmentIndex": 53,
+        "startSec": 339.766,
+        "endSec": 342.433,
+        "subtitle": "They were whispering excitedly together.",
+        "sourceText": "They were whispering excitedly together.",
+        "type": "SENTENCE_READ",
+        "wordRange": [
+          92,
+          96
+        ],
+        "sentenceId": "s007",
+        "highlightMode": "progressive",
+        "progressUnit": "word"
+      },
+      {
+        "id": "seg_055",
+        "sourceSegmentIndex": 54,
+        "startSec": 343.033,
+        "endSec": 348.5,
+        "subtitle": "whispering：动词原形whisper，意为“低声说、窃窃私语”；",
+        "sourceText": "whispering：动词原形whisper，意为“低声说、窃窃私语”；",
+        "type": "PHRASE_EXPLAIN",
+        "noteId": "n023",
+        "sentenceId": "s007",
+        "focusIndices": [
+          94
+        ],
+        "highlightMode": "focus"
+      },
+      {
+        "id": "seg_056",
+        "sourceSegmentIndex": 55,
+        "startSec": 348.966,
+        "endSec": 352.766,
+        "subtitle": "excitedly修饰动作，表“兴奋地交头接耳”。",
+        "sourceText": "excitedly修饰动作，表“兴奋地交头接耳”。",
+        "type": "PHRASE_EXPLAIN",
+        "noteId": "n023",
+        "sentenceId": "s007",
+        "focusIndices": [
+          94
+        ],
+        "highlightMode": "focus"
+      },
+      {
+        "id": "seg_057",
+        "sourceSegmentIndex": 56,
+        "startSec": 353.433,
+        "endSec": 357.9,
+        "subtitle": "整句意思是说：他们凑在一起，兴奋地低声嘀咕着。",
+        "sourceText": "整句意思是说：他们凑在一起，兴奋地低声嘀咕着。",
+        "type": "MEANING_EXPLAIN",
+        "noteId": "n024",
+        "sentenceId": "s007",
+        "highlightMode": "none"
+      },
+      {
+        "id": "seg_058",
+        "sourceSegmentIndex": 57,
+        "startSec": 358.5,
+        "endSec": 359.466,
+        "subtitle": "先看第八句。",
+        "sourceText": "先看第八句。",
+        "type": "READING_CUE"
+      },
+      {
+        "id": "seg_059",
+        "sourceSegmentIndex": 58,
+        "startSec": 359.966,
+        "endSec": 365.5,
+        "subtitle": "Mr. Dursley was enraged to see that a couple of them weren't young at all;",
+        "sourceText": "Mr. Dursley was enraged to see that a couple of them weren't young at all;",
+        "type": "SENTENCE_READ",
+        "wordRange": [
+          97,
+          126
+        ],
+        "sentenceId": "s008",
+        "highlightMode": "progressive",
+        "progressUnit": "word"
+      },
+      {
+        "id": "seg_060",
+        "sourceSegmentIndex": 59,
+        "startSec": 366.033,
+        "endSec": 372.4,
+        "subtitle": "why, that man had to be older than he was, and wearing an emerald-green cloak!",
+        "sourceText": "why, that man had to be older than he was, and wearing an emerald-green cloak!",
+        "type": "SENTENCE_READ",
+        "wordRange": [
+          112,
+          126
+        ],
+        "sentenceId": "s008",
+        "highlightMode": "progressive",
+        "progressUnit": "word"
+      },
+      {
+        "id": "seg_061",
+        "sourceSegmentIndex": 60,
+        "startSec": 372.866,
+        "endSec": 377.766,
+        "subtitle": "enraged：形容词，也可作动词过去式/过去分词；",
+        "sourceText": "enraged：形容词，也可作动词过去式/过去分词；",
+        "type": "PHRASE_EXPLAIN",
+        "noteId": "n025",
+        "sentenceId": "s008",
+        "focusIndices": [
+          100
+        ],
+        "highlightMode": "focus"
+      },
+      {
+        "id": "seg_062",
+        "sourceSegmentIndex": 61,
+        "startSec": 378.266,
+        "endSec": 397.6,
+        "subtitle": "词根是rage（名词，意为“暴怒、狂怒”），加-en后缀变成动词enrage（使暴怒、激怒），再加-d变成形容词enraged，专门形容人怒不可遏、勃然大怒、怒火中烧的状态。",
+        "sourceText": "词根是rage（名词，意为“暴怒、狂怒”），加-en后缀变成动词enrage（使暴怒、激怒），再加-d变成形容词enraged，专门形容人怒不可遏、勃然大怒、怒火中烧的状态。",
+        "type": "PHRASE_EXPLAIN",
+        "noteId": "n025",
+        "sentenceId": "s008",
+        "focusIndices": [
+          100
+        ],
+        "highlightMode": "focus"
+      },
+      {
+        "id": "seg_063",
+        "sourceSegmentIndex": 62,
+        "startSec": 398.133,
+        "endSec": 420.066,
+        "subtitle": "语气对比：日常用angry（生气的，通用），mad（气愤的，口语），furious（暴怒的），而enraged语气极强，侧重“被某事彻底激怒、难以克制的愤怒”，精准体现德思礼先生看到老人穿斗篷时的反感与怒火。",
+        "sourceText": "语气对比：日常用angry（生气的，通用），mad（气愤的，口语），furious（暴怒的），而enraged语气极强，侧重“被某事彻底激怒、难以克制的愤怒”，精准体现德思礼先生看到老人穿斗篷时的反感与怒火。",
+        "type": "PHRASE_EXPLAIN",
+        "noteId": "n025",
+        "sentenceId": "s008",
+        "focusIndices": [
+          100
+        ],
+        "highlightMode": "focus"
+      },
+      {
+        "id": "seg_064",
+        "sourceSegmentIndex": 63,
+        "startSec": 420.633,
+        "endSec": 426.233,
+        "subtitle": "常用搭配：be enraged at/by sth（因某事暴怒）；",
+        "sourceText": "常用搭配：be enraged at/by sth（因某事暴怒）；",
+        "type": "PHRASE_EXPLAIN",
+        "noteId": "n025",
+        "sentenceId": "s008",
+        "focusIndices": [
+          100
+        ],
+        "highlightMode": "focus"
+      },
+      {
+        "id": "seg_065",
+        "sourceSegmentIndex": 64,
+        "startSec": 426.466,
+        "endSec": 431.466,
+        "subtitle": "be enraged to do sth（做某事时怒火中烧）",
+        "sourceText": "be enraged to do sth（做某事时怒火中烧）",
+        "type": "PHRASE_EXPLAIN",
+        "noteId": "n025",
+        "sentenceId": "s008",
+        "focusIndices": [
+          100
+        ],
+        "highlightMode": "focus"
+      },
+      {
+        "id": "seg_066",
+        "sourceSegmentIndex": 65,
+        "startSec": 431.633,
+        "endSec": 437.566,
+        "subtitle": "举个例子：He was enraged by the rude words.（他被这些粗话激怒了）",
+        "sourceText": "举个例子：He was enraged by the rude words.（他被这些粗话激怒了）",
+        "type": "PHRASE_EXPLAIN",
+        "noteId": "n025",
+        "sentenceId": "s008",
+        "focusIndices": [
+          100
+        ],
+        "highlightMode": "focus"
+      },
+      {
+        "id": "seg_067",
+        "sourceSegmentIndex": 66,
+        "startSec": 437.966,
+        "endSec": 444.033,
+        "subtitle": "a couple of：固定短语，意为“几个、两三个”；",
+        "sourceText": "a couple of：固定短语，意为“几个、两三个”；",
+        "type": "PHRASE_EXPLAIN",
+        "noteId": "n026",
+        "sentenceId": "s008",
+        "focusIndices": [
+          104,
+          105,
+          106
+        ],
+        "highlightMode": "focus"
+      },
+      {
+        "id": "seg_068",
+        "sourceSegmentIndex": 67,
+        "startSec": 444.033,
+        "endSec": 447.966,
+        "subtitle": "not...at all：意为“一点也不、根本不”，表强调。",
+        "sourceText": "not...at all：意为“一点也不、根本不”，表强调。",
+        "type": "PHRASE_EXPLAIN",
+        "noteId": "n026",
+        "sentenceId": "s008",
+        "focusIndices": [
+          104,
+          105,
+          106
+        ],
+        "highlightMode": "focus"
+      },
+      {
+        "id": "seg_069",
+        "sourceSegmentIndex": 68,
+        "startSec": 448.233,
+        "endSec": 455.7,
+        "subtitle": "emerald-green：复合形容词，意为“翠绿色的、祖母绿的”，细致描写斗篷颜色。",
+        "sourceText": "emerald-green：复合形容词，意为“翠绿色的、祖母绿的”，细致描写斗篷颜色。",
+        "type": "PHRASE_EXPLAIN",
+        "noteId": "n027",
+        "sentenceId": "s008",
+        "focusIndices": [
+          125
+        ],
+        "highlightMode": "focus"
+      },
+      {
+        "id": "seg_070",
+        "sourceSegmentIndex": 69,
+        "startSec": 456.3,
+        "endSec": 463.466,
+        "subtitle": "整句意思是说：德思礼先生一看气不打一处来，这群人里压根没几个年轻人；",
+        "sourceText": "整句意思是说：德思礼先生一看气不打一处来，这群人里压根没几个年轻人；",
+        "type": "MEANING_EXPLAIN",
+        "noteId": "n028",
+        "sentenceId": "s008",
+        "highlightMode": "none"
+      },
+      {
+        "id": "seg_071",
+        "sourceSegmentIndex": 70,
+        "startSec": 463.666,
+        "endSec": 469.4,
+        "subtitle": "好家伙，有个男人年纪比他还大，居然披着一件翠绿色的斗篷！",
+        "sourceText": "好家伙，有个男人年纪比他还大，居然披着一件翠绿色的斗篷！",
+        "type": "MEANING_EXPLAIN",
+        "noteId": "n028",
+        "sentenceId": "s008",
+        "highlightMode": "none"
+      },
+      {
+        "id": "seg_072",
+        "sourceSegmentIndex": 71,
+        "startSec": 469.766,
+        "endSec": 470.766,
+        "subtitle": "先看第九句。",
+        "sourceText": "先看第九句。",
+        "type": "READING_CUE"
+      },
+      {
+        "id": "seg_073",
+        "sourceSegmentIndex": 72,
+        "startSec": 471.266,
+        "endSec": 472.366,
+        "subtitle": "The nerve of him!",
+        "sourceText": "The nerve of him!",
+        "type": "READING_CUE"
+      },
+      {
+        "id": "seg_074",
+        "sourceSegmentIndex": 73,
+        "startSec": 472.8,
+        "endSec": 483.433,
+        "subtitle": "这是口语化感叹句，固定表达，意为“好大的胆子、真不要脸、太放肆了”，体现他极度愤怒、鄙夷的情绪。",
+        "sourceText": "这是口语化感叹句，固定表达，意为“好大的胆子、真不要脸、太放肆了”，体现他极度愤怒、鄙夷的情绪。",
+        "type": "GRAMMAR_EXPLAIN",
+        "noteId": "n029",
+        "sentenceId": "s008",
+        "grammarBlocks": [],
+        "highlightMode": "grammar"
+      },
+      {
+        "id": "seg_075",
+        "sourceSegmentIndex": 74,
+        "startSec": 483.633,
+        "endSec": 486.7,
+        "subtitle": "整句意思是说：简直太离谱了！",
+        "sourceText": "整句意思是说：简直太离谱了！",
+        "type": "MEANING_EXPLAIN",
+        "noteId": "n030",
+        "sentenceId": "s008",
+        "highlightMode": "none"
+      },
+      {
+        "id": "seg_076",
+        "sourceSegmentIndex": 75,
+        "startSec": 487.066,
+        "endSec": 488.266,
+        "subtitle": "先看第十句。",
+        "sourceText": "先看第十句。",
+        "type": "READING_CUE"
+      },
+      {
+        "id": "seg_077",
+        "sourceSegmentIndex": 76,
+        "startSec": 488.633,
+        "endSec": 497.866,
+        "subtitle": "But then it struck Mr. Dursley that this was probably some silly stunt — these people were obviously collecting for something …",
+        "sourceText": "But then it struck Mr. Dursley that this was probably some silly stunt — these people were obviously collecting for something …",
+        "type": "SENTENCE_READ",
+        "wordRange": [
+          131,
+          157
+        ],
+        "sentenceId": "s010",
+        "highlightMode": "progressive",
+        "progressUnit": "word"
+      },
+      {
+        "id": "seg_078",
+        "sourceSegmentIndex": 77,
+        "startSec": 498.266,
+        "endSec": 500.466,
+        "subtitle": "yes, that would be it.",
+        "sourceText": "yes, that would be it.",
+        "type": "SENTENCE_READ",
+        "wordRange": [
+          153,
+          157
+        ],
+        "sentenceId": "s010",
+        "highlightMode": "progressive",
+        "progressUnit": "word"
+      },
+      {
+        "id": "seg_079",
+        "sourceSegmentIndex": 78,
+        "startSec": 501.0,
+        "endSec": 511.5,
+        "subtitle": "it struck sb that...：译为某人突然想到、某人猛然意识到，语气偏书面，文学作品和日常口语都能用。",
+        "sourceText": "it struck sb that...：译为某人突然想到、某人猛然意识到，语气偏书面，文学作品和日常口语都能用。",
+        "type": "PHRASE_EXPLAIN",
+        "noteId": "n031",
+        "sentenceId": "s010",
+        "highlightMode": "focus"
+      },
+      {
+        "id": "seg_080",
+        "sourceSegmentIndex": 79,
+        "startSec": 512.0,
+        "endSec": 519.433,
+        "subtitle": "这里稍微扩展下同义高频表达（都表示“突然想到、猛然意识到”，场景全覆盖）",
+        "sourceText": "这里稍微扩展下同义高频表达（都表示“突然想到、猛然意识到”，场景全覆盖）",
+        "type": "PHRASE_EXPLAIN",
+        "noteId": "n031",
+        "sentenceId": "s010",
+        "highlightMode": "focus"
+      },
+      {
+        "id": "seg_081",
+        "sourceSegmentIndex": 80,
+        "startSec": 519.866,
+        "endSec": 524.2,
+        "subtitle": "It hit sb that...（口语最常用，语气更随意）",
+        "sourceText": "It hit sb that...（口语最常用，语气更随意）",
+        "type": "PHRASE_EXPLAIN",
+        "noteId": "n031",
+        "sentenceId": "s010",
+        "highlightMode": "focus"
+      },
+      {
+        "id": "seg_082",
+        "sourceSegmentIndex": 81,
+        "startSec": 524.433,
+        "endSec": 530.433,
+        "subtitle": "举个例子：It hit me that I forgot my keys.（我突然想起忘带钥匙了）",
+        "sourceText": "举个例子：It hit me that I forgot my keys.（我突然想起忘带钥匙了）",
+        "type": "PHRASE_EXPLAIN",
+        "noteId": "n031",
+        "sentenceId": "s010",
+        "highlightMode": "focus"
+      },
+      {
+        "id": "seg_083",
+        "sourceSegmentIndex": 82,
+        "startSec": 530.933,
+        "endSec": 535.633,
+        "subtitle": "It occurred to sb that...（中性表达，书面口语均可）",
+        "sourceText": "It occurred to sb that...（中性表达，书面口语均可）",
+        "type": "PHRASE_EXPLAIN",
+        "noteId": "n031",
+        "sentenceId": "s010",
+        "highlightMode": "focus"
+      },
+      {
+        "id": "seg_084",
+        "sourceSegmentIndex": 83,
+        "startSec": 535.966,
+        "endSec": 542.833,
+        "subtitle": "举个例子：It occurred to her that she had left the window open.（她突然意识到没关窗户）",
+        "sourceText": "举个例子：It occurred to her that she had left the window open.（她突然意识到没关窗户）",
+        "type": "PHRASE_EXPLAIN",
+        "noteId": "n031",
+        "sentenceId": "s010",
+        "highlightMode": "focus"
+      },
+      {
+        "id": "seg_085",
+        "sourceSegmentIndex": 84,
+        "startSec": 543.366,
+        "endSec": 547.933,
+        "subtitle": "It dawned on sb that...（强调恍然大悟、慢慢想明白）",
+        "sourceText": "It dawned on sb that...（强调恍然大悟、慢慢想明白）",
+        "type": "PHRASE_EXPLAIN",
+        "noteId": "n031",
+        "sentenceId": "s010",
+        "highlightMode": "focus"
+      },
+      {
+        "id": "seg_086",
+        "sourceSegmentIndex": 85,
+        "startSec": 548.666,
+        "endSec": 554.666,
+        "subtitle": "举个例子：It dawned on me that she was lying.（我才恍然大悟她在撒谎）",
+        "sourceText": "举个例子：It dawned on me that she was lying.（我才恍然大悟她在撒谎）",
+        "type": "PHRASE_EXPLAIN",
+        "noteId": "n031",
+        "sentenceId": "s010",
+        "highlightMode": "focus"
+      },
+      {
+        "id": "seg_087",
+        "sourceSegmentIndex": 86,
+        "startSec": 555.533,
+        "endSec": 572.533,
+        "subtitle": "stunt：本义是“特技、惊险动作”，日常口语里多表示噱头、滑稽表演、造势活动、刻意博眼球的行为，带贬义或调侃语气，和原文德思礼先生吐槽的语境完全契合。",
+        "sourceText": "stunt：本义是“特技、惊险动作”，日常口语里多表示噱头、滑稽表演、造势活动、刻意博眼球的行为，带贬义或调侃语气，和原文德思礼先生吐槽的语境完全契合。",
+        "type": "PHRASE_EXPLAIN",
+        "noteId": "n032",
+        "sentenceId": "s010",
+        "focusIndices": [
+          143
+        ],
+        "highlightMode": "focus"
+      },
+      {
+        "id": "seg_088",
+        "sourceSegmentIndex": 87,
+        "startSec": 572.766,
+        "endSec": 579.366,
+        "subtitle": "举个例子：This is just a publicity stunt for the new product.（这只是新品的宣传噱头罢了）",
+        "sourceText": "举个例子：This is just a publicity stunt for the new product.（这只是新品的宣传噱头罢了）",
+        "type": "PHRASE_EXPLAIN",
+        "noteId": "n032",
+        "sentenceId": "s010",
+        "focusIndices": [
+          143
+        ],
+        "highlightMode": "focus"
+      },
+      {
+        "id": "seg_089",
+        "sourceSegmentIndex": 88,
+        "startSec": 580.2,
+        "endSec": 589.366,
+        "subtitle": "举个例子：The movie has amazing car stunts.（这部电影的飞车特技超精彩）这里的stunt 就是指特技。",
+        "sourceText": "举个例子：The movie has amazing car stunts.（这部电影的飞车特技超精彩）这里的stunt 就是指特技。",
+        "type": "PHRASE_EXPLAIN",
+        "noteId": "n032",
+        "sentenceId": "s010",
+        "focusIndices": [
+          143
+        ],
+        "highlightMode": "focus"
+      },
+      {
+        "id": "seg_090",
+        "sourceSegmentIndex": 89,
+        "startSec": 589.833,
+        "endSec": 597.7,
+        "subtitle": "silly stunt 连用，就是“无聊的噱头、荒唐的作秀”，精准体现德思礼先生的不屑心态。",
+        "sourceText": "silly stunt 连用，就是“无聊的噱头、荒唐的作秀”，精准体现德思礼先生的不屑心态。",
+        "type": "PHRASE_EXPLAIN",
+        "noteId": "n033",
+        "sentenceId": "s010",
+        "focusIndices": [
+          142,
+          143
+        ],
+        "highlightMode": "focus"
+      },
+      {
+        "id": "seg_091",
+        "sourceSegmentIndex": 90,
+        "startSec": 598.3,
+        "endSec": 613.066,
+        "subtitle": "collecting for something：固定短语，意为“为某事募捐、筹钱”，是德思礼先生给自己找的合理解释，用来自我安慰这些怪人只是在做公益筹款，不是什么诡异存在。",
+        "sourceText": "collecting for something：固定短语，意为“为某事募捐、筹钱”，是德思礼先生给自己找的合理解释，用来自我安慰这些怪人只是在做公益筹款，不是什么诡异存在。",
+        "type": "PHRASE_EXPLAIN",
+        "noteId": "n034",
+        "sentenceId": "s010",
+        "focusIndices": [
+          149,
+          150,
+          151
+        ],
+        "highlightMode": "focus"
+      },
+      {
+        "id": "seg_092",
+        "sourceSegmentIndex": 91,
+        "startSec": 613.433,
+        "endSec": 616.7,
+        "subtitle": "日常募捐、筹钱的高频地道表达还有：",
+        "sourceText": "日常募捐、筹钱的高频地道表达还有：",
+        "type": "PHRASE_EXPLAIN",
+        "noteId": "n034",
+        "sentenceId": "s010",
+        "focusIndices": [
+          149,
+          150,
+          151
+        ],
+        "highlightMode": "focus"
+      },
+      {
+        "id": "seg_093",
+        "sourceSegmentIndex": 92,
+        "startSec": 616.866,
+        "endSec": 621.733,
+        "subtitle": "1.raise money for...（最通用，为……筹款）",
+        "sourceText": "1.raise money for...（最通用，为……筹款）",
+        "type": "PHRASE_EXPLAIN",
+        "noteId": "n034",
+        "sentenceId": "s010",
+        "focusIndices": [
+          149,
+          150,
+          151
+        ],
+        "highlightMode": "focus"
+      },
+      {
+        "id": "seg_094",
+        "sourceSegmentIndex": 93,
+        "startSec": 621.733,
+        "endSec": 628.066,
+        "subtitle": "举个例子：We are raising money for homeless animals.（我们在为流浪动物筹款）",
+        "sourceText": "举个例子：We are raising money for homeless animals.（我们在为流浪动物筹款）",
+        "type": "PHRASE_EXPLAIN",
+        "noteId": "n034",
+        "sentenceId": "s010",
+        "focusIndices": [
+          149,
+          150,
+          151
+        ],
+        "highlightMode": "focus"
+      },
+      {
+        "id": "seg_095",
+        "sourceSegmentIndex": 94,
+        "startSec": 628.2,
+        "endSec": 632.733,
+        "subtitle": "collect donations for...（募集捐款，更正式一点）",
+        "sourceText": "collect donations for...（募集捐款，更正式一点）",
+        "type": "PHRASE_EXPLAIN",
+        "noteId": "n034",
+        "sentenceId": "s010",
+        "focusIndices": [
+          149,
+          150,
+          151
+        ],
+        "highlightMode": "focus"
+      },
+      {
+        "id": "seg_096",
+        "sourceSegmentIndex": 95,
+        "startSec": 633.333,
+        "endSec": 638.866,
+        "subtitle": "fundraise for...（动词，募捐、筹资，公益场景常用）",
+        "sourceText": "fundraise for...（动词，募捐、筹资，公益场景常用）",
+        "type": "PHRASE_EXPLAIN",
+        "noteId": "n034",
+        "sentenceId": "s010",
+        "focusIndices": [
+          149,
+          150,
+          151
+        ],
+        "highlightMode": "focus"
+      },
+      {
+        "id": "seg_097",
+        "sourceSegmentIndex": 96,
+        "startSec": 639.066,
+        "endSec": 643.566,
+        "subtitle": "take up a collection for...（口语常用，凑钱、募捐）",
+        "sourceText": "take up a collection for...（口语常用，凑钱、募捐）",
+        "type": "PHRASE_EXPLAIN",
+        "noteId": "n034",
+        "sentenceId": "s010",
+        "focusIndices": [
+          149,
+          150,
+          151
+        ],
+        "highlightMode": "focus"
+      },
+      {
+        "id": "seg_098",
+        "sourceSegmentIndex": 97,
+        "startSec": 644.133,
+        "endSec": 651.933,
+        "subtitle": "整句意思是说：但他转念一想，这估计是什么无聊的噱头——这些人显然是在为某事募捐……",
+        "sourceText": "整句意思是说：但他转念一想，这估计是什么无聊的噱头——这些人显然是在为某事募捐……",
+        "type": "MEANING_EXPLAIN",
+        "noteId": "n035",
+        "sentenceId": "s010",
+        "highlightMode": "none"
+      },
+      {
+        "id": "seg_099",
+        "sourceSegmentIndex": 98,
+        "startSec": 652.133,
+        "endSec": 653.5,
+        "subtitle": "对，肯定是这样。",
+        "sourceText": "对，肯定是这样。",
+        "type": "MEANING_EXPLAIN",
+        "noteId": "n035",
+        "sentenceId": "s010",
+        "highlightMode": "none"
+      },
+      {
+        "id": "seg_100",
+        "sourceSegmentIndex": 99,
+        "startSec": 654.066,
+        "endSec": 655.4,
+        "subtitle": "先看第十一句。",
+        "sourceText": "先看第十一句。",
+        "type": "READING_CUE"
+      },
+      {
+        "id": "seg_101",
+        "sourceSegmentIndex": 100,
+        "startSec": 655.666,
+        "endSec": 665.433,
+        "subtitle": "The traffic moved on and a few minutes later, Mr. Dursley arrived in the Grunnings parking lot, his mind back on drills.",
+        "sourceText": "The traffic moved on and a few minutes later, Mr. Dursley arrived in the Grunnings parking lot, his mind back on drills.",
+        "type": "SENTENCE_READ",
+        "wordRange": [
+          158,
+          179
+        ],
+        "sentenceId": "s011",
+        "highlightMode": "progressive",
+        "progressUnit": "word"
+      },
+      {
+        "id": "seg_102",
+        "sourceSegmentIndex": 101,
+        "startSec": 665.833,
+        "endSec": 687.233,
+        "subtitle": "traffic moved on：先重点讲traffic这个词，这里不表示抽象的“交通”，而是特指路上行驶的所有车辆、车流，是是集合统称，涵盖路上所有机动车（轿车、货车等），描述整体车流状态，原文是堵车后“整体车流往前挪”。",
+        "sourceText": "traffic moved on：先重点讲traffic这个词，这里不表示抽象的“交通”，而是特指路上行驶的所有车辆、车流，是是集合统称，涵盖路上所有机动车（轿车、货车等），描述整体车流状态，原文是堵车后“整体车流往前挪”。",
+        "type": "PHRASE_EXPLAIN",
+        "noteId": "n036",
+        "sentenceId": "s011",
+        "focusIndices": [
+          159,
+          160,
+          161
+        ],
+        "highlightMode": "focus"
+      },
+      {
+        "id": "seg_103",
+        "sourceSegmentIndex": 102,
+        "startSec": 688.033,
+        "endSec": 695.166,
+        "subtitle": "延伸用法有：heavy traffic（车流量大、堵车），light traffic（车流稀少）",
+        "sourceText": "延伸用法有：heavy traffic（车流量大、堵车），light traffic（车流稀少）",
+        "type": "PHRASE_EXPLAIN",
+        "noteId": "n036",
+        "sentenceId": "s011",
+        "focusIndices": [
+          159,
+          160,
+          161
+        ],
+        "highlightMode": "focus"
+      },
+      {
+        "id": "seg_104",
+        "sourceSegmentIndex": 103,
+        "startSec": 695.7,
+        "endSec": 699.133,
+        "subtitle": "parking lot：固定短语，意为“停车场”；",
+        "sourceText": "parking lot：固定短语，意为“停车场”；",
+        "type": "PHRASE_EXPLAIN",
+        "noteId": "n037",
+        "sentenceId": "s011",
+        "focusIndices": [
+          173,
+          174
+        ],
+        "highlightMode": "focus"
+      },
+      {
+        "id": "seg_105",
+        "sourceSegmentIndex": 104,
+        "startSec": 699.933,
+        "endSec": 704.7,
+        "subtitle": "Grunnings是德思礼先生上班的公司名，直接保留即可。",
+        "sourceText": "Grunnings是德思礼先生上班的公司名，直接保留即可。",
+        "type": "PHRASE_EXPLAIN",
+        "noteId": "n037",
+        "sentenceId": "s011",
+        "focusIndices": [
+          173,
+          174
+        ],
+        "highlightMode": "focus"
+      },
+      {
+        "id": "seg_106",
+        "sourceSegmentIndex": 105,
+        "startSec": 705.066,
+        "endSec": 714.1,
+        "subtitle": "his mind back on drills：独立主格结构，意为“心思又回到了钻头生意上”，首尾呼应。",
+        "sourceText": "his mind back on drills：独立主格结构，意为“心思又回到了钻头生意上”，首尾呼应。",
+        "type": "PHRASE_EXPLAIN",
+        "noteId": "n038",
+        "sentenceId": "s011",
+        "focusIndices": [
+          175,
+          176,
+          177,
+          178,
+          179
+        ],
+        "highlightMode": "focus"
+      },
+      {
+        "id": "seg_107",
+        "sourceSegmentIndex": 106,
+        "startSec": 714.733,
+        "endSec": 725.566,
+        "subtitle": "整句意思是说：车流终于动了，几分钟后，德思礼先生抵达了格朗宁公司的停车场，心思也重新回到了钻头生意上。",
+        "sourceText": "整句意思是说：车流终于动了，几分钟后，德思礼先生抵达了格朗宁公司的停车场，心思也重新回到了钻头生意上。",
+        "type": "MEANING_EXPLAIN",
+        "noteId": "n039",
+        "sentenceId": "s011",
+        "highlightMode": "none"
+      },
+      {
+        "id": "seg_108",
+        "sourceSegmentIndex": 107,
+        "startSec": 726.3,
+        "endSec": 735.233,
+        "subtitle": "这段话承接上文的魔法异象，通过德思礼先生遇到披斗篷怪人的情节，进一步铺垫魔法世界的降临；",
+        "sourceText": "这段话承接上文的魔法异象，通过德思礼先生遇到披斗篷怪人的情节，进一步铺垫魔法世界的降临；",
+        "type": "SUMMARY",
+        "noteId": "n040",
+        "highlightMode": "none"
+      },
+      {
+        "id": "seg_109",
+        "sourceSegmentIndex": 108,
+        "startSec": 735.833,
+        "endSec": 751.0,
+        "subtitle": "作者用他的烦躁、鄙夷到自我安慰的心理，再次强化他排斥怪异、固守平庸的性格，同时让麻瓜世界与魔法世界的碰撞更明显，为后续剧情推进埋下伏笔。",
+        "sourceText": "作者用他的烦躁、鄙夷到自我安慰的心理，再次强化他排斥怪异、固守平庸的性格，同时让麻瓜世界与魔法世界的碰撞更明显，为后续剧情推进埋下伏笔。",
+        "type": "SUMMARY",
+        "noteId": "n040",
+        "highlightMode": "none"
+      },
+      {
+        "id": "seg_110",
+        "sourceSegmentIndex": 109,
+        "startSec": 751.766,
+        "endSec": 754.7,
+        "subtitle": "最后来整体读下这段原文：",
+        "sourceText": "最后来整体读下这段原文：",
+        "type": "READING_CUE"
+      },
+      {
+        "id": "seg_111",
+        "sourceSegmentIndex": 110,
+        "startSec": 754.7,
+        "endSec": 760.7,
+        "subtitle": "But on the edge of town, drills were driven out of his mind by something else.",
+        "sourceText": "But on the edge of town, drills were driven out of his mind by something else.",
+        "type": "PARAGRAPH_READ",
+        "wordRange": [
+          0,
+          15
+        ],
+        "sentenceId": "s001",
+        "highlightMode": "progressive",
+        "progressUnit": "word"
+      },
+      {
+        "id": "seg_112",
+        "sourceSegmentIndex": 111,
+        "startSec": 761.166,
+        "endSec": 770.3,
+        "subtitle": "As he sat in the usual morning traffic jam, he couldn't help noticing that there seemed to be a lot of strangely dressed people about.",
+        "sourceText": "As he sat in the usual morning traffic jam, he couldn't help noticing that there seemed to be a lot of strangely dressed people about.",
+        "type": "PARAGRAPH_READ",
+        "highlightMode": "progressive",
+        "progressUnit": "word"
+      },
+      {
+        "id": "seg_113",
+        "sourceSegmentIndex": 112,
+        "startSec": 770.966,
+        "endSec": 780.0,
+        "subtitle": "People in cloaks. Mr. Dursley couldn't bear people who dressed in funny clothes — the getups you saw on young people!",
+        "sourceText": "People in cloaks. Mr. Dursley couldn't bear people who dressed in funny clothes — the getups you saw on young people!",
+        "type": "PARAGRAPH_READ",
+        "highlightMode": "progressive",
+        "progressUnit": "word"
+      },
+      {
+        "id": "seg_114",
+        "sourceSegmentIndex": 113,
+        "startSec": 780.6,
+        "endSec": 783.8,
+        "subtitle": "He supposed this was some stupid new fashion.",
+        "sourceText": "He supposed this was some stupid new fashion.",
+        "type": "PARAGRAPH_READ",
+        "wordRange": [
+          62,
+          69
+        ],
+        "sentenceId": "s005",
+        "highlightMode": "progressive",
+        "progressUnit": "word"
+      },
+      {
+        "id": "seg_115",
+        "sourceSegmentIndex": 114,
+        "startSec": 784.366,
+        "endSec": 792.766,
+        "subtitle": "He drummed his fingers on the steering wheel and his eyes fell on a huddle of these weirdos standing quite close by.",
+        "sourceText": "He drummed his fingers on the steering wheel and his eyes fell on a huddle of these weirdos standing quite close by.",
+        "type": "PARAGRAPH_READ",
+        "wordRange": [
+          70,
+          91
+        ],
+        "sentenceId": "s006",
+        "highlightMode": "progressive",
+        "progressUnit": "word"
+      },
+      {
+        "id": "seg_116",
+        "sourceSegmentIndex": 115,
+        "startSec": 793.4,
+        "endSec": 802.0,
+        "subtitle": "They were whispering excitedly together. Mr. Dursley was enraged to see that a couple of them weren't young at all;",
+        "sourceText": "They were whispering excitedly together. Mr. Dursley was enraged to see that a couple of them weren't young at all;",
+        "type": "PARAGRAPH_READ",
+        "highlightMode": "progressive",
+        "progressUnit": "word"
+      },
+      {
+        "id": "seg_117",
+        "sourceSegmentIndex": 116,
+        "startSec": 802.566,
+        "endSec": 809.066,
+        "subtitle": "why, that man had to be older than he was, and wearing an emerald-green cloak!",
+        "sourceText": "why, that man had to be older than he was, and wearing an emerald-green cloak!",
+        "type": "PARAGRAPH_READ",
+        "wordRange": [
+          112,
+          126
+        ],
+        "sentenceId": "s008",
+        "highlightMode": "progressive",
+        "progressUnit": "word"
+      },
+      {
+        "id": "seg_118",
+        "sourceSegmentIndex": 117,
+        "startSec": 809.5,
+        "endSec": 810.633,
+        "subtitle": "The nerve of him!",
+        "sourceText": "The nerve of him!",
+        "type": "PARAGRAPH_READ",
+        "wordRange": [
+          127,
+          130
+        ],
+        "sentenceId": "s009",
+        "highlightMode": "progressive",
+        "progressUnit": "word"
+      },
+      {
+        "id": "seg_119",
+        "sourceSegmentIndex": 118,
+        "startSec": 811.033,
+        "endSec": 819.3,
+        "subtitle": "But then it struck Mr. Dursley that this was probably some silly stunt — these people were obviously collecting for something …",
+        "sourceText": "But then it struck Mr. Dursley that this was probably some silly stunt — these people were obviously collecting for something …",
+        "type": "PARAGRAPH_READ",
+        "highlightMode": "progressive",
+        "progressUnit": "word"
+      },
+      {
+        "id": "seg_120",
+        "sourceSegmentIndex": 119,
+        "startSec": 819.8,
+        "endSec": 822.066,
+        "subtitle": "yes, that would be it.",
+        "sourceText": "yes, that would be it.",
+        "type": "PARAGRAPH_READ",
+        "wordRange": [
+          153,
+          157
+        ],
+        "sentenceId": "s010",
+        "highlightMode": "progressive",
+        "progressUnit": "word"
+      },
+      {
+        "id": "seg_121",
+        "sourceSegmentIndex": 120,
+        "startSec": 822.533,
+        "endSec": 831.566,
+        "subtitle": "The traffic moved on and a few minutes later, Mr. Dursley arrived in the Grunnings parking lot, his mind back on drills.",
+        "sourceText": "The traffic moved on and a few minutes later, Mr. Dursley arrived in the Grunnings parking lot, his mind back on drills.",
+        "type": "PARAGRAPH_READ",
+        "wordRange": [
+          158,
+          179
+        ],
+        "sentenceId": "s011",
+        "highlightMode": "progressive",
+        "progressUnit": "word"
+      }
+    ]
+  }
+}

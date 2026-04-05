@@ -1,0 +1,4480 @@
+{
+  "version": "1.1",
+  "id": "hps01_ch01_03",
+  "meta": {
+    "series": "Harry Potter Close Reading",
+    "sourceName": "HPS01Chapter1_03",
+    "chapter": 1,
+    "chapterTitle": "The Boy Who Lived",
+    "episode": 3,
+    "sourceTimelineFile": "HPS01Chapter1_03.srt",
+    "sourceAudioFile": "HPS01Chapter1_03.mp3",
+    "generatedFrom": "schema-v1.1 rebuilt from HPS01Chapter1_03.srt with schema-anchor remap"
+  },
+  "text": "The Dursleys had everything they wanted, but they also had a secret, and their greatest fear was that somebody would discover it. They didn't think they could bear it if anyone found out about the Potters. Mrs. Potter was Mrs. Dursley's sister, but they hadn't met for several years; in fact, Mrs. Dursley pretended she didn't have a sister, because her sister and her good-for-nothing husband were as unDursleyish as it was possible to be. The Dursleys shuddered to think what the neighbors would say if the Potters arrived in the street. The Dursleys knew that the Potters had a small son, too, but they had never even seen him. This boy was another good reason for keeping the Potters away; they didn't want Dudley mixing with a child like that.",
+  "sentences": [
+    {
+      "id": "s001",
+      "range": [
+        0,
+        21
+      ],
+      "text": "The Dursleys had everything they wanted, but they also had a secret, and their greatest fear was that somebody would discover it."
+    },
+    {
+      "id": "s002",
+      "range": [
+        22,
+        35
+      ],
+      "text": "They didn't think they could bear it if anyone found out about the Potters."
+    },
+    {
+      "id": "s003",
+      "range": [
+        36,
+        74
+      ],
+      "text": "Mrs. Potter was Mrs. Dursley's sister, but they hadn't met for several years; in fact, Mrs. Dursley pretended she didn't have a sister, because her sister and her good-for-nothing husband were as unDursleyish as it was possible to be."
+    },
+    {
+      "id": "s004",
+      "range": [
+        75,
+        91
+      ],
+      "text": "The Dursleys shuddered to think what the neighbors would say if the Potters arrived in the street."
+    },
+    {
+      "id": "s005",
+      "range": [
+        92,
+        109
+      ],
+      "text": "The Dursleys knew that the Potters had a small son, too, but they had never even seen him."
+    },
+    {
+      "id": "s006",
+      "range": [
+        110,
+        130
+      ],
+      "text": "This boy was another good reason for keeping the Potters away; they didn't want Dudley mixing with a child like that."
+    }
+  ],
+  "words": [
+    {
+      "text": "The"
+    },
+    {
+      "text": "Dursleys"
+    },
+    {
+      "text": "had"
+    },
+    {
+      "text": "everything"
+    },
+    {
+      "text": "they"
+    },
+    {
+      "text": "wanted,"
+    },
+    {
+      "text": "but"
+    },
+    {
+      "text": "they"
+    },
+    {
+      "text": "also"
+    },
+    {
+      "text": "had"
+    },
+    {
+      "text": "a"
+    },
+    {
+      "text": "secret,"
+    },
+    {
+      "text": "and"
+    },
+    {
+      "text": "their"
+    },
+    {
+      "text": "greatest"
+    },
+    {
+      "text": "fear"
+    },
+    {
+      "text": "was"
+    },
+    {
+      "text": "that"
+    },
+    {
+      "text": "somebody"
+    },
+    {
+      "text": "would"
+    },
+    {
+      "text": "discover"
+    },
+    {
+      "text": "it."
+    },
+    {
+      "text": "They"
+    },
+    {
+      "text": "didn't"
+    },
+    {
+      "text": "think"
+    },
+    {
+      "text": "they"
+    },
+    {
+      "text": "could"
+    },
+    {
+      "text": "bear"
+    },
+    {
+      "text": "it"
+    },
+    {
+      "text": "if"
+    },
+    {
+      "text": "anyone"
+    },
+    {
+      "text": "found"
+    },
+    {
+      "text": "out"
+    },
+    {
+      "text": "about"
+    },
+    {
+      "text": "the"
+    },
+    {
+      "text": "Potters."
+    },
+    {
+      "text": "Mrs."
+    },
+    {
+      "text": "Potter"
+    },
+    {
+      "text": "was"
+    },
+    {
+      "text": "Mrs."
+    },
+    {
+      "text": "Dursley's"
+    },
+    {
+      "text": "sister,"
+    },
+    {
+      "text": "but"
+    },
+    {
+      "text": "they"
+    },
+    {
+      "text": "hadn't"
+    },
+    {
+      "text": "met"
+    },
+    {
+      "text": "for"
+    },
+    {
+      "text": "several"
+    },
+    {
+      "text": "years;"
+    },
+    {
+      "text": "in"
+    },
+    {
+      "text": "fact,"
+    },
+    {
+      "text": "Mrs."
+    },
+    {
+      "text": "Dursley"
+    },
+    {
+      "text": "pretended"
+    },
+    {
+      "text": "she"
+    },
+    {
+      "text": "didn't"
+    },
+    {
+      "text": "have"
+    },
+    {
+      "text": "a"
+    },
+    {
+      "text": "sister,"
+    },
+    {
+      "text": "because"
+    },
+    {
+      "text": "her"
+    },
+    {
+      "text": "sister"
+    },
+    {
+      "text": "and"
+    },
+    {
+      "text": "her"
+    },
+    {
+      "text": "good-for-nothing"
+    },
+    {
+      "text": "husband"
+    },
+    {
+      "text": "were"
+    },
+    {
+      "text": "as"
+    },
+    {
+      "text": "unDursleyish"
+    },
+    {
+      "text": "as"
+    },
+    {
+      "text": "it"
+    },
+    {
+      "text": "was"
+    },
+    {
+      "text": "possible"
+    },
+    {
+      "text": "to"
+    },
+    {
+      "text": "be."
+    },
+    {
+      "text": "The"
+    },
+    {
+      "text": "Dursleys"
+    },
+    {
+      "text": "shuddered"
+    },
+    {
+      "text": "to"
+    },
+    {
+      "text": "think"
+    },
+    {
+      "text": "what"
+    },
+    {
+      "text": "the"
+    },
+    {
+      "text": "neighbors"
+    },
+    {
+      "text": "would"
+    },
+    {
+      "text": "say"
+    },
+    {
+      "text": "if"
+    },
+    {
+      "text": "the"
+    },
+    {
+      "text": "Potters"
+    },
+    {
+      "text": "arrived"
+    },
+    {
+      "text": "in"
+    },
+    {
+      "text": "the"
+    },
+    {
+      "text": "street."
+    },
+    {
+      "text": "The"
+    },
+    {
+      "text": "Dursleys"
+    },
+    {
+      "text": "knew"
+    },
+    {
+      "text": "that"
+    },
+    {
+      "text": "the"
+    },
+    {
+      "text": "Potters"
+    },
+    {
+      "text": "had"
+    },
+    {
+      "text": "a"
+    },
+    {
+      "text": "small"
+    },
+    {
+      "text": "son,"
+    },
+    {
+      "text": "too,"
+    },
+    {
+      "text": "but"
+    },
+    {
+      "text": "they"
+    },
+    {
+      "text": "had"
+    },
+    {
+      "text": "never"
+    },
+    {
+      "text": "even"
+    },
+    {
+      "text": "seen"
+    },
+    {
+      "text": "him."
+    },
+    {
+      "text": "This"
+    },
+    {
+      "text": "boy"
+    },
+    {
+      "text": "was"
+    },
+    {
+      "text": "another"
+    },
+    {
+      "text": "good"
+    },
+    {
+      "text": "reason"
+    },
+    {
+      "text": "for"
+    },
+    {
+      "text": "keeping"
+    },
+    {
+      "text": "the"
+    },
+    {
+      "text": "Potters"
+    },
+    {
+      "text": "away;"
+    },
+    {
+      "text": "they"
+    },
+    {
+      "text": "didn't"
+    },
+    {
+      "text": "want"
+    },
+    {
+      "text": "Dudley"
+    },
+    {
+      "text": "mixing"
+    },
+    {
+      "text": "with"
+    },
+    {
+      "text": "a"
+    },
+    {
+      "text": "child"
+    },
+    {
+      "text": "like"
+    },
+    {
+      "text": "that."
+    }
+  ],
+  "notes": [
+    {
+      "id": "n001",
+      "type": "PHRASE",
+      "title": "the Dursleys",
+      "description": "the + 姓氏复数是英语里常见的指代方式，用来表示“某某一家人”或“某某夫妇”。the Dursleys 在这里不是单指一个人，而是统称德思礼一家。",
+      "focusIndices": [
+        0,
+        1
+      ]
+    },
+    {
+      "id": "n002",
+      "type": "EXPRESSION",
+      "title": "had everything they wanted",
+      "description": "had everything they wanted 字面是“拥有他们想要的一切”，实际强调的是生活条件优渥、物质上几乎没有欠缺，也为后文“他们仍然害怕某件事”形成反差。",
+      "focusIndices": [
+        2,
+        3,
+        4,
+        5
+      ]
+    },
+    {
+      "id": "n003",
+      "type": "PHRASE",
+      "title": "a secret",
+      "description": "a secret 指“一个秘密、不可告人的事”。这里是全文冲突的引子，说明德思礼一家表面体面安稳，实际上一直在刻意隐藏某件事。",
+      "focusIndices": [
+        10,
+        11
+      ]
+    },
+    {
+      "id": "n004",
+      "type": "EXPRESSION",
+      "title": "their greatest fear was that ...",
+      "description": "their greatest fear was that ... 表示“他们最大的恐惧是……”。that 后面引导表语从句，具体说明 fear 的内容；discover 比普通的 find 更强调“发现并揭露隐藏的真相”。",
+      "focusIndices": [
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20,
+        21
+      ]
+    },
+    {
+      "id": "n005",
+      "type": "TRANSLATION",
+      "title": "Sentence 1 Meaning",
+      "description": "这句话的意思是：德思礼一家样样不缺，日子过得很体面，但他们暗地里藏着一个秘密，而且最害怕的就是这个秘密被别人发现。"
+    },
+    {
+      "id": "n006",
+      "type": "EXPRESSION",
+      "title": "didn't think",
+      "description": "这里要讲的是 didn't think 体现出的否定转移。主语 + don't/doesn't/didn't + think/believe/expect 这类心理动词时，否定往往不是按字面去否定“想、认为”这个动作，而是转移到后面的判断上，所以不能生硬直译。像 They didn't think they could bear it，更自然的理解是“他们认为自己承受不了”，而不是“他们没有去想自己能不能承受”。",
+      "focusIndices": [
+        22,
+        23,
+        24
+      ]
+    },
+    {
+      "id": "n007",
+      "type": "PHRASE",
+      "title": "bear it",
+      "description": "bear 作动词时表示“忍受、承受”，多用于承受压力、痛苦、打击等。bear it 在这里不是身体上的“拿着它”，而是“受得了这件事”。",
+      "focusIndices": [
+        27,
+        28
+      ]
+    },
+    {
+      "id": "n008",
+      "type": "EXPRESSION",
+      "title": "find out about",
+      "description": "find out about 是固定搭配，表示“查明、打听到、发现某人或某事的底细”。它强调从隐藏状态到被获知，和全文“秘密被揭开”的语义非常贴合。",
+      "focusIndices": [
+        31,
+        32,
+        33
+      ]
+    },
+    {
+      "id": "n009",
+      "type": "PHRASE",
+      "title": "the Potters",
+      "description": "the Potters 和前面的 the Dursleys 一样，都是“the + 姓氏复数”的用法，表示“波特一家”或“波特夫妇”，不是只指某一个姓 Potter 的人。",
+      "focusIndices": [
+        34,
+        35
+      ]
+    },
+    {
+      "id": "n010",
+      "type": "TRANSLATION",
+      "title": "Sentence 2 Meaning",
+      "description": "这句话的意思是：他们觉得，一旦有人发现了波特一家的情况，他们是绝对承受不了的。"
+    },
+    {
+      "id": "n011",
+      "type": "PHRASE",
+      "title": "in fact",
+      "description": "in fact 表示“事实上、其实”，常用于补充更真实、更直接的信息。这里它把前面的“多年没见”进一步推进成“干脆装作没有这个妹妹”。",
+      "focusIndices": [
+        49,
+        50
+      ]
+    },
+    {
+      "id": "n012",
+      "type": "EXPRESSION",
+      "title": "pretended she didn't have a sister",
+      "description": "pretend 表示“假装、装作”。pretended she didn't have a sister 的意思不是简单地“不提妹妹”，而是刻意在身份层面否认这层亲属关系，语气很绝。",
+      "focusIndices": [
+        53,
+        54,
+        55,
+        56,
+        57,
+        58
+      ]
+    },
+    {
+      "id": "n013",
+      "type": "PHRASE",
+      "title": "good-for-nothing",
+      "description": "good-for-nothing 是强烈的贬义表达，表示“没出息的、不中用的”。放在 husband 前面，是从德思礼家的视角给这个丈夫贴上轻蔑标签。",
+      "focusIndices": [
+        64,
+        65
+      ]
+    },
+    {
+      "id": "n014",
+      "type": "EXPRESSION",
+      "title": "as unDursleyish as it was possible to be",
+      "description": "unDursleyish 是作者自造词，由 Dursley 加后缀 -ish 再加否定前缀 un- 构成，表示“不像德思礼家的”。as ... as it was possible to be 是强调结构，表示“到了极点、尽可能地……”。整段合起来就是“和德思礼家格格不入到了极点”。",
+      "focusIndices": [
+        67,
+        68,
+        69,
+        70,
+        71,
+        72,
+        73,
+        74
+      ]
+    },
+    {
+      "id": "n015",
+      "type": "TRANSLATION",
+      "title": "Sentence 3 Meaning",
+      "description": "这句话的意思是：波特太太是德思礼太太的妹妹，但两家已经多年没有来往；事实上，德思礼太太甚至装作自己根本没有这个妹妹，因为妹妹和她那位“没出息”的丈夫，怎么看都和德思礼家的做派完全不一样。"
+    },
+    {
+      "id": "n016",
+      "type": "EXPRESSION",
+      "title": "shuddered",
+      "description": "shudder 作动词时表示“（因恐惧、厌恶、寒冷等）发抖、打寒战”。这里用过去式 shuddered，强调德思礼夫妇一想到波特一家可能出现在街上，就已经紧张到发抖，语气比普通的 afraid 更强。",
+      "focusIndices": [
+        77
+      ]
+    },
+    {
+      "id": "n017",
+      "type": "PHRASE",
+      "title": "what the neighbors would say",
+      "description": "what the neighbors would say 是宾语从句，字面是“邻居们会说什么”。在这里它重点不是内容本身，而是德思礼一家极度在意旁人议论和社会眼光。",
+      "focusIndices": [
+        80,
+        81,
+        82,
+        83,
+        84
+      ]
+    },
+    {
+      "id": "n018",
+      "type": "TRANSLATION",
+      "title": "Sentence 4 Meaning",
+      "description": "这句话的意思是：德思礼夫妇一想到波特一家如果出现在这条街上，邻居们会怎么议论，就吓得发抖。"
+    },
+    {
+      "id": "n019",
+      "type": "GRAMMAR",
+      "title": "Sentence 5 Structure",
+      "description": "第五句由“主句 + that 宾语从句 + but 转折分句”构成。前半部分说明德思礼夫妇其实知道波特一家有个孩子，后半部分用 but 强调他们明知如此，却连见都没见过他。",
+      "blocks": [
+        {
+          "text": "The Dursleys knew",
+          "label": "主句"
+        },
+        {
+          "text": "that the Potters had a small son, too,",
+          "label": "宾语从句"
+        },
+        {
+          "text": "but they had never even seen him.",
+          "label": "转折分句"
+        }
+      ]
+    },
+    {
+      "id": "n020",
+      "type": "PHRASE",
+      "title": "never even",
+      "description": "never even 是加强语气的搭配，表示“甚至从来都没有”。这里它强化的是冷漠和疏远，说明德思礼一家不仅知道这个孩子的存在，而且长期刻意不接触他。",
+      "focusIndices": [
+        106,
+        107
+      ]
+    },
+    {
+      "id": "n021",
+      "type": "TRANSLATION",
+      "title": "Sentence 5 Meaning",
+      "description": "这句话的意思是：德思礼夫妇知道波特一家也有个小儿子，可他们甚至从来都没有见过这个孩子。"
+    },
+    {
+      "id": "n022",
+      "type": "EXPRESSION",
+      "title": "another good reason for keeping the Potters away",
+      "description": "another good reason for doing sth 表示“做某事的另一个充分理由”。keeping the Potters away 说明这个男孩的存在，也成了他们继续疏远波特一家的原因。",
+      "focusIndices": [
+        113,
+        114,
+        115,
+        116,
+        117,
+        118,
+        119,
+        120
+      ]
+    },
+    {
+      "id": "n023",
+      "type": "PHRASE",
+      "title": "mixing with a child like that",
+      "description": "mix with sb 表示“与某人来往、混在一起”。在中性语境里可以只是正常交往，但这里带有明显贬义，暗示德思礼夫妇认为哈利是“不该接触的那种孩子”。",
+      "focusIndices": [
+        125,
+        126,
+        127,
+        128,
+        129,
+        130
+      ]
+    },
+    {
+      "id": "n024",
+      "type": "GRAMMAR",
+      "title": "want sb doing sth",
+      "description": "want sb doing sth 表示“想让某人处于某种行为状态”，在否定句里常带有明显的阻止、排斥意味。they didn't want Dudley mixing ... 不是单纯陈述事实，而是强调他们强烈不愿达力和那样的孩子来往。",
+      "blocks": [
+        {
+          "text": "they didn't want",
+          "label": "谓语部分"
+        },
+        {
+          "text": "Dudley",
+          "label": "宾语"
+        },
+        {
+          "text": "mixing with a child like that",
+          "label": "宾补"
+        }
+      ]
+    },
+    {
+      "id": "n025",
+      "type": "TRANSLATION",
+      "title": "Sentence 6 Meaning",
+      "description": "这句话的意思是：这个男孩也是他们疏远波特一家的另一个理由，因为他们一点也不想让达力和这种孩子有任何来往。"
+    },
+    {
+      "id": "n026",
+      "type": "SUMMARY",
+      "title": "Paragraph Summary",
+      "description": "这一段进一步揭开了德思礼一家的秘密和恐惧：他们一方面享受着安稳体面的生活，另一方面又极力掩盖与波特一家的关系，害怕外界发现这层联系。文本通过“秘密”“恐惧”“邻居的眼光”和“对哈利的排斥”，把德思礼夫妇的势利、冷漠与狭隘刻画得非常鲜明。"
+    }
+  ],
+  "audioTimeline": {
+    "audioSrc": "HPS01Chapter1_03.wav",
+    "durationSec": 590.066,
+    "segmentCount": 228,
+    "hasWordTimestamps": false,
+    "source": "srt_recut_with_schema_anchor_remap",
+    "sourceTimelineFile": "HPS01Chapter1_03.srt",
+    "sourceAudioFile": "HPS01Chapter1_03.mp3",
+    "correction": {
+      "status": "corrected_from_source",
+      "method": "resegmented_from_srt_with_note_sentence_anchor_remap_word_timings_removed_and_apostrophes_normalized"
+    },
+    "segments": [
+      {
+        "id": "seg_001",
+        "sourceSegmentIndex": 0,
+        "startSec": 0.233,
+        "endSec": 3.1,
+        "subtitle": "今天我们继续看一下第一章第三段",
+        "sourceText": "今天我们继续看一下第一章第三段",
+        "type": "INTRO"
+      },
+      {
+        "id": "seg_002",
+        "sourceSegmentIndex": 1,
+        "startSec": 3.1,
+        "endSec": 4.2,
+        "subtitle": "先看下原文",
+        "sourceText": "先看下原文",
+        "type": "READING_CUE"
+      },
+      {
+        "id": "seg_003",
+        "sourceSegmentIndex": 2,
+        "startSec": 4.2,
+        "endSec": 6.3,
+        "subtitle": "然后我们再逐句讲解",
+        "sourceText": "然后我们再逐句讲解",
+        "type": "READING_CUE"
+      },
+      {
+        "id": "seg_004",
+        "sourceSegmentIndex": 3,
+        "startSec": 6.733,
+        "endSec": 9.5,
+        "subtitle": "The Dursleys had everything they wanted,",
+        "sourceText": "The Dursleys had everything they wanted,",
+        "type": "PARAGRAPH_READ",
+        "highlightMode": "progressive",
+        "progressUnit": "word",
+        "wordRange": [
+          0,
+          5
+        ],
+        "sentenceId": "s001"
+      },
+      {
+        "id": "seg_005",
+        "sourceSegmentIndex": 4,
+        "startSec": 9.666,
+        "endSec": 11.8,
+        "subtitle": "but they also had a secret,",
+        "sourceText": "but they also had a secret,",
+        "type": "PARAGRAPH_READ",
+        "highlightMode": "progressive",
+        "progressUnit": "word",
+        "wordRange": [
+          6,
+          11
+        ],
+        "sentenceId": "s001"
+      },
+      {
+        "id": "seg_006",
+        "sourceSegmentIndex": 5,
+        "startSec": 11.866,
+        "endSec": 15.533,
+        "subtitle": "and their greatest fear was that somebody would discover it.",
+        "sourceText": "and their greatest fear was that somebody would discover it.",
+        "type": "PARAGRAPH_READ",
+        "highlightMode": "progressive",
+        "progressUnit": "word",
+        "wordRange": [
+          12,
+          21
+        ],
+        "sentenceId": "s001"
+      },
+      {
+        "id": "seg_007",
+        "sourceSegmentIndex": 6,
+        "startSec": 15.833,
+        "endSec": 17.7,
+        "subtitle": "They didn't think they could bear it",
+        "sourceText": "They didn't think they could bear it",
+        "type": "PARAGRAPH_READ",
+        "highlightMode": "progressive",
+        "progressUnit": "word",
+        "wordRange": [
+          22,
+          28
+        ],
+        "sentenceId": "s002"
+      },
+      {
+        "id": "seg_008",
+        "sourceSegmentIndex": 7,
+        "startSec": 17.7,
+        "endSec": 20.4,
+        "subtitle": "if anyone found out about the Potters.",
+        "sourceText": "if anyone found out about the Potters.",
+        "type": "PARAGRAPH_READ",
+        "highlightMode": "progressive",
+        "progressUnit": "word",
+        "wordRange": [
+          29,
+          35
+        ],
+        "sentenceId": "s002"
+      },
+      {
+        "id": "seg_009",
+        "sourceSegmentIndex": 8,
+        "startSec": 20.733,
+        "endSec": 23.933,
+        "subtitle": "Mrs. Potter was Mrs. Dursley's sister,",
+        "sourceText": "Mrs. Potter was Mrs. Dursley's sister,",
+        "type": "PARAGRAPH_READ",
+        "highlightMode": "progressive",
+        "progressUnit": "word",
+        "wordRange": [
+          36,
+          41
+        ],
+        "sentenceId": "s003"
+      },
+      {
+        "id": "seg_010",
+        "sourceSegmentIndex": 9,
+        "startSec": 24.066,
+        "endSec": 27.333,
+        "subtitle": "but they hadn't met for several years;",
+        "sourceText": "but they hadn't met for several years;",
+        "type": "PARAGRAPH_READ",
+        "highlightMode": "progressive",
+        "progressUnit": "word",
+        "wordRange": [
+          42,
+          48
+        ],
+        "sentenceId": "s003"
+      },
+      {
+        "id": "seg_011",
+        "sourceSegmentIndex": 10,
+        "startSec": 27.366,
+        "endSec": 31.733,
+        "subtitle": "in fact, Mrs. Dursley pretended she didn't have a sister,",
+        "sourceText": "in fact, Mrs. Dursley pretended she didn't have a sister,",
+        "type": "PARAGRAPH_READ",
+        "highlightMode": "progressive",
+        "progressUnit": "word",
+        "wordRange": [
+          49,
+          58
+        ],
+        "sentenceId": "s003"
+      },
+      {
+        "id": "seg_012",
+        "sourceSegmentIndex": 11,
+        "startSec": 31.866,
+        "endSec": 34.2,
+        "subtitle": "because her sister and her good-for-nothing",
+        "sourceText": "because her sister and her good-for-nothing",
+        "type": "PARAGRAPH_READ",
+        "highlightMode": "progressive",
+        "progressUnit": "word",
+        "wordRange": [
+          59,
+          64
+        ],
+        "sentenceId": "s003"
+      },
+      {
+        "id": "seg_013",
+        "sourceSegmentIndex": 12,
+        "startSec": 34.2,
+        "endSec": 36.933,
+        "subtitle": "husband were as unDursleyish",
+        "sourceText": "husband were as unDursleyish",
+        "type": "PARAGRAPH_READ",
+        "highlightMode": "progressive",
+        "progressUnit": "word",
+        "wordRange": [
+          65,
+          68
+        ],
+        "sentenceId": "s003"
+      },
+      {
+        "id": "seg_014",
+        "sourceSegmentIndex": 13,
+        "startSec": 36.933,
+        "endSec": 38.866,
+        "subtitle": "as it was possible to be.",
+        "sourceText": "as it was possible to be.",
+        "type": "PARAGRAPH_READ",
+        "highlightMode": "progressive",
+        "progressUnit": "word",
+        "wordRange": [
+          69,
+          74
+        ],
+        "sentenceId": "s003"
+      },
+      {
+        "id": "seg_015",
+        "sourceSegmentIndex": 14,
+        "startSec": 39.266,
+        "endSec": 42.5,
+        "subtitle": "The Dursleys shuddered to think what the neighbors would say",
+        "sourceText": "The Dursleys shuddered to think what the neighbors would say",
+        "type": "PARAGRAPH_READ",
+        "highlightMode": "progressive",
+        "progressUnit": "word",
+        "wordRange": [
+          75,
+          84
+        ],
+        "sentenceId": "s004"
+      },
+      {
+        "id": "seg_016",
+        "sourceSegmentIndex": 15,
+        "startSec": 42.5,
+        "endSec": 45.133,
+        "subtitle": "if the Potters arrived in the street.",
+        "sourceText": "if the Potters arrived in the street.",
+        "type": "PARAGRAPH_READ",
+        "highlightMode": "progressive",
+        "progressUnit": "word",
+        "wordRange": [
+          85,
+          91
+        ],
+        "sentenceId": "s004"
+      },
+      {
+        "id": "seg_017",
+        "sourceSegmentIndex": 16,
+        "startSec": 45.5,
+        "endSec": 49.433,
+        "subtitle": "The Dursleys knew that the Potters had a small son, too,",
+        "sourceText": "The Dursleys knew that the Potters had a small son, too,",
+        "type": "PARAGRAPH_READ",
+        "highlightMode": "progressive",
+        "progressUnit": "word",
+        "wordRange": [
+          92,
+          102
+        ],
+        "sentenceId": "s005"
+      },
+      {
+        "id": "seg_018",
+        "sourceSegmentIndex": 17,
+        "startSec": 49.6,
+        "endSec": 51.833,
+        "subtitle": "but they had never even seen him.",
+        "sourceText": "but they had never even seen him.",
+        "type": "PARAGRAPH_READ",
+        "highlightMode": "progressive",
+        "progressUnit": "word",
+        "wordRange": [
+          103,
+          109
+        ],
+        "sentenceId": "s005"
+      },
+      {
+        "id": "seg_019",
+        "sourceSegmentIndex": 18,
+        "startSec": 52.133,
+        "endSec": 56.1,
+        "subtitle": "This boy was another good reason for keeping the Potters away;",
+        "sourceText": "This boy was another good reason for keeping the Potters away;",
+        "type": "PARAGRAPH_READ",
+        "highlightMode": "progressive",
+        "progressUnit": "word",
+        "wordRange": [
+          110,
+          120
+        ],
+        "sentenceId": "s006"
+      },
+      {
+        "id": "seg_020",
+        "sourceSegmentIndex": 19,
+        "startSec": 56.3,
+        "endSec": 60.033,
+        "subtitle": "they didn't want Dudley mixing with a child like that.",
+        "sourceText": "they didn't want Dudley mixing with a child like that.",
+        "type": "PARAGRAPH_READ",
+        "highlightMode": "progressive",
+        "progressUnit": "word",
+        "wordRange": [
+          121,
+          130
+        ],
+        "sentenceId": "s006"
+      },
+      {
+        "id": "seg_021",
+        "sourceSegmentIndex": 20,
+        "startSec": 60.466,
+        "endSec": 61.666,
+        "subtitle": "先看第一句",
+        "sourceText": "先看第一句",
+        "type": "READING_CUE"
+      },
+      {
+        "id": "seg_022",
+        "sourceSegmentIndex": 21,
+        "startSec": 61.933,
+        "endSec": 64.833,
+        "subtitle": "The Dursleys had everything they wanted,",
+        "sourceText": "The Dursleys had everything they wanted,",
+        "type": "SENTENCE_READ",
+        "highlightMode": "progressive",
+        "progressUnit": "word",
+        "wordRange": [
+          0,
+          5
+        ],
+        "sentenceId": "s001"
+      },
+      {
+        "id": "seg_023",
+        "sourceSegmentIndex": 22,
+        "startSec": 64.9,
+        "endSec": 67.133,
+        "subtitle": "but they also had a secret,",
+        "sourceText": "but they also had a secret,",
+        "type": "SENTENCE_READ",
+        "highlightMode": "progressive",
+        "progressUnit": "word",
+        "wordRange": [
+          6,
+          11
+        ],
+        "sentenceId": "s001"
+      },
+      {
+        "id": "seg_024",
+        "sourceSegmentIndex": 23,
+        "startSec": 67.133,
+        "endSec": 71,
+        "subtitle": "and their greatest fear was that somebody would discover it.",
+        "sourceText": "and their greatest fear was that somebody would discover it.",
+        "type": "SENTENCE_READ",
+        "highlightMode": "progressive",
+        "progressUnit": "word",
+        "wordRange": [
+          12,
+          21
+        ],
+        "sentenceId": "s001"
+      },
+      {
+        "id": "seg_025",
+        "sourceSegmentIndex": 24,
+        "startSec": 71.3,
+        "endSec": 72.4,
+        "subtitle": "首先开头",
+        "sourceText": "首先开头",
+        "type": "PHRASE_EXPLAIN",
+        "noteId": "n001",
+        "sentenceId": "s001",
+        "focusIndices": [
+          0,
+          1
+        ],
+        "highlightMode": "focus"
+      },
+      {
+        "id": "seg_026",
+        "sourceSegmentIndex": 25,
+        "startSec": 72.4,
+        "endSec": 75.1,
+        "subtitle": "the Dursleys,德思礼夫妇",
+        "sourceText": "the Dursleys,德思礼夫妇",
+        "type": "PHRASE_EXPLAIN",
+        "noteId": "n001",
+        "sentenceId": "s001",
+        "focusIndices": [
+          0,
+          1
+        ],
+        "highlightMode": "focus"
+      },
+      {
+        "id": "seg_027",
+        "sourceSegmentIndex": 26,
+        "startSec": 75.1,
+        "endSec": 77.466,
+        "subtitle": "姓氏末尾直接加s",
+        "sourceText": "姓氏末尾直接加s",
+        "type": "PHRASE_EXPLAIN",
+        "noteId": "n001",
+        "sentenceId": "s001",
+        "focusIndices": [
+          0,
+          1
+        ],
+        "highlightMode": "focus"
+      },
+      {
+        "id": "seg_028",
+        "sourceSegmentIndex": 27,
+        "startSec": 77.6,
+        "endSec": 80.133,
+        "subtitle": "前面搭配定冠词the",
+        "sourceText": "前面搭配定冠词the",
+        "type": "PHRASE_EXPLAIN",
+        "noteId": "n001",
+        "sentenceId": "s001",
+        "focusIndices": [
+          0,
+          1
+        ],
+        "highlightMode": "focus"
+      },
+      {
+        "id": "seg_029",
+        "sourceSegmentIndex": 28,
+        "startSec": 80.133,
+        "endSec": 82,
+        "subtitle": "就是指代这一家人",
+        "sourceText": "就是指代这一家人",
+        "type": "PHRASE_EXPLAIN",
+        "noteId": "n001",
+        "sentenceId": "s001",
+        "focusIndices": [
+          0,
+          1
+        ],
+        "highlightMode": "focus"
+      },
+      {
+        "id": "seg_030",
+        "sourceSegmentIndex": 29,
+        "startSec": 82.066,
+        "endSec": 85.1,
+        "subtitle": "属于日常口语和阅读里的高频用法",
+        "sourceText": "属于日常口语和阅读里的高频用法",
+        "type": "PHRASE_EXPLAIN",
+        "noteId": "n001",
+        "sentenceId": "s001",
+        "focusIndices": [
+          0,
+          1
+        ],
+        "highlightMode": "focus"
+      },
+      {
+        "id": "seg_031",
+        "sourceSegmentIndex": 30,
+        "startSec": 85.1,
+        "endSec": 87.433,
+        "subtitle": "专门用来统称夫妻二人",
+        "sourceText": "专门用来统称夫妻二人",
+        "type": "PHRASE_EXPLAIN",
+        "noteId": "n001",
+        "sentenceId": "s001",
+        "focusIndices": [
+          0,
+          1
+        ],
+        "highlightMode": "focus"
+      },
+      {
+        "id": "seg_032",
+        "sourceSegmentIndex": 31,
+        "startSec": 87.433,
+        "endSec": 89.6,
+        "subtitle": "或者整个家庭成员",
+        "sourceText": "或者整个家庭成员",
+        "type": "PHRASE_EXPLAIN",
+        "noteId": "n001",
+        "sentenceId": "s001",
+        "focusIndices": [
+          0,
+          1
+        ],
+        "highlightMode": "focus"
+      },
+      {
+        "id": "seg_033",
+        "sourceSegmentIndex": 32,
+        "startSec": 89.8,
+        "endSec": 93.266,
+        "subtitle": "比如the Smiths就是史密斯一家",
+        "sourceText": "比如the Smiths就是史密斯一家",
+        "type": "PHRASE_EXPLAIN",
+        "noteId": "n002",
+        "sentenceId": "s001",
+        "focusIndices": [
+          2,
+          3,
+          4,
+          5
+        ],
+        "highlightMode": "focus"
+      },
+      {
+        "id": "seg_034",
+        "sourceSegmentIndex": 33,
+        "startSec": 93.466,
+        "endSec": 96.633,
+        "subtitle": "然后是had everything they wanted",
+        "sourceText": "然后是had everything they wanted",
+        "type": "PHRASE_EXPLAIN",
+        "noteId": "n002",
+        "sentenceId": "s001",
+        "focusIndices": [
+          2,
+          3,
+          4,
+          5
+        ],
+        "highlightMode": "focus"
+      },
+      {
+        "id": "seg_035",
+        "sourceSegmentIndex": 34,
+        "startSec": 96.733,
+        "endSec": 100,
+        "subtitle": "直译就是拥有他们想要的一切",
+        "sourceText": "直译就是拥有他们想要的一切",
+        "type": "PHRASE_EXPLAIN",
+        "noteId": "n002",
+        "sentenceId": "s001",
+        "focusIndices": [
+          2,
+          3,
+          4,
+          5
+        ],
+        "highlightMode": "focus"
+      },
+      {
+        "id": "seg_036",
+        "sourceSegmentIndex": 35,
+        "startSec": 100,
+        "endSec": 102.466,
+        "subtitle": "说白了就是要啥有啥",
+        "sourceText": "说白了就是要啥有啥",
+        "type": "PHRASE_EXPLAIN",
+        "noteId": "n002",
+        "sentenceId": "s001",
+        "focusIndices": [
+          2,
+          3,
+          4,
+          5
+        ],
+        "highlightMode": "focus"
+      },
+      {
+        "id": "seg_037",
+        "sourceSegmentIndex": 36,
+        "startSec": 102.466,
+        "endSec": 104.633,
+        "subtitle": "物质生活极尽圆满",
+        "sourceText": "物质生活极尽圆满",
+        "type": "PHRASE_EXPLAIN",
+        "noteId": "n002",
+        "sentenceId": "s001",
+        "focusIndices": [
+          2,
+          3,
+          4,
+          5
+        ],
+        "highlightMode": "focus"
+      },
+      {
+        "id": "seg_038",
+        "sourceSegmentIndex": 37,
+        "startSec": 104.733,
+        "endSec": 107.233,
+        "subtitle": "紧接着but表转折",
+        "sourceText": "紧接着but表转折",
+        "type": "PHRASE_EXPLAIN",
+        "noteId": "n003",
+        "sentenceId": "s001",
+        "focusIndices": [
+          10,
+          11
+        ],
+        "highlightMode": "focus"
+      },
+      {
+        "id": "seg_039",
+        "sourceSegmentIndex": 38,
+        "startSec": 107.233,
+        "endSec": 110.133,
+        "subtitle": "引出核心冲突they also had",
+        "sourceText": "引出核心冲突they also had",
+        "type": "PHRASE_EXPLAIN",
+        "noteId": "n003",
+        "sentenceId": "s001",
+        "focusIndices": [
+          10,
+          11
+        ],
+        "highlightMode": "focus"
+      },
+      {
+        "id": "seg_040",
+        "sourceSegmentIndex": 39,
+        "startSec": 110.133,
+        "endSec": 113.033,
+        "subtitle": "a secret他们还藏着一个秘密",
+        "sourceText": "a secret他们还藏着一个秘密",
+        "type": "PHRASE_EXPLAIN",
+        "noteId": "n003",
+        "sentenceId": "s001",
+        "focusIndices": [
+          10,
+          11
+        ],
+        "highlightMode": "focus"
+      },
+      {
+        "id": "seg_041",
+        "sourceSegmentIndex": 40,
+        "startSec": 113.2,
+        "endSec": 117.033,
+        "subtitle": "后半句their greatest fear was that that",
+        "sourceText": "后半句their greatest fear was that that",
+        "type": "PHRASE_EXPLAIN",
+        "noteId": "n004",
+        "sentenceId": "s001",
+        "focusIndices": [
+          13,
+          14,
+          15,
+          16,
+          17,
+          18,
+          19,
+          20,
+          21
+        ],
+        "highlightMode": "focus"
+      },
+      {
+        "id": "seg_042",
+        "sourceSegmentIndex": 41,
+        "startSec": 117.033,
+        "endSec": 118.666,
+        "subtitle": "引导表语从句",
+        "sourceText": "引导表语从句",
+        "type": "PHRASE_EXPLAIN",
+        "noteId": "n004",
+        "sentenceId": "s001",
+        "focusIndices": [
+          13,
+          14,
+          15,
+          16,
+          17,
+          18,
+          19,
+          20,
+          21
+        ],
+        "highlightMode": "focus"
+      },
+      {
+        "id": "seg_043",
+        "sourceSegmentIndex": 42,
+        "startSec": 118.666,
+        "endSec": 120.433,
+        "subtitle": "交代恐惧的内容",
+        "sourceText": "交代恐惧的内容",
+        "type": "PHRASE_EXPLAIN",
+        "noteId": "n004",
+        "sentenceId": "s001",
+        "focusIndices": [
+          13,
+          14,
+          15,
+          16,
+          17,
+          18,
+          19,
+          20,
+          21
+        ],
+        "highlightMode": "focus"
+      },
+      {
+        "id": "seg_044",
+        "sourceSegmentIndex": 43,
+        "startSec": 120.7,
+        "endSec": 123.6,
+        "subtitle": "greatest fear就是最大的恐惧",
+        "sourceText": "greatest fear就是最大的恐惧",
+        "type": "PHRASE_EXPLAIN",
+        "noteId": "n004",
+        "sentenceId": "s001",
+        "focusIndices": [
+          13,
+          14,
+          15,
+          16,
+          17,
+          18,
+          19,
+          20,
+          21
+        ],
+        "highlightMode": "focus"
+      },
+      {
+        "id": "seg_045",
+        "sourceSegmentIndex": 44,
+        "startSec": 123.6,
+        "endSec": 124.933,
+        "subtitle": "最担心的事",
+        "sourceText": "最担心的事",
+        "type": "PHRASE_EXPLAIN",
+        "noteId": "n004",
+        "sentenceId": "s001",
+        "focusIndices": [
+          13,
+          14,
+          15,
+          16,
+          17,
+          18,
+          19,
+          20,
+          21
+        ],
+        "highlightMode": "focus"
+      },
+      {
+        "id": "seg_046",
+        "sourceSegmentIndex": 45,
+        "startSec": 125.066,
+        "endSec": 127.4,
+        "subtitle": "discover是发现揭穿",
+        "sourceText": "discover是发现揭穿",
+        "type": "PHRASE_EXPLAIN",
+        "noteId": "n004",
+        "sentenceId": "s001",
+        "focusIndices": [
+          13,
+          14,
+          15,
+          16,
+          17,
+          18,
+          19,
+          20,
+          21
+        ],
+        "highlightMode": "focus"
+      },
+      {
+        "id": "seg_047",
+        "sourceSegmentIndex": 46,
+        "startSec": 127.4,
+        "endSec": 129.7,
+        "subtitle": "比普通的find语气更重",
+        "sourceText": "比普通的find语气更重",
+        "type": "PHRASE_EXPLAIN",
+        "noteId": "n004",
+        "sentenceId": "s001",
+        "focusIndices": [
+          13,
+          14,
+          15,
+          16,
+          17,
+          18,
+          19,
+          20,
+          21
+        ],
+        "highlightMode": "focus"
+      },
+      {
+        "id": "seg_048",
+        "sourceSegmentIndex": 47,
+        "startSec": 129.8,
+        "endSec": 131.6,
+        "subtitle": "侧重揭露秘密",
+        "sourceText": "侧重揭露秘密",
+        "type": "PHRASE_EXPLAIN",
+        "noteId": "n004",
+        "sentenceId": "s001",
+        "focusIndices": [
+          13,
+          14,
+          15,
+          16,
+          17,
+          18,
+          19,
+          20,
+          21
+        ],
+        "highlightMode": "focus"
+      },
+      {
+        "id": "seg_049",
+        "sourceSegmentIndex": 48,
+        "startSec": 131.7,
+        "endSec": 132.6,
+        "subtitle": "整句话连起来",
+        "sourceText": "整句话连起来",
+        "type": "MEANING_EXPLAIN",
+        "noteId": "n005",
+        "sentenceId": "s001"
+      },
+      {
+        "id": "seg_050",
+        "sourceSegmentIndex": 49,
+        "startSec": 132.6,
+        "endSec": 135.833,
+        "subtitle": "就是德思礼夫妇要啥有啥",
+        "sourceText": "就是德思礼夫妇要啥有啥",
+        "type": "MEANING_EXPLAIN",
+        "noteId": "n005",
+        "sentenceId": "s001"
+      },
+      {
+        "id": "seg_051",
+        "sourceSegmentIndex": 50,
+        "startSec": 135.833,
+        "endSec": 138.2,
+        "subtitle": "可他们背地里藏着一个秘密",
+        "sourceText": "可他们背地里藏着一个秘密",
+        "type": "MEANING_EXPLAIN",
+        "noteId": "n005",
+        "sentenceId": "s001"
+      },
+      {
+        "id": "seg_052",
+        "sourceSegmentIndex": 51,
+        "startSec": 138.233,
+        "endSec": 139.8,
+        "subtitle": "而他们最害怕的",
+        "sourceText": "而他们最害怕的",
+        "type": "MEANING_EXPLAIN",
+        "noteId": "n005",
+        "sentenceId": "s001"
+      },
+      {
+        "id": "seg_053",
+        "sourceSegmentIndex": 52,
+        "startSec": 139.8,
+        "endSec": 142.1,
+        "subtitle": "就是有人会揭穿这个秘密",
+        "sourceText": "就是有人会揭穿这个秘密",
+        "type": "MEANING_EXPLAIN",
+        "noteId": "n005",
+        "sentenceId": "s001"
+      },
+      {
+        "id": "seg_054",
+        "sourceSegmentIndex": 53,
+        "startSec": 142.366,
+        "endSec": 144.833,
+        "subtitle": "这里一转折就埋下了悬念",
+        "sourceText": "这里一转折就埋下了悬念",
+        "type": "SUMMARY"
+      },
+      {
+        "id": "seg_055",
+        "sourceSegmentIndex": 54,
+        "startSec": 144.833,
+        "endSec": 148.6,
+        "subtitle": "让大家好奇到底是什么秘密这么可怕",
+        "sourceText": "让大家好奇到底是什么秘密这么可怕",
+        "type": "SUMMARY"
+      },
+      {
+        "id": "seg_056",
+        "sourceSegmentIndex": 55,
+        "startSec": 148.9,
+        "endSec": 150.2,
+        "subtitle": "接下来第二句",
+        "sourceText": "接下来第二句",
+        "type": "READING_CUE"
+      },
+      {
+        "id": "seg_057",
+        "sourceSegmentIndex": 56,
+        "startSec": 150.433,
+        "endSec": 152.433,
+        "subtitle": "They didn't think they could bear it",
+        "sourceText": "They didn't think they could bear it",
+        "type": "SENTENCE_READ",
+        "highlightMode": "progressive",
+        "progressUnit": "word",
+        "wordRange": [
+          22,
+          28
+        ],
+        "sentenceId": "s002"
+      },
+      {
+        "id": "seg_058",
+        "sourceSegmentIndex": 57,
+        "startSec": 152.433,
+        "endSec": 158.066,
+        "subtitle": "if anyone found out about the Potters.",
+        "sourceText": "if anyone found out about the Potters.",
+        "type": "SENTENCE_READ",
+        "highlightMode": "progressive",
+        "progressUnit": "word",
+        "wordRange": [
+          29,
+          35
+        ],
+        "sentenceId": "s002"
+      },
+      {
+        "id": "seg_059",
+        "sourceSegmentIndex": 58,
+        "startSec": 158.333,
+        "endSec": 161.666,
+        "subtitle": "这是英语里超经典的否定转移语法",
+        "sourceText": "这是英语里超经典的否定转移语法",
+        "type": "PHRASE_EXPLAIN",
+        "noteId": "n006",
+        "sentenceId": "s002",
+        "focusIndices": [
+          22,
+          23,
+          24
+        ],
+        "highlightMode": "focus"
+      },
+      {
+        "id": "seg_060",
+        "sourceSegmentIndex": 59,
+        "startSec": 161.8,
+        "endSec": 165.733,
+        "subtitle": "主语加don't doesn't didn't + think",
+        "sourceText": "主语加don't doesn't didn't + think",
+        "type": "PHRASE_EXPLAIN",
+        "noteId": "n006",
+        "sentenceId": "s002",
+        "focusIndices": [
+          22,
+          23,
+          24
+        ],
+        "highlightMode": "focus"
+      },
+      {
+        "id": "seg_061",
+        "sourceSegmentIndex": 60,
+        "startSec": 165.733,
+        "endSec": 168.866,
+        "subtitle": "believe expect这类心理动词时",
+        "sourceText": "believe expect这类心理动词时",
+        "type": "PHRASE_EXPLAIN",
+        "noteId": "n006",
+        "sentenceId": "s002",
+        "focusIndices": [
+          22,
+          23,
+          24
+        ],
+        "highlightMode": "focus"
+      },
+      {
+        "id": "seg_062",
+        "sourceSegmentIndex": 61,
+        "startSec": 169,
+        "endSec": 171.4,
+        "subtitle": "否定要转移到从句",
+        "sourceText": "否定要转移到从句",
+        "type": "PHRASE_EXPLAIN",
+        "noteId": "n006",
+        "sentenceId": "s002",
+        "focusIndices": [
+          22,
+          23,
+          24
+        ],
+        "highlightMode": "focus"
+      },
+      {
+        "id": "seg_063",
+        "sourceSegmentIndex": 62,
+        "startSec": 171.4,
+        "endSec": 173.133,
+        "subtitle": "不能直译字面意思",
+        "sourceText": "不能直译字面意思",
+        "type": "PHRASE_EXPLAIN",
+        "noteId": "n006",
+        "sentenceId": "s002",
+        "focusIndices": [
+          22,
+          23,
+          24
+        ],
+        "highlightMode": "focus"
+      },
+      {
+        "id": "seg_064",
+        "sourceSegmentIndex": 63,
+        "startSec": 173.233,
+        "endSec": 177.1,
+        "subtitle": "比如i don't think you are right我认为你不对",
+        "sourceText": "比如i don't think you are right我认为你不对",
+        "type": "PHRASE_EXPLAIN",
+        "noteId": "n006",
+        "sentenceId": "s002",
+        "focusIndices": [
+          22,
+          23,
+          24
+        ],
+        "highlightMode": "focus"
+      },
+      {
+        "id": "seg_065",
+        "sourceSegmentIndex": 64,
+        "startSec": 177.2,
+        "endSec": 179.9,
+        "subtitle": "she didn't think he could finish the work",
+        "sourceText": "she didn't think he could finish the work",
+        "type": "PHRASE_EXPLAIN",
+        "noteId": "n006",
+        "sentenceId": "s002",
+        "focusIndices": [
+          22,
+          23,
+          24
+        ],
+        "highlightMode": "focus"
+      },
+      {
+        "id": "seg_066",
+        "sourceSegmentIndex": 65,
+        "startSec": 179.933,
+        "endSec": 182.3,
+        "subtitle": "他认为他完不成这项工作",
+        "sourceText": "他认为他完不成这项工作",
+        "type": "PHRASE_EXPLAIN",
+        "noteId": "n006",
+        "sentenceId": "s002",
+        "focusIndices": [
+          22,
+          23,
+          24
+        ],
+        "highlightMode": "focus"
+      },
+      {
+        "id": "seg_067",
+        "sourceSegmentIndex": 66,
+        "startSec": 182.666,
+        "endSec": 184.8,
+        "subtitle": "下一个重点词汇bear",
+        "sourceText": "下一个重点词汇bear",
+        "type": "PHRASE_EXPLAIN",
+        "noteId": "n006",
+        "sentenceId": "s002",
+        "focusIndices": [
+          22,
+          23,
+          24
+        ],
+        "highlightMode": "focus"
+      },
+      {
+        "id": "seg_068",
+        "sourceSegmentIndex": 67,
+        "startSec": 184.866,
+        "endSec": 186.733,
+        "subtitle": "这里可不是熊的意思哦",
+        "sourceText": "这里可不是熊的意思哦",
+        "type": "PHRASE_EXPLAIN",
+        "noteId": "n007",
+        "sentenceId": "s002",
+        "focusIndices": [
+          27,
+          28
+        ],
+        "highlightMode": "focus"
+      },
+      {
+        "id": "seg_069",
+        "sourceSegmentIndex": 68,
+        "startSec": 186.733,
+        "endSec": 189.4,
+        "subtitle": "是动词忍受承受",
+        "sourceText": "是动词忍受承受",
+        "type": "PHRASE_EXPLAIN",
+        "noteId": "n007",
+        "sentenceId": "s002",
+        "focusIndices": [
+          27,
+          28
+        ],
+        "highlightMode": "focus"
+      },
+      {
+        "id": "seg_070",
+        "sourceSegmentIndex": 69,
+        "startSec": 189.6,
+        "endSec": 192.8,
+        "subtitle": "多指承受精神上的痛苦难堪",
+        "sourceText": "多指承受精神上的痛苦难堪",
+        "type": "PHRASE_EXPLAIN",
+        "noteId": "n007",
+        "sentenceId": "s002",
+        "focusIndices": [
+          27,
+          28
+        ],
+        "highlightMode": "focus"
+      },
+      {
+        "id": "seg_071",
+        "sourceSegmentIndex": 70,
+        "startSec": 193.066,
+        "endSec": 196.6,
+        "subtitle": "could bear it就是扛得住受得了",
+        "sourceText": "could bear it就是扛得住受得了",
+        "type": "PHRASE_EXPLAIN",
+        "noteId": "n007",
+        "sentenceId": "s002",
+        "focusIndices": [
+          27,
+          28
+        ],
+        "highlightMode": "focus"
+      },
+      {
+        "id": "seg_072",
+        "sourceSegmentIndex": 71,
+        "startSec": 196.666,
+        "endSec": 199.9,
+        "subtitle": "然后find out about固定短语",
+        "sourceText": "然后find out about固定短语",
+        "type": "PHRASE_EXPLAIN",
+        "noteId": "n007",
+        "sentenceId": "s002",
+        "focusIndices": [
+          27,
+          28
+        ],
+        "highlightMode": "focus"
+      },
+      {
+        "id": "seg_073",
+        "sourceSegmentIndex": 72,
+        "startSec": 199.9,
+        "endSec": 202.333,
+        "subtitle": "意思是查明打探",
+        "sourceText": "意思是查明打探",
+        "type": "PHRASE_EXPLAIN",
+        "noteId": "n008",
+        "sentenceId": "s002",
+        "focusIndices": [
+          31,
+          32,
+          33
+        ],
+        "highlightMode": "focus"
+      },
+      {
+        "id": "seg_074",
+        "sourceSegmentIndex": 73,
+        "startSec": 202.333,
+        "endSec": 205.5,
+        "subtitle": "发现某人某事的底细隐情",
+        "sourceText": "发现某人某事的底细隐情",
+        "type": "PHRASE_EXPLAIN",
+        "noteId": "n008",
+        "sentenceId": "s002",
+        "focusIndices": [
+          31,
+          32,
+          33
+        ],
+        "highlightMode": "focus"
+      },
+      {
+        "id": "seg_075",
+        "sourceSegmentIndex": 74,
+        "startSec": 205.733,
+        "endSec": 208.1,
+        "subtitle": "专门用于挖掘隐藏的信息",
+        "sourceText": "专门用于挖掘隐藏的信息",
+        "type": "PHRASE_EXPLAIN",
+        "noteId": "n008",
+        "sentenceId": "s002",
+        "focusIndices": [
+          31,
+          32,
+          33
+        ],
+        "highlightMode": "focus"
+      },
+      {
+        "id": "seg_076",
+        "sourceSegmentIndex": 75,
+        "startSec": 208.1,
+        "endSec": 210.233,
+        "subtitle": "口语和书面语都常用",
+        "sourceText": "口语和书面语都常用",
+        "type": "PHRASE_EXPLAIN",
+        "noteId": "n008",
+        "sentenceId": "s002",
+        "focusIndices": [
+          31,
+          32,
+          33
+        ],
+        "highlightMode": "focus"
+      },
+      {
+        "id": "seg_077",
+        "sourceSegmentIndex": 76,
+        "startSec": 210.5,
+        "endSec": 214.433,
+        "subtitle": "比如i want to find out about the truth of this matter",
+        "sourceText": "比如i want to find out about the truth of this matter",
+        "type": "PHRASE_EXPLAIN",
+        "noteId": "n008",
+        "sentenceId": "s002",
+        "focusIndices": [
+          31,
+          32,
+          33
+        ],
+        "highlightMode": "none"
+      },
+      {
+        "id": "seg_078",
+        "sourceSegmentIndex": 77,
+        "startSec": 214.466,
+        "endSec": 216.6,
+        "subtitle": "我想查明这件事的真相",
+        "sourceText": "我想查明这件事的真相",
+        "type": "PHRASE_EXPLAIN",
+        "noteId": "n008",
+        "sentenceId": "s002",
+        "focusIndices": [
+          31,
+          32,
+          33
+        ],
+        "highlightMode": "none"
+      },
+      {
+        "id": "seg_079",
+        "sourceSegmentIndex": 78,
+        "startSec": 216.8,
+        "endSec": 219.6,
+        "subtitle": "she tried to find out about his past",
+        "sourceText": "she tried to find out about his past",
+        "type": "PHRASE_EXPLAIN",
+        "noteId": "n008",
+        "sentenceId": "s002",
+        "focusIndices": [
+          31,
+          32,
+          33
+        ],
+        "highlightMode": "progressive"
+      },
+      {
+        "id": "seg_080",
+        "sourceSegmentIndex": 79,
+        "startSec": 219.666,
+        "endSec": 221.8,
+        "subtitle": "她试图打探他的过往",
+        "sourceText": "她试图打探他的过往",
+        "type": "PHRASE_EXPLAIN",
+        "noteId": "n008",
+        "sentenceId": "s002",
+        "focusIndices": [
+          31,
+          32,
+          33
+        ],
+        "highlightMode": "none"
+      },
+      {
+        "id": "seg_081",
+        "sourceSegmentIndex": 80,
+        "startSec": 222.133,
+        "endSec": 225.3,
+        "subtitle": "剧中the potters就是波特夫妇",
+        "sourceText": "剧中the potters就是波特夫妇",
+        "type": "PHRASE_EXPLAIN",
+        "noteId": "n008",
+        "sentenceId": "s002",
+        "focusIndices": [
+          31,
+          32,
+          33
+        ],
+        "highlightMode": "none"
+      },
+      {
+        "id": "seg_082",
+        "sourceSegmentIndex": 81,
+        "startSec": 225.3,
+        "endSec": 227.1,
+        "subtitle": "哈利的爸爸妈妈依",
+        "sourceText": "哈利的爸爸妈妈依",
+        "type": "PHRASE_EXPLAIN",
+        "noteId": "n009",
+        "sentenceId": "s002",
+        "focusIndices": [
+          34,
+          35
+        ],
+        "highlightMode": "none"
+      },
+      {
+        "id": "seg_083",
+        "sourceSegmentIndex": 82,
+        "startSec": 227.1,
+        "endSec": 231.266,
+        "subtitle": "旧是the加姓氏s指代一家人的用法",
+        "sourceText": "旧是the加姓氏s指代一家人的用法",
+        "type": "PHRASE_EXPLAIN",
+        "noteId": "n009",
+        "sentenceId": "s002",
+        "focusIndices": [
+          34,
+          35
+        ],
+        "highlightMode": "none"
+      },
+      {
+        "id": "seg_084",
+        "sourceSegmentIndex": 83,
+        "startSec": 231.633,
+        "endSec": 234.733,
+        "subtitle": "所以这句话翻译过来就是他们觉得",
+        "sourceText": "所以这句话翻译过来就是他们觉得",
+        "type": "PHRASE_EXPLAIN",
+        "noteId": "n009",
+        "sentenceId": "s002",
+        "focusIndices": [
+          34,
+          35
+        ],
+        "highlightMode": "focus"
+      },
+      {
+        "id": "seg_085",
+        "sourceSegmentIndex": 84,
+        "startSec": 234.733,
+        "endSec": 237.533,
+        "subtitle": "一旦有人发现波特夫妇的底细",
+        "sourceText": "一旦有人发现波特夫妇的底细",
+        "type": "MEANING_EXPLAIN",
+        "noteId": "n010",
+        "sentenceId": "s002"
+      },
+      {
+        "id": "seg_086",
+        "sourceSegmentIndex": 85,
+        "startSec": 237.533,
+        "endSec": 239.233,
+        "subtitle": "他们绝对受不了",
+        "sourceText": "他们绝对受不了",
+        "type": "MEANING_EXPLAIN",
+        "noteId": "n010",
+        "sentenceId": "s002"
+      },
+      {
+        "id": "seg_087",
+        "sourceSegmentIndex": 86,
+        "startSec": 239.4,
+        "endSec": 242.2,
+        "subtitle": "这里就把秘密和波特夫妇挂钩了",
+        "sourceText": "这里就把秘密和波特夫妇挂钩了",
+        "type": "MEANING_EXPLAIN",
+        "noteId": "n010",
+        "sentenceId": "s002"
+      },
+      {
+        "id": "seg_088",
+        "sourceSegmentIndex": 87,
+        "startSec": 242.2,
+        "endSec": 243.9,
+        "subtitle": "进一步铺垫剧情",
+        "sourceText": "进一步铺垫剧情",
+        "type": "SUMMARY"
+      },
+      {
+        "id": "seg_089",
+        "sourceSegmentIndex": 88,
+        "startSec": 244.033,
+        "endSec": 245.233,
+        "subtitle": "再看第三句",
+        "sourceText": "再看第三句",
+        "type": "SUMMARY"
+      },
+      {
+        "id": "seg_090",
+        "sourceSegmentIndex": 89,
+        "startSec": 245.433,
+        "endSec": 246.633,
+        "subtitle": "这一句比较长",
+        "sourceText": "这一句比较长",
+        "type": "READING_CUE"
+      },
+      {
+        "id": "seg_091",
+        "sourceSegmentIndex": 90,
+        "startSec": 246.633,
+        "endSec": 247.933,
+        "subtitle": "咱们拆开来捋",
+        "sourceText": "咱们拆开来捋",
+        "type": "READING_CUE"
+      },
+      {
+        "id": "seg_092",
+        "sourceSegmentIndex": 91,
+        "startSec": 248.233,
+        "endSec": 251.466,
+        "subtitle": "Mrs. Potter was Mrs. Dursley's sister,",
+        "sourceText": "Mrs. Potter was Mrs. Dursley's sister,",
+        "type": "SENTENCE_READ",
+        "highlightMode": "progressive",
+        "progressUnit": "word",
+        "wordRange": [
+          36,
+          41
+        ],
+        "sentenceId": "s003"
+      },
+      {
+        "id": "seg_093",
+        "sourceSegmentIndex": 92,
+        "startSec": 251.666,
+        "endSec": 255.433,
+        "subtitle": "but they hadn't met for several years; in fact,",
+        "sourceText": "but they hadn't met for several years; in fact,",
+        "type": "SENTENCE_READ",
+        "highlightMode": "progressive",
+        "progressUnit": "word",
+        "wordRange": [
+          42,
+          50
+        ],
+        "sentenceId": "s003"
+      },
+      {
+        "id": "seg_094",
+        "sourceSegmentIndex": 93,
+        "startSec": 255.433,
+        "endSec": 258.9,
+        "subtitle": "Mrs. Dursley pretended she didn't have a sister,",
+        "sourceText": "Mrs. Dursley pretended she didn't have a sister,",
+        "type": "SENTENCE_READ",
+        "highlightMode": "progressive",
+        "progressUnit": "word",
+        "wordRange": [
+          51,
+          58
+        ],
+        "sentenceId": "s003"
+      },
+      {
+        "id": "seg_095",
+        "sourceSegmentIndex": 94,
+        "startSec": 259.066,
+        "endSec": 260.233,
+        "subtitle": "because her sister",
+        "sourceText": "because her sister",
+        "type": "SENTENCE_READ",
+        "highlightMode": "progressive",
+        "progressUnit": "word",
+        "wordRange": [
+          59,
+          61
+        ],
+        "sentenceId": "s003"
+      },
+      {
+        "id": "seg_096",
+        "sourceSegmentIndex": 95,
+        "startSec": 260.233,
+        "endSec": 263.866,
+        "subtitle": "and her good-for-nothing husband were as unDursleyish",
+        "sourceText": "and her good-for-nothing husband were as unDursleyish",
+        "type": "SENTENCE_READ",
+        "highlightMode": "progressive",
+        "progressUnit": "word",
+        "wordRange": [
+          62,
+          68
+        ],
+        "sentenceId": "s003"
+      },
+      {
+        "id": "seg_097",
+        "sourceSegmentIndex": 96,
+        "startSec": 263.866,
+        "endSec": 267.666,
+        "subtitle": "as it was possible to be.",
+        "sourceText": "as it was possible to be.",
+        "type": "SENTENCE_READ",
+        "highlightMode": "progressive",
+        "progressUnit": "word",
+        "wordRange": [
+          69,
+          74
+        ],
+        "sentenceId": "s003"
+      },
+      {
+        "id": "seg_098",
+        "sourceSegmentIndex": 97,
+        "startSec": 267.733,
+        "endSec": 270.8,
+        "subtitle": "波特太太是德思礼太太的亲妹妹",
+        "sourceText": "波特太太是德思礼太太的亲妹妹",
+        "type": "MEANING_EXPLAIN",
+        "noteId": "n015",
+        "sentenceId": "s003"
+      },
+      {
+        "id": "seg_099",
+        "sourceSegmentIndex": 98,
+        "startSec": 270.8,
+        "endSec": 273.3,
+        "subtitle": "可俩人已经好几年没见面了",
+        "sourceText": "可俩人已经好几年没见面了",
+        "type": "MEANING_EXPLAIN",
+        "noteId": "n015",
+        "sentenceId": "s003"
+      },
+      {
+        "id": "seg_100",
+        "sourceSegmentIndex": 99,
+        "startSec": 273.433,
+        "endSec": 277.033,
+        "subtitle": "分号后面的in fact意思是事实上",
+        "sourceText": "分号后面的in fact意思是事实上",
+        "type": "PHRASE_EXPLAIN",
+        "noteId": "n011",
+        "sentenceId": "s003",
+        "focusIndices": [
+          49,
+          50
+        ],
+        "highlightMode": "focus"
+      },
+      {
+        "id": "seg_101",
+        "sourceSegmentIndex": 100,
+        "startSec": 277.033,
+        "endSec": 278.9,
+        "subtitle": "说白了用来递进",
+        "sourceText": "说白了用来递进",
+        "type": "PHRASE_EXPLAIN",
+        "noteId": "n011",
+        "sentenceId": "s003",
+        "focusIndices": [
+          49,
+          50
+        ],
+        "highlightMode": "focus"
+      },
+      {
+        "id": "seg_102",
+        "sourceSegmentIndex": 101,
+        "startSec": 278.9,
+        "endSec": 280.033,
+        "subtitle": "强调真相",
+        "sourceText": "强调真相",
+        "type": "PHRASE_EXPLAIN",
+        "noteId": "n011",
+        "sentenceId": "s003",
+        "focusIndices": [
+          49,
+          50
+        ],
+        "highlightMode": "focus"
+      },
+      {
+        "id": "seg_103",
+        "sourceSegmentIndex": 102,
+        "startSec": 280.233,
+        "endSec": 281.233,
+        "subtitle": "核心短语",
+        "sourceText": "核心短语",
+        "type": "PHRASE_EXPLAIN",
+        "noteId": "n012",
+        "sentenceId": "s003",
+        "focusIndices": [
+          53,
+          54,
+          55,
+          56,
+          57,
+          58
+        ],
+        "highlightMode": "focus"
+      },
+      {
+        "id": "seg_104",
+        "sourceSegmentIndex": 103,
+        "startSec": 281.233,
+        "endSec": 285.3,
+        "subtitle": "pretended she didn't have a sister pretend是假装",
+        "sourceText": "pretended she didn't have a sister pretend是假装",
+        "type": "PHRASE_EXPLAIN",
+        "noteId": "n012",
+        "sentenceId": "s003",
+        "focusIndices": [
+          53,
+          54,
+          55,
+          56,
+          57,
+          58
+        ],
+        "highlightMode": "focus"
+      },
+      {
+        "id": "seg_105",
+        "sourceSegmentIndex": 104,
+        "startSec": 285.3,
+        "endSec": 287.9,
+        "subtitle": "佯装后面可以接从句",
+        "sourceText": "佯装后面可以接从句",
+        "type": "PHRASE_EXPLAIN",
+        "noteId": "n012",
+        "sentenceId": "s003",
+        "focusIndices": [
+          53,
+          54,
+          55,
+          56,
+          57,
+          58
+        ],
+        "highlightMode": "focus"
+      },
+      {
+        "id": "seg_106",
+        "sourceSegmentIndex": 105,
+        "startSec": 288.133,
+        "endSec": 290.5,
+        "subtitle": "这里就是德思礼太太干脆",
+        "sourceText": "这里就是德思礼太太干脆",
+        "type": "PHRASE_EXPLAIN",
+        "noteId": "n012",
+        "sentenceId": "s003",
+        "focusIndices": [
+          53,
+          54,
+          55,
+          56,
+          57,
+          58
+        ],
+        "highlightMode": "focus"
+      },
+      {
+        "id": "seg_107",
+        "sourceSegmentIndex": 106,
+        "startSec": 290.5,
+        "endSec": 293.233,
+        "subtitle": "装作自己压根儿没有这个妹妹",
+        "sourceText": "装作自己压根儿没有这个妹妹",
+        "type": "PHRASE_EXPLAIN",
+        "noteId": "n012",
+        "sentenceId": "s003",
+        "focusIndices": [
+          53,
+          54,
+          55,
+          56,
+          57,
+          58
+        ],
+        "highlightMode": "focus"
+      },
+      {
+        "id": "seg_108",
+        "sourceSegmentIndex": 107,
+        "startSec": 293.333,
+        "endSec": 294.5,
+        "subtitle": "后面解释原因",
+        "sourceText": "后面解释原因",
+        "type": "PHRASE_EXPLAIN",
+        "noteId": "n012",
+        "sentenceId": "s003",
+        "focusIndices": [
+          53,
+          54,
+          55,
+          56,
+          57,
+          58
+        ],
+        "highlightMode": "focus"
+      },
+      {
+        "id": "seg_109",
+        "sourceSegmentIndex": 108,
+        "startSec": 294.5,
+        "endSec": 296.433,
+        "subtitle": "先看good-for-nothing",
+        "sourceText": "先看good-for-nothing",
+        "type": "PHRASE_EXPLAIN",
+        "noteId": "n013",
+        "sentenceId": "s003",
+        "focusIndices": [
+          64,
+          65
+        ],
+        "highlightMode": "none"
+      },
+      {
+        "id": "seg_110",
+        "sourceSegmentIndex": 109,
+        "startSec": 296.433,
+        "endSec": 298.8,
+        "subtitle": "这是一个很形象的贬义表达",
+        "sourceText": "这是一个很形象的贬义表达",
+        "type": "PHRASE_EXPLAIN",
+        "noteId": "n013",
+        "sentenceId": "s003",
+        "focusIndices": [
+          64,
+          65
+        ],
+        "highlightMode": "none"
+      },
+      {
+        "id": "seg_111",
+        "sourceSegmentIndex": 110,
+        "startSec": 298.8,
+        "endSec": 301.233,
+        "subtitle": "意思不是单纯什么都没有",
+        "sourceText": "意思不是单纯什么都没有",
+        "type": "PHRASE_EXPLAIN",
+        "noteId": "n013",
+        "sentenceId": "s003",
+        "focusIndices": [
+          64,
+          65
+        ],
+        "highlightMode": "none"
+      },
+      {
+        "id": "seg_112",
+        "sourceSegmentIndex": 111,
+        "startSec": 301.233,
+        "endSec": 304.533,
+        "subtitle": "而是没出息不中用不成器",
+        "sourceText": "而是没出息不中用不成器",
+        "type": "PHRASE_EXPLAIN",
+        "noteId": "n013",
+        "sentenceId": "s003",
+        "focusIndices": [
+          64,
+          65
+        ],
+        "highlightMode": "none"
+      },
+      {
+        "id": "seg_113",
+        "sourceSegmentIndex": 112,
+        "startSec": 304.866,
+        "endSec": 307.7,
+        "subtitle": "这里说her good-for-nothing husband",
+        "sourceText": "这里说her good-for-nothing husband",
+        "type": "PHRASE_EXPLAIN",
+        "noteId": "n013",
+        "sentenceId": "s003",
+        "focusIndices": [
+          64,
+          65
+        ],
+        "highlightMode": "progressive"
+      },
+      {
+        "id": "seg_114",
+        "sourceSegmentIndex": 113,
+        "startSec": 307.7,
+        "endSec": 310,
+        "subtitle": "其实是在用一种很不客气",
+        "sourceText": "其实是在用一种很不客气",
+        "type": "PHRASE_EXPLAIN",
+        "noteId": "n013",
+        "sentenceId": "s003",
+        "focusIndices": [
+          64,
+          65
+        ],
+        "highlightMode": "progressive"
+      },
+      {
+        "id": "seg_115",
+        "sourceSegmentIndex": 114,
+        "startSec": 310,
+        "endSec": 311.666,
+        "subtitle": "很瞧不起人的方式",
+        "sourceText": "很瞧不起人的方式",
+        "type": "PHRASE_EXPLAIN",
+        "noteId": "n013",
+        "sentenceId": "s003",
+        "focusIndices": [
+          64,
+          65
+        ],
+        "highlightMode": "progressive"
+      },
+      {
+        "id": "seg_116",
+        "sourceSegmentIndex": 115,
+        "startSec": 311.666,
+        "endSec": 313.333,
+        "subtitle": "给这个丈夫贴标签",
+        "sourceText": "给这个丈夫贴标签",
+        "type": "PHRASE_EXPLAIN",
+        "noteId": "n013",
+        "sentenceId": "s003",
+        "focusIndices": [
+          64,
+          65
+        ],
+        "highlightMode": "progressive"
+      },
+      {
+        "id": "seg_117",
+        "sourceSegmentIndex": 116,
+        "startSec": 313.533,
+        "endSec": 315.866,
+        "subtitle": "所以他传递的不只是信息",
+        "sourceText": "所以他传递的不只是信息",
+        "type": "PHRASE_EXPLAIN",
+        "noteId": "n013",
+        "sentenceId": "s003",
+        "focusIndices": [
+          64,
+          65
+        ],
+        "highlightMode": "progressive"
+      },
+      {
+        "id": "seg_118",
+        "sourceSegmentIndex": 117,
+        "startSec": 315.866,
+        "endSec": 318.266,
+        "subtitle": "还有人物的偏见和轻蔑",
+        "sourceText": "还有人物的偏见和轻蔑",
+        "type": "PHRASE_EXPLAIN",
+        "noteId": "n013",
+        "sentenceId": "s003",
+        "focusIndices": [
+          64,
+          65
+        ],
+        "highlightMode": "progressive"
+      },
+      {
+        "id": "seg_119",
+        "sourceSegmentIndex": 118,
+        "startSec": 318.533,
+        "endSec": 321.533,
+        "subtitle": "严格说good-for-nothing在很多语境里",
+        "sourceText": "严格说good-for-nothing在很多语境里",
+        "type": "PHRASE_EXPLAIN",
+        "noteId": "n013",
+        "sentenceId": "s003",
+        "focusIndices": [
+          64,
+          65
+        ],
+        "highlightMode": "progressive"
+      },
+      {
+        "id": "seg_120",
+        "sourceSegmentIndex": 119,
+        "startSec": 321.533,
+        "endSec": 323.466,
+        "subtitle": "也可以直接当名词用",
+        "sourceText": "也可以直接当名词用",
+        "type": "PHRASE_EXPLAIN",
+        "noteId": "n013",
+        "sentenceId": "s003",
+        "focusIndices": [
+          64,
+          65
+        ],
+        "highlightMode": "progressive"
+      },
+      {
+        "id": "seg_121",
+        "sourceSegmentIndex": 120,
+        "startSec": 323.533,
+        "endSec": 327.133,
+        "subtitle": "he's a good-for-nothing他就是个没出息的家伙",
+        "sourceText": "he's a good-for-nothing他就是个没出息的家伙",
+        "type": "PHRASE_EXPLAIN",
+        "noteId": "n013",
+        "sentenceId": "s003",
+        "focusIndices": [
+          64,
+          65
+        ],
+        "highlightMode": "progressive"
+      },
+      {
+        "id": "seg_122",
+        "sourceSegmentIndex": 121,
+        "startSec": 327.466,
+        "endSec": 330.4,
+        "subtitle": "最有意思的是unDursleyish",
+        "sourceText": "最有意思的是unDursleyish",
+        "type": "PHRASE_EXPLAIN",
+        "noteId": "n014",
+        "sentenceId": "s003",
+        "focusIndices": [
+          67,
+          68,
+          69,
+          70,
+          71,
+          72,
+          73,
+          74
+        ],
+        "highlightMode": "focus"
+      },
+      {
+        "id": "seg_123",
+        "sourceSegmentIndex": 122,
+        "startSec": 330.4,
+        "endSec": 332.1,
+        "subtitle": "这是作者自创的词",
+        "sourceText": "这是作者自创的词",
+        "type": "PHRASE_EXPLAIN",
+        "noteId": "n014",
+        "sentenceId": "s003",
+        "focusIndices": [
+          67,
+          68,
+          69,
+          70,
+          71,
+          72,
+          73,
+          74
+        ],
+        "highlightMode": "focus"
+      },
+      {
+        "id": "seg_124",
+        "sourceSegmentIndex": 123,
+        "startSec": 332.1,
+        "endSec": 334.033,
+        "subtitle": "词根是Dursley",
+        "sourceText": "词根是Dursley",
+        "type": "PHRASE_EXPLAIN",
+        "noteId": "n014",
+        "sentenceId": "s003",
+        "focusIndices": [
+          67,
+          68,
+          69,
+          70,
+          71,
+          72,
+          73,
+          74
+        ],
+        "highlightMode": "focus"
+      },
+      {
+        "id": "seg_125",
+        "sourceSegmentIndex": 124,
+        "startSec": 334.133,
+        "endSec": 337,
+        "subtitle": "后缀-ish表示样的",
+        "sourceText": "后缀-ish表示样的",
+        "type": "PHRASE_EXPLAIN",
+        "noteId": "n014",
+        "sentenceId": "s003",
+        "focusIndices": [
+          67,
+          68,
+          69,
+          70,
+          71,
+          72,
+          73,
+          74
+        ],
+        "highlightMode": "focus"
+      },
+      {
+        "id": "seg_126",
+        "sourceSegmentIndex": 125,
+        "startSec": 337.133,
+        "endSec": 339.133,
+        "subtitle": "un是否定前缀",
+        "sourceText": "un是否定前缀",
+        "type": "PHRASE_EXPLAIN",
+        "noteId": "n014",
+        "sentenceId": "s003",
+        "focusIndices": [
+          67,
+          68,
+          69,
+          70,
+          71,
+          72,
+          73,
+          74
+        ],
+        "highlightMode": "focus"
+      },
+      {
+        "id": "seg_127",
+        "sourceSegmentIndex": 126,
+        "startSec": 339.3,
+        "endSec": 340.033,
+        "subtitle": "合起来就",
+        "sourceText": "合起来就",
+        "type": "PHRASE_EXPLAIN",
+        "noteId": "n014",
+        "sentenceId": "s003",
+        "focusIndices": [
+          67,
+          68,
+          69,
+          70,
+          71,
+          72,
+          73,
+          74
+        ],
+        "highlightMode": "focus"
+      },
+      {
+        "id": "seg_128",
+        "sourceSegmentIndex": 127,
+        "startSec": 340.033,
+        "endSec": 342.266,
+        "subtitle": "是不像德思礼家的人",
+        "sourceText": "是不像德思礼家的人",
+        "type": "PHRASE_EXPLAIN",
+        "noteId": "n014",
+        "sentenceId": "s003",
+        "focusIndices": [
+          67,
+          68,
+          69,
+          70,
+          71,
+          72,
+          73,
+          74
+        ],
+        "highlightMode": "focus"
+      },
+      {
+        "id": "seg_129",
+        "sourceSegmentIndex": 128,
+        "startSec": 342.266,
+        "endSec": 344.6,
+        "subtitle": "和德思礼家格格不入的",
+        "sourceText": "和德思礼家格格不入的",
+        "type": "PHRASE_EXPLAIN",
+        "noteId": "n014",
+        "sentenceId": "s003",
+        "focusIndices": [
+          67,
+          68,
+          69,
+          70,
+          71,
+          72,
+          73,
+          74
+        ],
+        "highlightMode": "focus"
+      },
+      {
+        "id": "seg_130",
+        "sourceSegmentIndex": 129,
+        "startSec": 344.833,
+        "endSec": 348.5,
+        "subtitle": "as as it was possible to be是强调句型",
+        "sourceText": "as as it was possible to be是强调句型",
+        "type": "PHRASE_EXPLAIN",
+        "noteId": "n014",
+        "sentenceId": "s003",
+        "focusIndices": [
+          67,
+          68,
+          69,
+          70,
+          71,
+          72,
+          73,
+          74
+        ],
+        "highlightMode": "focus"
+      },
+      {
+        "id": "seg_131",
+        "sourceSegmentIndex": 130,
+        "startSec": 348.5,
+        "endSec": 351.7,
+        "subtitle": "意思是极尽最大限度的",
+        "sourceText": "意思是极尽最大限度的",
+        "type": "PHRASE_EXPLAIN",
+        "noteId": "n014",
+        "sentenceId": "s003",
+        "focusIndices": [
+          67,
+          68,
+          69,
+          70,
+          71,
+          72,
+          73,
+          74
+        ],
+        "highlightMode": "focus"
+      },
+      {
+        "id": "seg_132",
+        "sourceSegmentIndex": 131,
+        "startSec": 352.066,
+        "endSec": 353.3,
+        "subtitle": "整句连起来",
+        "sourceText": "整句连起来",
+        "type": "MEANING_EXPLAIN",
+        "noteId": "n015",
+        "sentenceId": "s003"
+      },
+      {
+        "id": "seg_133",
+        "sourceSegmentIndex": 132,
+        "startSec": 353.466,
+        "endSec": 356.2,
+        "subtitle": "波特太太是德思礼太太的妹妹",
+        "sourceText": "波特太太是德思礼太太的妹妹",
+        "type": "MEANING_EXPLAIN",
+        "noteId": "n015",
+        "sentenceId": "s003"
+      },
+      {
+        "id": "seg_134",
+        "sourceSegmentIndex": 133,
+        "startSec": 356.2,
+        "endSec": 358.5,
+        "subtitle": "可姐妹俩多年未曾往来",
+        "sourceText": "可姐妹俩多年未曾往来",
+        "type": "MEANING_EXPLAIN",
+        "noteId": "n015",
+        "sentenceId": "s003"
+      },
+      {
+        "id": "seg_135",
+        "sourceSegmentIndex": 134,
+        "startSec": 358.533,
+        "endSec": 361.666,
+        "subtitle": "事实上德思礼太太干脆装作自己",
+        "sourceText": "事实上德思礼太太干脆装作自己",
+        "type": "MEANING_EXPLAIN",
+        "noteId": "n015",
+        "sentenceId": "s003"
+      },
+      {
+        "id": "seg_136",
+        "sourceSegmentIndex": 135,
+        "startSec": 361.666,
+        "endSec": 362.933,
+        "subtitle": "没有这个妹妹",
+        "sourceText": "没有这个妹妹",
+        "type": "MEANING_EXPLAIN",
+        "noteId": "n015",
+        "sentenceId": "s003"
+      },
+      {
+        "id": "seg_137",
+        "sourceSegmentIndex": 136,
+        "startSec": 363,
+        "endSec": 366.033,
+        "subtitle": "因为她的妹妹和她那一无是处的丈夫",
+        "sourceText": "因为她的妹妹和她那一无是处的丈夫",
+        "type": "MEANING_EXPLAIN",
+        "noteId": "n015",
+        "sentenceId": "s003"
+      },
+      {
+        "id": "seg_138",
+        "sourceSegmentIndex": 137,
+        "startSec": 366.033,
+        "endSec": 368.233,
+        "subtitle": "简直另类到了极点",
+        "sourceText": "简直另类到了极点",
+        "type": "MEANING_EXPLAIN",
+        "noteId": "n015",
+        "sentenceId": "s003"
+      },
+      {
+        "id": "seg_139",
+        "sourceSegmentIndex": 138,
+        "startSec": 368.266,
+        "endSec": 370.866,
+        "subtitle": "和德思礼家的做派格格不入",
+        "sourceText": "和德思礼家的做派格格不入",
+        "type": "MEANING_EXPLAIN",
+        "noteId": "n015",
+        "sentenceId": "s003"
+      },
+      {
+        "id": "seg_140",
+        "sourceSegmentIndex": 139,
+        "startSec": 371.2,
+        "endSec": 374.066,
+        "subtitle": "第四句the Dursleys shuddered to think",
+        "sourceText": "第四句the Dursleys shuddered to think",
+        "type": "READING_CUE"
+      },
+      {
+        "id": "seg_141",
+        "sourceSegmentIndex": 140,
+        "startSec": 374.066,
+        "endSec": 375.733,
+        "subtitle": "what the neighbors would say",
+        "sourceText": "what the neighbors would say",
+        "type": "SENTENCE_READ",
+        "highlightMode": "progressive",
+        "progressUnit": "word",
+        "wordRange": [
+          80,
+          84
+        ],
+        "sentenceId": "s004"
+      },
+      {
+        "id": "seg_142",
+        "sourceSegmentIndex": 141,
+        "startSec": 375.733,
+        "endSec": 378.266,
+        "subtitle": "if the Potters arrived in the street.",
+        "sourceText": "if the Potters arrived in the street.",
+        "type": "SENTENCE_READ",
+        "highlightMode": "progressive",
+        "progressUnit": "word",
+        "wordRange": [
+          85,
+          91
+        ],
+        "sentenceId": "s004"
+      },
+      {
+        "id": "seg_143",
+        "sourceSegmentIndex": 142,
+        "startSec": 378.5,
+        "endSec": 380.6,
+        "subtitle": "先抓重点词shuddered",
+        "sourceText": "先抓重点词shuddered",
+        "type": "PHRASE_EXPLAIN",
+        "noteId": "n016",
+        "sentenceId": "s004",
+        "focusIndices": [
+          77
+        ],
+        "highlightMode": "none"
+      },
+      {
+        "id": "seg_144",
+        "sourceSegmentIndex": 143,
+        "startSec": 380.733,
+        "endSec": 382.7,
+        "subtitle": "动词原形是shudder",
+        "sourceText": "动词原形是shudder",
+        "type": "PHRASE_EXPLAIN",
+        "noteId": "n016",
+        "sentenceId": "s004",
+        "focusIndices": [
+          77
+        ],
+        "highlightMode": "none"
+      },
+      {
+        "id": "seg_145",
+        "sourceSegmentIndex": 144,
+        "startSec": 382.8,
+        "endSec": 387.033,
+        "subtitle": "意思是因恐惧厌恶发抖打寒战",
+        "sourceText": "意思是因恐惧厌恶发抖打寒战",
+        "type": "PHRASE_EXPLAIN",
+        "noteId": "n016",
+        "sentenceId": "s004",
+        "focusIndices": [
+          77
+        ],
+        "highlightMode": "none"
+      },
+      {
+        "id": "seg_146",
+        "sourceSegmentIndex": 145,
+        "startSec": 387.133,
+        "endSec": 390.033,
+        "subtitle": "比普通的afraid语气更强烈",
+        "sourceText": "比普通的afraid语气更强烈",
+        "type": "PHRASE_EXPLAIN",
+        "noteId": "n016",
+        "sentenceId": "s004",
+        "focusIndices": [
+          77
+        ],
+        "highlightMode": "none"
+      },
+      {
+        "id": "seg_147",
+        "sourceSegmentIndex": 146,
+        "startSec": 390.033,
+        "endSec": 393.133,
+        "subtitle": "能体现德思礼夫妇的极度恐慌",
+        "sourceText": "能体现德思礼夫妇的极度恐慌",
+        "type": "PHRASE_EXPLAIN",
+        "noteId": "n016",
+        "sentenceId": "s004",
+        "focusIndices": [
+          77
+        ],
+        "highlightMode": "none"
+      },
+      {
+        "id": "seg_148",
+        "sourceSegmentIndex": 147,
+        "startSec": 393.466,
+        "endSec": 395.7,
+        "subtitle": "shudder to think是固定搭配",
+        "sourceText": "shudder to think是固定搭配",
+        "type": "PHRASE_EXPLAIN",
+        "noteId": "n016",
+        "sentenceId": "s004",
+        "focusIndices": [
+          77
+        ]
+      },
+      {
+        "id": "seg_149",
+        "sourceSegmentIndex": 148,
+        "startSec": 395.7,
+        "endSec": 398.733,
+        "subtitle": "意思是一想到就不寒而栗",
+        "sourceText": "意思是一想到就不寒而栗",
+        "type": "PHRASE_EXPLAIN",
+        "noteId": "n016",
+        "sentenceId": "s004",
+        "focusIndices": [
+          77
+        ]
+      },
+      {
+        "id": "seg_150",
+        "sourceSegmentIndex": 149,
+        "startSec": 398.733,
+        "endSec": 401.4,
+        "subtitle": "后怕，日常口语里也能用",
+        "sourceText": "后怕，日常口语里也能用",
+        "type": "PHRASE_EXPLAIN",
+        "noteId": "n016",
+        "sentenceId": "s004",
+        "focusIndices": [
+          77
+        ]
+      },
+      {
+        "id": "seg_151",
+        "sourceSegmentIndex": 150,
+        "startSec": 401.533,
+        "endSec": 404.866,
+        "subtitle": "比如i shudder to think of the exam result",
+        "sourceText": "比如i shudder to think of the exam result",
+        "type": "PHRASE_EXPLAIN",
+        "noteId": "n016",
+        "sentenceId": "s004",
+        "focusIndices": [
+          77
+        ]
+      },
+      {
+        "id": "seg_152",
+        "sourceSegmentIndex": 151,
+        "startSec": 404.933,
+        "endSec": 406.333,
+        "subtitle": "一想到考试成绩",
+        "sourceText": "一想到考试成绩",
+        "type": "PHRASE_EXPLAIN",
+        "noteId": "n016",
+        "sentenceId": "s004",
+        "focusIndices": [
+          77
+        ]
+      },
+      {
+        "id": "seg_153",
+        "sourceSegmentIndex": 152,
+        "startSec": 406.333,
+        "endSec": 407.3,
+        "subtitle": "我就后怕",
+        "sourceText": "我就后怕",
+        "type": "PHRASE_EXPLAIN",
+        "noteId": "n016",
+        "sentenceId": "s004",
+        "focusIndices": [
+          77
+        ]
+      },
+      {
+        "id": "seg_154",
+        "sourceSegmentIndex": 153,
+        "startSec": 407.6,
+        "endSec": 410.133,
+        "subtitle": "后半句what the neighbors would say",
+        "sourceText": "后半句what the neighbors would say",
+        "type": "PHRASE_EXPLAIN",
+        "noteId": "n017",
+        "sentenceId": "s004",
+        "focusIndices": [
+          80,
+          81,
+          82,
+          83,
+          84
+        ]
+      },
+      {
+        "id": "seg_155",
+        "sourceSegmentIndex": 154,
+        "startSec": 410.133,
+        "endSec": 411.466,
+        "subtitle": "是宾语从句",
+        "sourceText": "是宾语从句",
+        "type": "PHRASE_EXPLAIN",
+        "noteId": "n017",
+        "sentenceId": "s004",
+        "focusIndices": [
+          80,
+          81,
+          82,
+          83,
+          84
+        ]
+      },
+      {
+        "id": "seg_156",
+        "sourceSegmentIndex": 155,
+        "startSec": 411.466,
+        "endSec": 414,
+        "subtitle": "指邻居们的闲言碎语",
+        "sourceText": "指邻居们的闲言碎语",
+        "type": "PHRASE_EXPLAIN",
+        "noteId": "n017",
+        "sentenceId": "s004",
+        "focusIndices": [
+          80,
+          81,
+          82,
+          83,
+          84
+        ]
+      },
+      {
+        "id": "seg_157",
+        "sourceSegmentIndex": 156,
+        "startSec": 414.3,
+        "endSec": 416.933,
+        "subtitle": "德思礼夫妇极度在乎旁人眼光",
+        "sourceText": "德思礼夫妇极度在乎旁人眼光",
+        "type": "PHRASE_EXPLAIN",
+        "noteId": "n017",
+        "sentenceId": "s004",
+        "focusIndices": [
+          80,
+          81,
+          82,
+          83,
+          84
+        ]
+      },
+      {
+        "id": "seg_158",
+        "sourceSegmentIndex": 157,
+        "startSec": 416.933,
+        "endSec": 418.8,
+        "subtitle": "最怕邻居议论自己",
+        "sourceText": "最怕邻居议论自己",
+        "type": "PHRASE_EXPLAIN",
+        "noteId": "n017",
+        "sentenceId": "s004",
+        "focusIndices": [
+          80,
+          81,
+          82,
+          83,
+          84
+        ]
+      },
+      {
+        "id": "seg_159",
+        "sourceSegmentIndex": 158,
+        "startSec": 418.833,
+        "endSec": 421.866,
+        "subtitle": "这也是他们排斥波特一家的重要原因",
+        "sourceText": "这也是他们排斥波特一家的重要原因",
+        "type": "PHRASE_EXPLAIN",
+        "noteId": "n017",
+        "sentenceId": "s004",
+        "focusIndices": [
+          80,
+          81,
+          82,
+          83,
+          84
+        ]
+      },
+      {
+        "id": "seg_160",
+        "sourceSegmentIndex": 159,
+        "startSec": 422.233,
+        "endSec": 423.333,
+        "subtitle": "这句话翻译",
+        "sourceText": "这句话翻译",
+        "type": "MEANING_EXPLAIN",
+        "noteId": "n018",
+        "sentenceId": "s004"
+      },
+      {
+        "id": "seg_161",
+        "sourceSegmentIndex": 160,
+        "startSec": 423.5,
+        "endSec": 424.466,
+        "subtitle": "德思礼夫妇",
+        "sourceText": "德思礼夫妇",
+        "type": "MEANING_EXPLAIN",
+        "noteId": "n018",
+        "sentenceId": "s004"
+      },
+      {
+        "id": "seg_162",
+        "sourceSegmentIndex": 161,
+        "startSec": 424.466,
+        "endSec": 427.4,
+        "subtitle": "一想到波特夫妇出现在这条街上",
+        "sourceText": "一想到波特夫妇出现在这条街上",
+        "type": "MEANING_EXPLAIN",
+        "noteId": "n018",
+        "sentenceId": "s004"
+      },
+      {
+        "id": "seg_163",
+        "sourceSegmentIndex": 162,
+        "startSec": 427.4,
+        "endSec": 429.266,
+        "subtitle": "邻居们会说三道四",
+        "sourceText": "邻居们会说三道四",
+        "type": "MEANING_EXPLAIN",
+        "noteId": "n018",
+        "sentenceId": "s004"
+      },
+      {
+        "id": "seg_164",
+        "sourceSegmentIndex": 163,
+        "startSec": 429.266,
+        "endSec": 431.2,
+        "subtitle": "就吓得浑身发抖",
+        "sourceText": "就吓得浑身发抖",
+        "type": "MEANING_EXPLAIN",
+        "noteId": "n018",
+        "sentenceId": "s004"
+      },
+      {
+        "id": "seg_165",
+        "sourceSegmentIndex": 164,
+        "startSec": 431.533,
+        "endSec": 435.7,
+        "subtitle": "第五句the Dursley knew that the Potters had a small",
+        "sourceText": "第五句the Dursley knew that the Potters had a small",
+        "type": "READING_CUE"
+      },
+      {
+        "id": "seg_166",
+        "sourceSegmentIndex": 165,
+        "startSec": 435.7,
+        "endSec": 436.8,
+        "subtitle": "son, too,",
+        "sourceText": "son, too,",
+        "type": "SENTENCE_READ",
+        "highlightMode": "progressive",
+        "progressUnit": "word",
+        "wordRange": [
+          101,
+          102
+        ],
+        "sentenceId": "s005"
+      },
+      {
+        "id": "seg_167",
+        "sourceSegmentIndex": 166,
+        "startSec": 436.866,
+        "endSec": 441,
+        "subtitle": "but they had never even seen him.",
+        "sourceText": "but they had never even seen him.",
+        "type": "SENTENCE_READ",
+        "highlightMode": "progressive",
+        "progressUnit": "word",
+        "wordRange": [
+          103,
+          109
+        ],
+        "sentenceId": "s005"
+      },
+      {
+        "id": "seg_168",
+        "sourceSegmentIndex": 167,
+        "startSec": 441.133,
+        "endSec": 443.066,
+        "subtitle": "that引导宾语从句",
+        "sourceText": "that引导宾语从句",
+        "type": "GRAMMAR_EXPLAIN",
+        "noteId": "n019",
+        "sentenceId": "s005",
+        "grammarBlocks": [
+          {
+            "indices": [
+              92,
+              93,
+              94
+            ],
+            "label": "主句",
+            "color": "#E8D5B7"
+          },
+          {
+            "indices": [
+              95,
+              96,
+              97,
+              98,
+              99,
+              100,
+              101,
+              102
+            ],
+            "label": "宾语从句",
+            "color": "#D4E8D4"
+          },
+          {
+            "indices": [
+              103,
+              104,
+              105,
+              106,
+              107,
+              108,
+              109
+            ],
+            "label": "转折分句",
+            "color": "#D5E5F2"
+          }
+        ],
+        "highlightMode": "progressive"
+      },
+      {
+        "id": "seg_169",
+        "sourceSegmentIndex": 168,
+        "startSec": 443.066,
+        "endSec": 446.733,
+        "subtitle": "交代德思礼夫妇知情却冷漠的事实",
+        "sourceText": "交代德思礼夫妇知情却冷漠的事实",
+        "type": "GRAMMAR_EXPLAIN",
+        "noteId": "n019",
+        "sentenceId": "s005",
+        "grammarBlocks": [
+          {
+            "indices": [
+              92,
+              93,
+              94
+            ],
+            "label": "主句",
+            "color": "#E8D5B7"
+          },
+          {
+            "indices": [
+              95,
+              96,
+              97,
+              98,
+              99,
+              100,
+              101,
+              102
+            ],
+            "label": "宾语从句",
+            "color": "#D4E8D4"
+          },
+          {
+            "indices": [
+              103,
+              104,
+              105,
+              106,
+              107,
+              108,
+              109
+            ],
+            "label": "转折分句",
+            "color": "#D5E5F2"
+          }
+        ],
+        "highlightMode": "progressive"
+      },
+      {
+        "id": "seg_170",
+        "sourceSegmentIndex": 169,
+        "startSec": 446.833,
+        "endSec": 449.033,
+        "subtitle": "never even是加强语气",
+        "sourceText": "never even是加强语气",
+        "type": "PHRASE_EXPLAIN",
+        "noteId": "n020",
+        "sentenceId": "s005",
+        "focusIndices": [
+          106,
+          107
+        ],
+        "highlightMode": "progressive"
+      },
+      {
+        "id": "seg_171",
+        "sourceSegmentIndex": 170,
+        "startSec": 449.033,
+        "endSec": 449.5,
+        "subtitle": "甚至",
+        "sourceText": "甚至",
+        "type": "PHRASE_EXPLAIN",
+        "noteId": "n020",
+        "sentenceId": "s005",
+        "focusIndices": [
+          106,
+          107
+        ],
+        "highlightMode": "progressive"
+      },
+      {
+        "id": "seg_172",
+        "sourceSegmentIndex": 171,
+        "startSec": 449.5,
+        "endSec": 452.8,
+        "subtitle": "从来都没有突出他们对哈利的漠视",
+        "sourceText": "从来都没有突出他们对哈利的漠视",
+        "type": "PHRASE_EXPLAIN",
+        "noteId": "n020",
+        "sentenceId": "s005",
+        "focusIndices": [
+          106,
+          107
+        ],
+        "highlightMode": "progressive"
+      },
+      {
+        "id": "seg_173",
+        "sourceSegmentIndex": 172,
+        "startSec": 452.833,
+        "endSec": 454.266,
+        "subtitle": "直白翻译德",
+        "sourceText": "直白翻译德",
+        "type": "MEANING_EXPLAIN",
+        "noteId": "n021",
+        "sentenceId": "s005"
+      },
+      {
+        "id": "seg_174",
+        "sourceSegmentIndex": 173,
+        "startSec": 454.266,
+        "endSec": 457.466,
+        "subtitle": "斯里夫妇知道波特夫妇还有个小儿子",
+        "sourceText": "斯里夫妇知道波特夫妇还有个小儿子",
+        "type": "MEANING_EXPLAIN",
+        "noteId": "n021",
+        "sentenceId": "s005"
+      },
+      {
+        "id": "seg_175",
+        "sourceSegmentIndex": 174,
+        "startSec": 457.5,
+        "endSec": 459.3,
+        "subtitle": "可他们连一面都没见过",
+        "sourceText": "可他们连一面都没见过",
+        "type": "MEANING_EXPLAIN",
+        "noteId": "n021",
+        "sentenceId": "s005"
+      },
+      {
+        "id": "seg_176",
+        "sourceSegmentIndex": 175,
+        "startSec": 459.3,
+        "endSec": 460.233,
+        "subtitle": "这个孩子",
+        "sourceText": "这个孩子",
+        "type": "MEANING_EXPLAIN",
+        "noteId": "n021",
+        "sentenceId": "s005"
+      },
+      {
+        "id": "seg_177",
+        "sourceSegmentIndex": 176,
+        "startSec": 460.5,
+        "endSec": 461.8,
+        "subtitle": "最后一句收尾",
+        "sourceText": "最后一句收尾",
+        "type": "READING_CUE"
+      },
+      {
+        "id": "seg_178",
+        "sourceSegmentIndex": 177,
+        "startSec": 462.066,
+        "endSec": 466,
+        "subtitle": "This boy was another good reason for keeping the Potters away;",
+        "sourceText": "This boy was another good reason for keeping the Potters away;",
+        "type": "SENTENCE_READ",
+        "highlightMode": "progressive",
+        "progressUnit": "word",
+        "wordRange": [
+          110,
+          120
+        ],
+        "sentenceId": "s006"
+      },
+      {
+        "id": "seg_179",
+        "sourceSegmentIndex": 178,
+        "startSec": 466.133,
+        "endSec": 469.5,
+        "subtitle": "they didn't want Dudley mixing with a child like that.",
+        "sourceText": "they didn't want Dudley mixing with a child like that.",
+        "type": "SENTENCE_READ",
+        "highlightMode": "progressive",
+        "progressUnit": "word",
+        "wordRange": [
+          121,
+          130
+        ],
+        "sentenceId": "s006"
+      },
+      {
+        "id": "seg_180",
+        "sourceSegmentIndex": 179,
+        "startSec": 469.666,
+        "endSec": 473.033,
+        "subtitle": "前半句another good reason for doing something",
+        "sourceText": "前半句another good reason for doing something",
+        "type": "PHRASE_EXPLAIN",
+        "noteId": "n022",
+        "sentenceId": "s006",
+        "focusIndices": [
+          113,
+          114,
+          115,
+          116,
+          117,
+          118,
+          119,
+          120
+        ],
+        "highlightMode": "grammar"
+      },
+      {
+        "id": "seg_181",
+        "sourceSegmentIndex": 180,
+        "startSec": 473.033,
+        "endSec": 474.066,
+        "subtitle": "固定结构",
+        "sourceText": "固定结构",
+        "type": "PHRASE_EXPLAIN",
+        "noteId": "n022",
+        "sentenceId": "s006",
+        "focusIndices": [
+          113,
+          114,
+          115,
+          116,
+          117,
+          118,
+          119,
+          120
+        ],
+        "highlightMode": "grammar"
+      },
+      {
+        "id": "seg_182",
+        "sourceSegmentIndex": 181,
+        "startSec": 474.066,
+        "endSec": 476.7,
+        "subtitle": "做某事的另一个充分理由",
+        "sourceText": "做某事的另一个充分理由",
+        "type": "PHRASE_EXPLAIN",
+        "noteId": "n022",
+        "sentenceId": "s006",
+        "focusIndices": [
+          113,
+          114,
+          115,
+          116,
+          117,
+          118,
+          119,
+          120
+        ],
+        "highlightMode": "grammar"
+      },
+      {
+        "id": "seg_183",
+        "sourceSegmentIndex": 182,
+        "startSec": 477,
+        "endSec": 480.066,
+        "subtitle": "keep somebody away是让某人远离",
+        "sourceText": "keep somebody away是让某人远离",
+        "type": "PHRASE_EXPLAIN",
+        "noteId": "n022",
+        "sentenceId": "s006",
+        "focusIndices": [
+          113,
+          114,
+          115,
+          116,
+          117,
+          118,
+          119,
+          120
+        ],
+        "highlightMode": "grammar"
+      },
+      {
+        "id": "seg_184",
+        "sourceSegmentIndex": 183,
+        "startSec": 480.066,
+        "endSec": 482.066,
+        "subtitle": "拒某人于千里之外",
+        "sourceText": "拒某人于千里之外",
+        "type": "PHRASE_EXPLAIN",
+        "noteId": "n022",
+        "sentenceId": "s006",
+        "focusIndices": [
+          113,
+          114,
+          115,
+          116,
+          117,
+          118,
+          119,
+          120
+        ],
+        "highlightMode": "grammar"
+      },
+      {
+        "id": "seg_185",
+        "sourceSegmentIndex": 184,
+        "startSec": 482.133,
+        "endSec": 484.466,
+        "subtitle": "后半句mix with somebody",
+        "sourceText": "后半句mix with somebody",
+        "type": "PHRASE_EXPLAIN",
+        "noteId": "n023",
+        "sentenceId": "s006",
+        "focusIndices": [
+          125,
+          126,
+          127,
+          128,
+          129,
+          130
+        ],
+        "highlightMode": "grammar"
+      },
+      {
+        "id": "seg_186",
+        "sourceSegmentIndex": 185,
+        "startSec": 484.466,
+        "endSec": 486.233,
+        "subtitle": "它是高频动词短语",
+        "sourceText": "它是高频动词短语",
+        "type": "PHRASE_EXPLAIN",
+        "noteId": "n023",
+        "sentenceId": "s006",
+        "focusIndices": [
+          125,
+          126,
+          127,
+          128,
+          129,
+          130
+        ],
+        "highlightMode": "grammar"
+      },
+      {
+        "id": "seg_187",
+        "sourceSegmentIndex": 186,
+        "startSec": 486.233,
+        "endSec": 489.633,
+        "subtitle": "核心含义是与某人交往打交道",
+        "sourceText": "核心含义是与某人交往打交道",
+        "type": "PHRASE_EXPLAIN",
+        "noteId": "n023",
+        "sentenceId": "s006",
+        "focusIndices": [
+          125,
+          126,
+          127,
+          128,
+          129,
+          130
+        ],
+        "highlightMode": "grammar"
+      },
+      {
+        "id": "seg_188",
+        "sourceSegmentIndex": 187,
+        "startSec": 489.633,
+        "endSec": 490.833,
+        "subtitle": "混在一起",
+        "sourceText": "混在一起",
+        "type": "PHRASE_EXPLAIN",
+        "noteId": "n023",
+        "sentenceId": "s006",
+        "focusIndices": [
+          125,
+          126,
+          127,
+          128,
+          129,
+          130
+        ],
+        "highlightMode": "grammar"
+      },
+      {
+        "id": "seg_189",
+        "sourceSegmentIndex": 188,
+        "startSec": 490.9,
+        "endSec": 494.1,
+        "subtitle": "专门用来描述人与人之间的社交往来",
+        "sourceText": "专门用来描述人与人之间的社交往来",
+        "type": "PHRASE_EXPLAIN",
+        "noteId": "n023",
+        "sentenceId": "s006",
+        "focusIndices": [
+          125,
+          126,
+          127,
+          128,
+          129,
+          130
+        ],
+        "highlightMode": "grammar"
+      },
+      {
+        "id": "seg_190",
+        "sourceSegmentIndex": 189,
+        "startSec": 494.1,
+        "endSec": 496.433,
+        "subtitle": "既可以指正常的交友相处",
+        "sourceText": "既可以指正常的交友相处",
+        "type": "PHRASE_EXPLAIN",
+        "noteId": "n023",
+        "sentenceId": "s006",
+        "focusIndices": [
+          125,
+          126,
+          127,
+          128,
+          129,
+          130
+        ],
+        "highlightMode": "grammar"
+      },
+      {
+        "id": "seg_191",
+        "sourceSegmentIndex": 190,
+        "startSec": 496.433,
+        "endSec": 497.933,
+        "subtitle": "也能带有贬义",
+        "sourceText": "也能带有贬义",
+        "type": "PHRASE_EXPLAIN",
+        "noteId": "n023",
+        "sentenceId": "s006",
+        "focusIndices": [
+          125,
+          126,
+          127,
+          128,
+          129,
+          130
+        ],
+        "highlightMode": "grammar"
+      },
+      {
+        "id": "seg_192",
+        "sourceSegmentIndex": 191,
+        "startSec": 497.933,
+        "endSec": 500.733,
+        "subtitle": "指和不好的人厮混结交",
+        "sourceText": "指和不好的人厮混结交",
+        "type": "PHRASE_EXPLAIN",
+        "noteId": "n023",
+        "sentenceId": "s006",
+        "focusIndices": [
+          125,
+          126,
+          127,
+          128,
+          129,
+          130
+        ],
+        "highlightMode": "grammar"
+      },
+      {
+        "id": "seg_193",
+        "sourceSegmentIndex": 192,
+        "startSec": 500.866,
+        "endSec": 502.7,
+        "subtitle": "原文里就是贬义色彩",
+        "sourceText": "原文里就是贬义色彩",
+        "type": "PHRASE_EXPLAIN",
+        "noteId": "n023",
+        "sentenceId": "s006",
+        "focusIndices": [
+          125,
+          126,
+          127,
+          128,
+          129,
+          130
+        ],
+        "highlightMode": "grammar"
+      },
+      {
+        "id": "seg_194",
+        "sourceSegmentIndex": 193,
+        "startSec": 502.7,
+        "endSec": 506.133,
+        "subtitle": "体现德思礼夫妇对哈利的嫌弃和偏见",
+        "sourceText": "体现德思礼夫妇对哈利的嫌弃和偏见",
+        "type": "PHRASE_EXPLAIN",
+        "noteId": "n023",
+        "sentenceId": "s006",
+        "focusIndices": [
+          125,
+          126,
+          127,
+          128,
+          129,
+          130
+        ]
+      },
+      {
+        "id": "seg_195",
+        "sourceSegmentIndex": 194,
+        "startSec": 506.433,
+        "endSec": 508.5,
+        "subtitle": "中性用法正常交往",
+        "sourceText": "中性用法正常交往",
+        "type": "PHRASE_EXPLAIN",
+        "noteId": "n023",
+        "sentenceId": "s006",
+        "focusIndices": [
+          125,
+          126,
+          127,
+          128,
+          129,
+          130
+        ]
+      },
+      {
+        "id": "seg_196",
+        "sourceSegmentIndex": 195,
+        "startSec": 508.7,
+        "endSec": 510.933,
+        "subtitle": "i like to mix with different people",
+        "sourceText": "i like to mix with different people",
+        "type": "PHRASE_EXPLAIN",
+        "noteId": "n023",
+        "sentenceId": "s006",
+        "focusIndices": [
+          125,
+          126,
+          127,
+          128,
+          129,
+          130
+        ]
+      },
+      {
+        "id": "seg_197",
+        "sourceSegmentIndex": 196,
+        "startSec": 511.033,
+        "endSec": 513.2,
+        "subtitle": "我喜欢和不同的人打交道",
+        "sourceText": "我喜欢和不同的人打交道",
+        "type": "PHRASE_EXPLAIN",
+        "noteId": "n023",
+        "sentenceId": "s006",
+        "focusIndices": [
+          125,
+          126,
+          127,
+          128,
+          129,
+          130
+        ]
+      },
+      {
+        "id": "seg_198",
+        "sourceSegmentIndex": 197,
+        "startSec": 513.333,
+        "endSec": 515.466,
+        "subtitle": "贬义用法贬义厮混",
+        "sourceText": "贬义用法贬义厮混",
+        "type": "PHRASE_EXPLAIN",
+        "noteId": "n023",
+        "sentenceId": "s006",
+        "focusIndices": [
+          125,
+          126,
+          127,
+          128,
+          129,
+          130
+        ]
+      },
+      {
+        "id": "seg_199",
+        "sourceSegmentIndex": 198,
+        "startSec": 515.666,
+        "endSec": 518.033,
+        "subtitle": "Don't mix with those bad boys",
+        "sourceText": "Don't mix with those bad boys",
+        "type": "PHRASE_EXPLAIN",
+        "noteId": "n023",
+        "sentenceId": "s006",
+        "focusIndices": [
+          125,
+          126,
+          127,
+          128,
+          129,
+          130
+        ]
+      },
+      {
+        "id": "seg_200",
+        "sourceSegmentIndex": 199,
+        "startSec": 518.1,
+        "endSec": 520,
+        "subtitle": "别和那些坏小子厮混",
+        "sourceText": "别和那些坏小子厮混",
+        "type": "PHRASE_EXPLAIN",
+        "noteId": "n023",
+        "sentenceId": "s006",
+        "focusIndices": [
+          125,
+          126,
+          127,
+          128,
+          129,
+          130
+        ]
+      },
+      {
+        "id": "seg_201",
+        "sourceSegmentIndex": 200,
+        "startSec": 520.133,
+        "endSec": 524.233,
+        "subtitle": "原文里didn't want Dudley mixing with a child like that",
+        "sourceText": "原文里didn't want Dudley mixing with a child like that",
+        "type": "GRAMMAR_EXPLAIN",
+        "noteId": "n024",
+        "sentenceId": "s006",
+        "grammarBlocks": [
+          {
+            "indices": [
+              121,
+              122,
+              123
+            ],
+            "label": "谓语部分",
+            "color": "#E8D5B7"
+          },
+          {
+            "indices": [
+              124
+            ],
+            "label": "宾语",
+            "color": "#D4E8D4"
+          },
+          {
+            "indices": [
+              125,
+              126,
+              127,
+              128,
+              129,
+              130
+            ],
+            "label": "宾补",
+            "color": "#D5E5F2"
+          }
+        ]
+      },
+      {
+        "id": "seg_202",
+        "sourceSegmentIndex": 201,
+        "startSec": 524.233,
+        "endSec": 526.333,
+        "subtitle": "用的就是现在分词形式",
+        "sourceText": "用的就是现在分词形式",
+        "type": "GRAMMAR_EXPLAIN",
+        "noteId": "n024",
+        "sentenceId": "s006",
+        "grammarBlocks": [
+          {
+            "indices": [
+              121,
+              122,
+              123
+            ],
+            "label": "谓语部分",
+            "color": "#E8D5B7"
+          },
+          {
+            "indices": [
+              124
+            ],
+            "label": "宾语",
+            "color": "#D4E8D4"
+          },
+          {
+            "indices": [
+              125,
+              126,
+              127,
+              128,
+              129,
+              130
+            ],
+            "label": "宾补",
+            "color": "#D5E5F2"
+          }
+        ]
+      },
+      {
+        "id": "seg_203",
+        "sourceSegmentIndex": 202,
+        "startSec": 526.533,
+        "endSec": 528.5,
+        "subtitle": "want somebody doing something",
+        "sourceText": "want somebody doing something",
+        "type": "GRAMMAR_EXPLAIN",
+        "noteId": "n024",
+        "sentenceId": "s006",
+        "grammarBlocks": [
+          {
+            "indices": [
+              121,
+              122,
+              123
+            ],
+            "label": "谓语部分",
+            "color": "#E8D5B7"
+          },
+          {
+            "indices": [
+              124
+            ],
+            "label": "宾语",
+            "color": "#D4E8D4"
+          },
+          {
+            "indices": [
+              125,
+              126,
+              127,
+              128,
+              129,
+              130
+            ],
+            "label": "宾补",
+            "color": "#D5E5F2"
+          }
+        ]
+      },
+      {
+        "id": "seg_204",
+        "sourceSegmentIndex": 203,
+        "startSec": 528.5,
+        "endSec": 531.3,
+        "subtitle": "表示不想让某人做某事",
+        "sourceText": "表示不想让某人做某事",
+        "type": "GRAMMAR_EXPLAIN",
+        "noteId": "n024",
+        "sentenceId": "s006",
+        "grammarBlocks": [
+          {
+            "indices": [
+              121,
+              122,
+              123
+            ],
+            "label": "谓语部分",
+            "color": "#E8D5B7"
+          },
+          {
+            "indices": [
+              124
+            ],
+            "label": "宾语",
+            "color": "#D4E8D4"
+          },
+          {
+            "indices": [
+              125,
+              126,
+              127,
+              128,
+              129,
+              130
+            ],
+            "label": "宾补",
+            "color": "#D5E5F2"
+          }
+        ]
+      },
+      {
+        "id": "seg_205",
+        "sourceSegmentIndex": 204,
+        "startSec": 531.3,
+        "endSec": 533.033,
+        "subtitle": "强化抵触情绪",
+        "sourceText": "强化抵触情绪",
+        "type": "GRAMMAR_EXPLAIN",
+        "noteId": "n024",
+        "sentenceId": "s006",
+        "grammarBlocks": [
+          {
+            "indices": [
+              121,
+              122,
+              123
+            ],
+            "label": "谓语部分",
+            "color": "#E8D5B7"
+          },
+          {
+            "indices": [
+              124
+            ],
+            "label": "宾语",
+            "color": "#D4E8D4"
+          },
+          {
+            "indices": [
+              125,
+              126,
+              127,
+              128,
+              129,
+              130
+            ],
+            "label": "宾补",
+            "color": "#D5E5F2"
+          }
+        ]
+      },
+      {
+        "id": "seg_206",
+        "sourceSegmentIndex": 205,
+        "startSec": 533.533,
+        "endSec": 536.633,
+        "subtitle": "Dudley是德思礼夫妇的宝贝儿子达利",
+        "sourceText": "Dudley是德思礼夫妇的宝贝儿子达利",
+        "type": "SUMMARY"
+      },
+      {
+        "id": "seg_207",
+        "sourceSegmentIndex": 206,
+        "startSec": 536.666,
+        "endSec": 539.8,
+        "subtitle": "他们打心底觉得哈利另类不体面",
+        "sourceText": "他们打心底觉得哈利另类不体面",
+        "type": "SUMMARY"
+      },
+      {
+        "id": "seg_208",
+        "sourceSegmentIndex": 207,
+        "startSec": 539.8,
+        "endSec": 542.633,
+        "subtitle": "生怕达利跟哈利来往被带坏",
+        "sourceText": "生怕达利跟哈利来往被带坏",
+        "type": "SUMMARY"
+      },
+      {
+        "id": "seg_209",
+        "sourceSegmentIndex": 208,
+        "startSec": 542.633,
+        "endSec": 544.9,
+        "subtitle": "所以才坚决排斥哈利",
+        "sourceText": "所以才坚决排斥哈利",
+        "type": "SUMMARY"
+      },
+      {
+        "id": "seg_210",
+        "sourceSegmentIndex": 209,
+        "startSec": 545,
+        "endSec": 546.433,
+        "subtitle": "把这对夫妇的势利",
+        "sourceText": "把这对夫妇的势利",
+        "type": "SUMMARY"
+      },
+      {
+        "id": "seg_211",
+        "sourceSegmentIndex": 210,
+        "startSec": 546.433,
+        "endSec": 548.8,
+        "subtitle": "刻薄体现的淋漓尽致",
+        "sourceText": "刻薄体现的淋漓尽致",
+        "type": "SUMMARY"
+      },
+      {
+        "id": "seg_212",
+        "sourceSegmentIndex": 211,
+        "startSec": 549.033,
+        "endSec": 551.2,
+        "subtitle": "这句话翻译这个男孩",
+        "sourceText": "这句话翻译这个男孩",
+        "type": "MEANING_EXPLAIN",
+        "noteId": "n025",
+        "sentenceId": "s006"
+      },
+      {
+        "id": "seg_213",
+        "sourceSegmentIndex": 212,
+        "startSec": 551.2,
+        "endSec": 554.266,
+        "subtitle": "也是他们疏远波特一家的另一个理由",
+        "sourceText": "也是他们疏远波特一家的另一个理由",
+        "type": "MEANING_EXPLAIN",
+        "noteId": "n025",
+        "sentenceId": "s006"
+      },
+      {
+        "id": "seg_214",
+        "sourceSegmentIndex": 213,
+        "startSec": 554.433,
+        "endSec": 556.833,
+        "subtitle": "他们可不想让达利和这样的孩子",
+        "sourceText": "他们可不想让达利和这样的孩子",
+        "type": "MEANING_EXPLAIN",
+        "noteId": "n025",
+        "sentenceId": "s006"
+      },
+      {
+        "id": "seg_215",
+        "sourceSegmentIndex": 214,
+        "startSec": 556.833,
+        "endSec": 558.1,
+        "subtitle": "有任何来往",
+        "sourceText": "有任何来往",
+        "type": "MEANING_EXPLAIN",
+        "noteId": "n025",
+        "sentenceId": "s006"
+      },
+      {
+        "id": "seg_216",
+        "sourceSegmentIndex": 215,
+        "startSec": 558.5,
+        "endSec": 560.066,
+        "subtitle": "这段话承接上文",
+        "sourceText": "这段话承接上文",
+        "type": "SUMMARY",
+        "noteId": "n026"
+      },
+      {
+        "id": "seg_217",
+        "sourceSegmentIndex": 216,
+        "startSec": 560.066,
+        "endSec": 563.4,
+        "subtitle": "彻底揭开了德思礼夫妇的秘密和恐惧",
+        "sourceText": "彻底揭开了德思礼夫妇的秘密和恐惧",
+        "type": "SUMMARY",
+        "noteId": "n026"
+      },
+      {
+        "id": "seg_218",
+        "sourceSegmentIndex": 217,
+        "startSec": 563.6,
+        "endSec": 564.7,
+        "subtitle": "他们坐拥优",
+        "sourceText": "他们坐拥优",
+        "type": "SUMMARY",
+        "noteId": "n026"
+      },
+      {
+        "id": "seg_219",
+        "sourceSegmentIndex": 218,
+        "startSec": 564.7,
+        "endSec": 567.433,
+        "subtitle": "渥生活却因为妹妹一家的另类",
+        "sourceText": "渥生活却因为妹妹一家的另类",
+        "type": "SUMMARY",
+        "noteId": "n026"
+      },
+      {
+        "id": "seg_220",
+        "sourceSegmentIndex": 219,
+        "startSec": 567.433,
+        "endSec": 570.033,
+        "subtitle": "拼命隐瞒波特夫妇的存在",
+        "sourceText": "拼命隐瞒波特夫妇的存在",
+        "type": "SUMMARY",
+        "noteId": "n026"
+      },
+      {
+        "id": "seg_221",
+        "sourceSegmentIndex": 220,
+        "startSec": 570.066,
+        "endSec": 573.033,
+        "subtitle": "甚至连亲外甥哈利都不愿意见",
+        "sourceText": "甚至连亲外甥哈利都不愿意见",
+        "type": "SUMMARY",
+        "noteId": "n026"
+      },
+      {
+        "id": "seg_222",
+        "sourceSegmentIndex": 221,
+        "startSec": 573.033,
+        "endSec": 576.1,
+        "subtitle": "既深化了德思礼夫妇虚荣刻薄",
+        "sourceText": "既深化了德思礼夫妇虚荣刻薄",
+        "type": "SUMMARY",
+        "noteId": "n026"
+      },
+      {
+        "id": "seg_223",
+        "sourceSegmentIndex": 222,
+        "startSec": 576.1,
+        "endSec": 578.1,
+        "subtitle": "在乎世俗眼光的性格",
+        "sourceText": "在乎世俗眼光的性格",
+        "type": "SUMMARY",
+        "noteId": "n026"
+      },
+      {
+        "id": "seg_224",
+        "sourceSegmentIndex": 223,
+        "startSec": 578.133,
+        "endSec": 581.4,
+        "subtitle": "又交代了哈利和德思礼家的亲属关系",
+        "sourceText": "又交代了哈利和德思礼家的亲属关系",
+        "type": "SUMMARY",
+        "noteId": "n026"
+      },
+      {
+        "id": "seg_225",
+        "sourceSegmentIndex": 224,
+        "startSec": 581.433,
+        "endSec": 583.8,
+        "subtitle": "为后续哈利被送到女真路",
+        "sourceText": "为后续哈利被送到女真路",
+        "type": "SUMMARY",
+        "noteId": "n026"
+      },
+      {
+        "id": "seg_226",
+        "sourceSegmentIndex": 225,
+        "startSec": 583.8,
+        "endSec": 585.466,
+        "subtitle": "埋下了关键伏笔",
+        "sourceText": "埋下了关键伏笔",
+        "type": "SUMMARY",
+        "noteId": "n026"
+      },
+      {
+        "id": "seg_227",
+        "sourceSegmentIndex": 226,
+        "startSec": 585.633,
+        "endSec": 588.533,
+        "subtitle": "也把魔法世界和麻瓜世界的对立感",
+        "sourceText": "也把魔法世界和麻瓜世界的对立感",
+        "type": "SUMMARY",
+        "noteId": "n026"
+      },
+      {
+        "id": "seg_228",
+        "sourceSegmentIndex": 227,
+        "startSec": 588.533,
+        "endSec": 590.066,
+        "subtitle": "拉的更满了",
+        "sourceText": "拉的更满了",
+        "type": "SUMMARY",
+        "noteId": "n026"
+      }
+    ]
+  }
+}

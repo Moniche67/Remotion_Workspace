@@ -11,7 +11,7 @@ import type { ReadingState, ParagraphData, NoteContent } from './types';
 import { getCurrentStage } from './stateMachine';
 import { calculateHighlight } from './highlightEngine';
 import { calculateScrollOffset, createScrollConfig } from './scrollEngine';
-import { LAYOUT, TEXT_STYLES, STAGE_LABELS } from '../components/constants';
+import { LAYOUT, TEXT_STYLES, STAGE_LABELS } from '../shared/constants';
 
 /**
  * 阅读状态 Hook 配置
@@ -33,10 +33,10 @@ export interface UseReadingStateConfig {
  * 使用示例：
  * ```tsx
  * import { useReadingState } from '../engine';
- * import { paragraph001 } from '../data/hp_book1/chapter01';
+ * import { hps01Chapter1Episode01 } from '../data/hp_book1/chapter01';
  * 
  * const MyVideo: React.FC = () => {
- *   const state = useReadingState(paragraph001);
+ *   const state = useReadingState(hps01Chapter1Episode01);
  *   
  *   return (
  *     <TextStage

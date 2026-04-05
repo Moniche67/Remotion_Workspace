@@ -1,5 +1,5 @@
 {
-  "version": "1.0",
+  "version": "1.1",
   "id": "hps01_ch01_01",
   "meta": {
     "series": "Harry Potter Close Reading",
@@ -8,8 +8,8 @@
     "chapterTitle": "The Boy Who Lived",
     "episode": 1,
     "sourceTimelineFile": "HPS01Chapter1_01.tts.timeline.json",
-    "sourceAudioFile": "HPS01Chapter1_01-speech.mp3",
-    "generatedFrom": "tts.timeline.json only"
+    "sourceAudioFile": "HPS01Chapter1_01.mp3",
+    "generatedFrom": "schema-v1.1 aligned to tts.timeline.json"
   },
   "text": "Mr. and Mrs. Dursley, of number four, Privet Drive, were proud to say that they were perfectly normal, thank you very much. They were the last people you'd expect to be involved in anything strange or mysterious, because they just didn't hold with such nonsense.",
   "sentences": [
@@ -31,51 +31,141 @@
     }
   ],
   "words": [
-    "Mr.",
-    "and",
-    "Mrs.",
-    "Dursley,",
-    "of",
-    "number",
-    "four,",
-    "Privet",
-    "Drive,",
-    "were",
-    "proud",
-    "to",
-    "say",
-    "that",
-    "they",
-    "were",
-    "perfectly",
-    "normal,",
-    "thank",
-    "you",
-    "very",
-    "much.",
-    "They",
-    "were",
-    "the",
-    "last",
-    "people",
-    "you'd",
-    "expect",
-    "to",
-    "be",
-    "involved",
-    "in",
-    "anything",
-    "strange",
-    "or",
-    "mysterious,",
-    "because",
-    "they",
-    "just",
-    "didn't",
-    "hold",
-    "with",
-    "such",
-    "nonsense."
+    {
+      "text": "Mr."
+    },
+    {
+      "text": "and"
+    },
+    {
+      "text": "Mrs."
+    },
+    {
+      "text": "Dursley,"
+    },
+    {
+      "text": "of"
+    },
+    {
+      "text": "number"
+    },
+    {
+      "text": "four,"
+    },
+    {
+      "text": "Privet"
+    },
+    {
+      "text": "Drive,"
+    },
+    {
+      "text": "were"
+    },
+    {
+      "text": "proud"
+    },
+    {
+      "text": "to"
+    },
+    {
+      "text": "say"
+    },
+    {
+      "text": "that"
+    },
+    {
+      "text": "they"
+    },
+    {
+      "text": "were"
+    },
+    {
+      "text": "perfectly"
+    },
+    {
+      "text": "normal,"
+    },
+    {
+      "text": "thank"
+    },
+    {
+      "text": "you"
+    },
+    {
+      "text": "very"
+    },
+    {
+      "text": "much."
+    },
+    {
+      "text": "They"
+    },
+    {
+      "text": "were"
+    },
+    {
+      "text": "the"
+    },
+    {
+      "text": "last"
+    },
+    {
+      "text": "people"
+    },
+    {
+      "text": "you'd"
+    },
+    {
+      "text": "expect"
+    },
+    {
+      "text": "to"
+    },
+    {
+      "text": "be"
+    },
+    {
+      "text": "involved"
+    },
+    {
+      "text": "in"
+    },
+    {
+      "text": "anything"
+    },
+    {
+      "text": "strange"
+    },
+    {
+      "text": "or"
+    },
+    {
+      "text": "mysterious,"
+    },
+    {
+      "text": "because"
+    },
+    {
+      "text": "they"
+    },
+    {
+      "text": "just"
+    },
+    {
+      "text": "didn't"
+    },
+    {
+      "text": "hold"
+    },
+    {
+      "text": "with"
+    },
+    {
+      "text": "such"
+    },
+    {
+      "text": "nonsense."
+    }
   ],
   "notes": [
     {
@@ -237,9 +327,13 @@
     }
   ],
   "audioTimeline": {
-    "audioSrc": "HPS01Chapter1_01-speech.mp3",
-    "durationSec": 425.11999999999995,
-    "segmentCount": 54,
+    "audioSrc": "HPS01Chapter1_01.wav",
+    "durationSec": 365.187,
+    "segmentCount": 60,
+    "hasWordTimestamps": true,
+    "source": "doubao_native_subtitles",
+    "sourceTimelineFile": "HPS01Chapter1_01.tts.timeline.json",
+    "sourceAudioFile": "HPS01Chapter1_01.mp3",
     "correction": {
       "status": "corrected_from_source",
       "method": "source_text_rechunked_to_match_asr_timestamps"
@@ -248,73 +342,347 @@
       {
         "id": "seg_001",
         "sourceSegmentIndex": 0,
-        "startSec": 0,
-        "endSec": 6.8,
-        "subtitle": "哈喽朋友们！今天我们正式开启《Harry Potter and the Sorcerers Stone》的精读之旅，",
+        "startSec": 0.205,
+        "endSec": 3.195,
+        "subtitle": "今天我们就从第一章第一段开始讲起。",
+        "sourceText": "今天我们就从第一章第一段开始讲起。",
         "type": "INTRO"
       },
       {
         "id": "seg_002",
+        "type": "READING_CUE",
+        "startSec": 3.195,
+        "endSec": 6.905,
+        "subtitle": "先看下原文，接下来我们再逐句讲解：",
         "sourceSegmentIndex": 1,
-        "startSec": 6.8,
-        "endSec": 12.120000000000001,
-        "subtitle": "接下来我们会逐句精讲，一点点将这本书吃透、读透。",
-        "type": "INTRO"
+        "sourceText": "先看下原文，接下来我们再逐句讲解："
+      },
+      {
+        "id": "seg_002_read",
+        "type": "PARAGRAPH_READ",
+        "startSec": 6.905,
+        "endSec": 9.2,
+        "subtitle": "Mr. and Mrs. Dursley,",
+        "sourceSegmentIndex": 1,
+        "sourceText": "Mr. and Mrs. Dursley,",
+        "sentenceId": "s001",
+        "wordRange": [
+          0,
+          3
+        ],
+        "highlightMode": "progressive",
+        "progressUnit": "word",
+        "timingMode": "word_timestamps",
+        "wordTimings": [
+          {
+            "startSec": 6.905,
+            "endSec": 7.455,
+            "text": "Mr."
+          },
+          {
+            "startSec": 7.485,
+            "endSec": 7.675,
+            "text": "and"
+          },
+          {
+            "startSec": 7.675,
+            "endSec": 8.145,
+            "text": "Mrs."
+          },
+          {
+            "startSec": 8.145,
+            "endSec": 8.895,
+            "text": "Dursley,"
+          }
+        ]
       },
       {
         "id": "seg_003",
         "sourceSegmentIndex": 2,
-        "startSec": 12.120000000000001,
-        "endSec": 18.080000000000002,
-        "subtitle": "如果你还没有完整精读过一本英文原著，那这一本绝对是你的最佳选择。",
-        "type": "INTRO"
-      },
-      {
-        "id": "seg_004",
-        "sourceSegmentIndex": 3,
-        "startSec": 18.080000000000002,
-        "endSec": 22.72,
-        "subtitle": "今天我们就从开篇第一段开始讲起。\n先听一遍原文：",
-        "type": "INTRO"
-      },
-      {
-        "id": "seg_005",
-        "sourceSegmentIndex": 4,
-        "startSec": 22.72,
-        "endSec": 32.72,
-        "subtitle": "Mr. and Mrs. Dursley, of number four, Privet Drive, were proud to say that they were perfectly normal, thank you very much.",
+        "startSec": 9.2,
+        "endSec": 17.305,
+        "subtitle": "of number four, Privet Drive, were proud to say that they were perfectly normal, thank you very much.",
+        "sourceText": "of number four, Privet Drive, were proud to say that they were perfectly normal, thank you very much.",
         "type": "PARAGRAPH_READ",
         "sentenceId": "s001",
         "wordRange": [
-          0,
+          4,
           21
         ],
         "highlightMode": "progressive",
         "progressUnit": "word",
-        "timingMode": "uniform"
+        "timingMode": "word_timestamps",
+        "wordTimings": [
+          {
+            "startSec": 9.2,
+            "endSec": 9.275,
+            "text": "of"
+          },
+          {
+            "startSec": 9.305,
+            "endSec": 9.755,
+            "text": "number"
+          },
+          {
+            "startSec": 9.755,
+            "endSec": 10.335,
+            "text": "four,"
+          },
+          {
+            "startSec": 10.435,
+            "endSec": 11.045,
+            "text": "Privet"
+          },
+          {
+            "startSec": 11.075,
+            "endSec": 11.655,
+            "text": "Drive,"
+          },
+          {
+            "startSec": 12.005,
+            "endSec": 12.155,
+            "text": "were"
+          },
+          {
+            "startSec": 12.155,
+            "endSec": 12.605,
+            "text": "proud"
+          },
+          {
+            "startSec": 12.605,
+            "endSec": 12.685,
+            "text": "to"
+          },
+          {
+            "startSec": 12.685,
+            "endSec": 12.905,
+            "text": "say"
+          },
+          {
+            "startSec": 12.905,
+            "endSec": 13.305,
+            "text": "that"
+          },
+          {
+            "startSec": 13.385,
+            "endSec": 13.595,
+            "text": "they"
+          },
+          {
+            "startSec": 13.595,
+            "endSec": 13.735,
+            "text": "were"
+          },
+          {
+            "startSec": 13.735,
+            "endSec": 14.575,
+            "text": "perfectly"
+          },
+          {
+            "startSec": 14.575,
+            "endSec": 15.155,
+            "text": "normal,"
+          },
+          {
+            "startSec": 15.475,
+            "endSec": 15.805,
+            "text": "thank"
+          },
+          {
+            "startSec": 15.805,
+            "endSec": 15.955,
+            "text": "you"
+          },
+          {
+            "startSec": 15.955,
+            "endSec": 16.225,
+            "text": "very"
+          },
+          {
+            "startSec": 16.225,
+            "endSec": 16.715,
+            "text": "much."
+          }
+        ]
       },
       {
-        "id": "seg_006",
-        "sourceSegmentIndex": 5,
-        "startSec": 32.72,
-        "endSec": 41.4,
-        "subtitle": "They were the last people you'd expect to be involved in anything strange or mysterious, because they just didn't hold with such nonsense.\n接下来我们逐句讲解",
+        "id": "seg_004",
+        "sourceSegmentIndex": 3,
+        "startSec": 17.305,
+        "endSec": 23.365,
+        "subtitle": "They were the last people you'd expect to be involved in anything strange or mysterious,",
+        "sourceText": "They were the last people you'd expect to be involved in anything strange or mysterious,",
         "type": "PARAGRAPH_READ",
         "sentenceId": "s002",
         "wordRange": [
           22,
+          36
+        ],
+        "highlightMode": "progressive",
+        "progressUnit": "word",
+        "timingMode": "word_timestamps",
+        "wordTimings": [
+          {
+            "startSec": 17.305,
+            "endSec": 17.455,
+            "text": "They"
+          },
+          {
+            "startSec": 17.455,
+            "endSec": 17.555,
+            "text": "were"
+          },
+          {
+            "startSec": 17.555,
+            "endSec": 17.695,
+            "text": "the"
+          },
+          {
+            "startSec": 17.695,
+            "endSec": 18.075,
+            "text": "last"
+          },
+          {
+            "startSec": 18.075,
+            "endSec": 18.465,
+            "text": "people"
+          },
+          {
+            "startSec": 18.465,
+            "endSec": 18.675,
+            "text": "you'd"
+          },
+          {
+            "startSec": 18.675,
+            "endSec": 19.305,
+            "text": "expect"
+          },
+          {
+            "startSec": 19.335,
+            "endSec": 19.485,
+            "text": "to"
+          },
+          {
+            "startSec": 19.485,
+            "endSec": 19.645,
+            "text": "be"
+          },
+          {
+            "startSec": 19.645,
+            "endSec": 20.175,
+            "text": "involved"
+          },
+          {
+            "startSec": 20.205,
+            "endSec": 20.395,
+            "text": "in"
+          },
+          {
+            "startSec": 20.425,
+            "endSec": 20.985,
+            "text": "anything"
+          },
+          {
+            "startSec": 20.985,
+            "endSec": 21.675,
+            "text": "strange"
+          },
+          {
+            "startSec": 21.735,
+            "endSec": 21.905,
+            "text": "or"
+          },
+          {
+            "startSec": 21.905,
+            "endSec": 22.755,
+            "text": "mysterious,"
+          }
+        ]
+      },
+      {
+        "id": "seg_005",
+        "sourceSegmentIndex": 4,
+        "startSec": 23.365,
+        "endSec": 27.41,
+        "subtitle": "because they just didn't hold with such nonsense.",
+        "sourceText": "because they just didn't hold with such nonsense.",
+        "type": "PARAGRAPH_READ",
+        "sentenceId": "s002",
+        "wordRange": [
+          37,
           44
         ],
         "highlightMode": "progressive",
         "progressUnit": "word",
-        "timingMode": "uniform"
+        "timingMode": "word_timestamps",
+        "wordTimings": [
+          {
+            "startSec": 23.365,
+            "endSec": 23.745,
+            "text": "because"
+          },
+          {
+            "startSec": 23.745,
+            "endSec": 23.895,
+            "text": "they"
+          },
+          {
+            "startSec": 23.895,
+            "endSec": 24.205,
+            "text": "just"
+          },
+          {
+            "startSec": 24.255,
+            "endSec": 24.635,
+            "text": "didn't"
+          },
+          {
+            "startSec": 24.635,
+            "endSec": 25.095,
+            "text": "hold"
+          },
+          {
+            "startSec": 25.135,
+            "endSec": 25.325,
+            "text": "with"
+          },
+          {
+            "startSec": 25.325,
+            "endSec": 25.735,
+            "text": "such"
+          },
+          {
+            "startSec": 25.735,
+            "endSec": 26.645,
+            "text": "nonsense."
+          }
+        ]
+      },
+      {
+        "id": "seg_006",
+        "sourceSegmentIndex": 5,
+        "startSec": 27.41,
+        "endSec": 31.497,
+        "subtitle": "Mr. and Mrs. Dursley。",
+        "sourceText": "Mr. and Mrs. Dursley。",
+        "type": "PHRASE_EXPLAIN",
+        "sentenceId": "s001",
+        "highlightMode": "focus",
+        "noteId": "n001",
+        "focusIndices": [
+          0,
+          1,
+          2,
+          3
+        ]
       },
       {
         "id": "seg_007",
         "sourceSegmentIndex": 6,
-        "startSec": 41.4,
-        "endSec": 50.36,
-        "subtitle": "首先看第一句：Mr. and Mrs. Dursley。这个很简单，就是“德思礼夫妇”，Mr.是“先生”，",
+        "startSec": 31.497,
+        "endSec": 37.117,
+        "subtitle": "哈利·波特的姨妈和姨父，德思礼夫妇，大家记好这个称呼就可以了。",
+        "sourceText": "哈利·波特的姨妈和姨父，德思礼夫妇，大家记好这个称呼就可以了。",
         "type": "PHRASE_EXPLAIN",
         "sentenceId": "s001",
         "highlightMode": "focus",
@@ -329,26 +697,29 @@
       {
         "id": "seg_008",
         "sourceSegmentIndex": 7,
-        "startSec": 50.36,
-        "endSec": 61.68,
-        "subtitle": "Mrs.是“夫人”，合起来就是咱们说的德思礼夫妇，也就是哈利·波特的姨妈和姨父，大家记好这个称呼就可以了。\n接下来是：",
+        "startSec": 37.117,
+        "endSec": 41.272,
+        "subtitle": "接下来是：of number four, Privet Drive。",
+        "sourceText": "接下来是：of number four, Privet Drive。",
         "type": "PHRASE_EXPLAIN",
         "sentenceId": "s001",
         "highlightMode": "focus",
-        "noteId": "n001",
+        "noteId": "n002",
         "focusIndices": [
-          0,
-          1,
-          2,
-          3
+          4,
+          5,
+          6,
+          7,
+          8
         ]
       },
       {
         "id": "seg_009",
         "sourceSegmentIndex": 8,
-        "startSec": 61.68,
-        "endSec": 76.28,
-        "subtitle": "of number four, Privet Drive。这是一个非常地道的后置定语，相当于who live at number four, Privet Drive，用来补充说明德思礼夫妇的住址。这里跟大家科普一下英文地址的写法，",
+        "startSec": 41.272,
+        "endSec": 51.647,
+        "subtitle": "这是一个非常地道的后置定语，相当于who live at number four, Privet Drive，用来补充说明德思礼夫妇的住址。",
+        "sourceText": "这是一个非常地道的后置定语，相当于who live at number four, Privet Drive，用来补充说明德思礼夫妇的住址。",
         "type": "PHRASE_EXPLAIN",
         "sentenceId": "s001",
         "highlightMode": "focus",
@@ -364,9 +735,10 @@
       {
         "id": "seg_010",
         "sourceSegmentIndex": 9,
-        "startSec": 76.28,
-        "endSec": 82.03999999999999,
-        "subtitle": "是“门牌号+街道名”，",
+        "startSec": 51.647,
+        "endSec": 65.741,
+        "subtitle": "这里跟大家科普一下英文地址的写法，是“门牌号+街道名”，number four, Privet Drive就是“女贞路4号”，和咱们中文“街道名+门牌号”的顺序不同。",
+        "sourceText": "这里跟大家科普一下英文地址的写法，是“门牌号+街道名”，number four, Privet Drive就是“女贞路4号”，和咱们中文“街道名+门牌号”的顺序不同。",
         "type": "PHRASE_EXPLAIN",
         "sentenceId": "s001",
         "highlightMode": "focus",
@@ -382,9 +754,10 @@
       {
         "id": "seg_011",
         "sourceSegmentIndex": 10,
-        "startSec": 82.03999999999999,
-        "endSec": 90.44,
-        "subtitle": "number four, Privet Drive就是“女贞路4号”，和咱们中文“街道名+门牌号”的顺序不同，记好这个小区别，",
+        "startSec": 65.741,
+        "endSec": 70.971,
+        "subtitle": "而且这种后置定语的写法，比直接说“who live at…”更简洁、",
+        "sourceText": "而且这种后置定语的写法，比直接说“who live at…”更简洁、",
         "type": "PHRASE_EXPLAIN",
         "sentenceId": "s001",
         "highlightMode": "focus",
@@ -400,9 +773,10 @@
       {
         "id": "seg_012",
         "sourceSegmentIndex": 11,
-        "startSec": 90.44,
-        "endSec": 95.08,
-        "subtitle": "下次看到英文地址就不会懵了。而且这种后置定语的写法，",
+        "startSec": 70.971,
+        "endSec": 75.962,
+        "subtitle": "更地道，日常口语和写作中用起来很加分。",
+        "sourceText": "更地道，日常口语和写作中用起来很加分。",
         "type": "PHRASE_EXPLAIN",
         "sentenceId": "s001",
         "highlightMode": "focus",
@@ -418,27 +792,29 @@
       {
         "id": "seg_013",
         "sourceSegmentIndex": 12,
-        "startSec": 95.08,
-        "endSec": 105.16,
-        "subtitle": "比直接说“who live at…”更简洁、更地道，日常口语和写作中用起来很加分。\n再往下看：",
+        "startSec": 75.962,
+        "endSec": 79.062,
+        "subtitle": "再往下看：were proud to say that… 先看proud，",
+        "sourceText": "再往下看：were proud to say that… 先看proud，",
         "type": "PHRASE_EXPLAIN",
         "sentenceId": "s001",
         "highlightMode": "focus",
-        "noteId": "n002",
+        "noteId": "n003",
         "focusIndices": [
-          4,
-          5,
-          6,
-          7,
-          8
+          9,
+          10,
+          11,
+          12,
+          13
         ]
       },
       {
         "id": "seg_014",
         "sourceSegmentIndex": 13,
-        "startSec": 105.16,
-        "endSec": 112.19999999999999,
-        "subtitle": "were proud to say that… 先看proud，意思是“自豪的、得意的”，",
+        "startSec": 79.062,
+        "endSec": 87.242,
+        "subtitle": "意思是“自豪的、得意的”，were proud to say就是“很自豪、很得意地说……”，",
+        "sourceText": "意思是“自豪的、得意的”，were proud to say就是“很自豪、很得意地说……”，",
         "type": "PHRASE_EXPLAIN",
         "sentenceId": "s001",
         "highlightMode": "focus",
@@ -454,9 +830,10 @@
       {
         "id": "seg_015",
         "sourceSegmentIndex": 14,
-        "startSec": 112.19999999999999,
-        "endSec": 116.6,
-        "subtitle": "were proud to say就是“很自豪、很得意地说……”，",
+        "startSec": 87.242,
+        "endSec": 90.824,
+        "subtitle": "后面的that引导的是说话的内容。",
+        "sourceText": "后面的that引导的是说话的内容。",
         "type": "PHRASE_EXPLAIN",
         "sentenceId": "s001",
         "highlightMode": "focus",
@@ -472,9 +849,10 @@
       {
         "id": "seg_016",
         "sourceSegmentIndex": 15,
-        "startSec": 116.6,
-        "endSec": 120,
-        "subtitle": "后面的that引导的是说话的内容。",
+        "startSec": 90.824,
+        "endSec": 101.864,
+        "subtitle": "大家品一品这个语气，是不是能感受到德思礼夫妇那种自命不凡的劲儿——他们拼命想证明自己正常，还看不起那些特别的事物。",
+        "sourceText": "大家品一品这个语气，是不是能感受到德思礼夫妇那种自命不凡的劲儿——他们拼命想证明自己正常，还看不起那些特别的事物。",
         "type": "PHRASE_EXPLAIN",
         "sentenceId": "s001",
         "highlightMode": "focus",
@@ -490,9 +868,10 @@
       {
         "id": "seg_017",
         "sourceSegmentIndex": 16,
-        "startSec": 120,
-        "endSec": 125.75999999999999,
-        "subtitle": "大家品一品这个语气，是不是能感受到德思礼夫妇那种自命不凡的劲儿——他们拼命想证明自己正常，",
+        "startSec": 101.864,
+        "endSec": 111.574,
+        "subtitle": "比如有人总爱炫耀自己，就可以说“He is proud to say that he is rich”，意思是“他得意地说自己很有钱”。",
+        "sourceText": "比如有人总爱炫耀自己，就可以说“He is proud to say that he is rich”，意思是“他得意地说自己很有钱”。",
         "type": "PHRASE_EXPLAIN",
         "sentenceId": "s001",
         "highlightMode": "focus",
@@ -508,45 +887,46 @@
       {
         "id": "seg_018",
         "sourceSegmentIndex": 17,
-        "startSec": 125.75999999999999,
-        "endSec": 130.36,
-        "subtitle": "还看不起那些特别的事物。比如有人总爱炫耀自己，",
+        "startSec": 111.574,
+        "endSec": 116.064,
+        "subtitle": "紧接着that后面的内容：they were perfectly normal。",
+        "sourceText": "紧接着that后面的内容：they were perfectly normal。",
         "type": "PHRASE_EXPLAIN",
         "sentenceId": "s001",
         "highlightMode": "focus",
-        "noteId": "n003",
+        "noteId": "n004",
         "focusIndices": [
-          9,
-          10,
-          11,
-          12,
-          13
+          14,
+          15,
+          16,
+          17
         ]
       },
       {
         "id": "seg_019",
         "sourceSegmentIndex": 18,
-        "startSec": 130.36,
-        "endSec": 143.24,
-        "subtitle": "就可以说“He is proud to say that he is rich”，意思是“他得意地说自己很有钱”，完美贴合这个句型的语气，直接套用就可以。\n紧接着that后面的内容：",
+        "startSec": 116.064,
+        "endSec": 128.658,
+        "subtitle": "先看perfectly，朋友们别搞错了，它不是“完美地”，而是“完全地、十足地”，和completely意思一样，相当于咱们说的“彻头彻尾”；",
+        "sourceText": "先看perfectly，朋友们别搞错了，它不是“完美地”，而是“完全地、十足地”，和completely意思一样，相当于咱们说的“彻头彻尾”；",
         "type": "PHRASE_EXPLAIN",
         "sentenceId": "s001",
         "highlightMode": "focus",
-        "noteId": "n003",
+        "noteId": "n004",
         "focusIndices": [
-          9,
-          10,
-          11,
-          12,
-          13
+          14,
+          15,
+          16,
+          17
         ]
       },
       {
         "id": "seg_020",
         "sourceSegmentIndex": 19,
-        "startSec": 143.24,
-        "endSec": 160,
-        "subtitle": "they were perfectly normal。先看perfectly，朋友们别搞错了，它不是“完美地”，而是“完全地、十足地”，和completely意思一样，相当于咱们说的“彻头彻尾”；normal是“正常的”，",
+        "startSec": 128.658,
+        "endSec": 138.613,
+        "subtitle": "normal是“正常的”，所以perfectly normal就是“非常正常、再正常不过”，重点是强调“毫无特别之处”。",
+        "sourceText": "normal是“正常的”，所以perfectly normal就是“非常正常、再正常不过”，重点是强调“毫无特别之处”。",
         "type": "PHRASE_EXPLAIN",
         "sentenceId": "s001",
         "highlightMode": "focus",
@@ -561,9 +941,10 @@
       {
         "id": "seg_021",
         "sourceSegmentIndex": 20,
-        "startSec": 160,
-        "endSec": 166.6,
-        "subtitle": "所以perfectly normal就是“非常正常、再正常不过”，",
+        "startSec": 138.613,
+        "endSec": 148.248,
+        "subtitle": "比如你可以说“我就是个perfectly normal的学生”，意思是自己普通到不能再普通，没有任何过人之处。",
+        "sourceText": "比如你可以说“我就是个perfectly normal的学生”，意思是自己普通到不能再普通，没有任何过人之处。",
         "type": "PHRASE_EXPLAIN",
         "sentenceId": "s001",
         "highlightMode": "focus",
@@ -578,43 +959,46 @@
       {
         "id": "seg_022",
         "sourceSegmentIndex": 21,
-        "startSec": 166.6,
-        "endSec": 169.44,
-        "subtitle": "重点是强调“毫无特别之处”。",
+        "startSec": 148.248,
+        "endSec": 151.782,
+        "subtitle": "第一句的最后：thank you very much。",
+        "sourceText": "第一句的最后：thank you very much。",
         "type": "PHRASE_EXPLAIN",
         "sentenceId": "s001",
         "highlightMode": "focus",
-        "noteId": "n004",
+        "noteId": "n005",
         "focusIndices": [
-          14,
-          15,
-          16,
-          17
+          18,
+          19,
+          20,
+          21
         ]
       },
       {
         "id": "seg_023",
         "sourceSegmentIndex": 22,
-        "startSec": 169.44,
-        "endSec": 178.56,
-        "subtitle": "比如你可以说“我就是个perfectly normal的学生”，意思是自己普通到不能再普通，没有任何过人之处。\n第一句的最后：",
+        "startSec": 151.782,
+        "endSec": 159.642,
+        "subtitle": "这里绝对不是真的“谢谢你”，它带着一种不耐烦、不屑的强调语气，就相当于咱们平时说的“拜托！",
+        "sourceText": "这里绝对不是真的“谢谢你”，它带着一种不耐烦、不屑的强调语气，就相当于咱们平时说的“拜托！",
         "type": "PHRASE_EXPLAIN",
         "sentenceId": "s001",
         "highlightMode": "focus",
-        "noteId": "n004",
+        "noteId": "n005",
         "focusIndices": [
-          14,
-          15,
-          16,
-          17
+          18,
+          19,
+          20,
+          21
         ]
       },
       {
         "id": "seg_024",
         "sourceSegmentIndex": 23,
-        "startSec": 178.56,
-        "endSec": 181.48,
-        "subtitle": "thank you very much。",
+        "startSec": 159.642,
+        "endSec": 160.152,
+        "subtitle": "得了吧！",
+        "sourceText": "得了吧！",
         "type": "PHRASE_EXPLAIN",
         "sentenceId": "s001",
         "highlightMode": "focus",
@@ -629,9 +1013,10 @@
       {
         "id": "seg_025",
         "sourceSegmentIndex": 24,
-        "startSec": 181.48,
-        "endSec": 185,
-        "subtitle": "这里绝对不是真的“谢谢你”，别被它误导了！它带着一种不耐烦、",
+        "startSec": 160.152,
+        "endSec": 162.137,
+        "subtitle": "还用说吗！”，",
+        "sourceText": "还用说吗！”，",
         "type": "PHRASE_EXPLAIN",
         "sentenceId": "s001",
         "highlightMode": "focus",
@@ -646,9 +1031,10 @@
       {
         "id": "seg_026",
         "sourceSegmentIndex": 25,
-        "startSec": 185,
-        "endSec": 192.8,
-        "subtitle": "不屑的强调语气，就相当于咱们平时说的“拜托！得了吧！还用说吗！”，",
+        "startSec": 162.137,
+        "endSec": 170.571,
+        "subtitle": "比如有人质疑你，你就可以说“I'm right, thank you very much”，意思是“我是对的，拜托！”。",
+        "sourceText": "比如有人质疑你，你就可以说“I'm right, thank you very much”，意思是“我是对的，拜托！”。",
         "type": "PHRASE_EXPLAIN",
         "sentenceId": "s001",
         "highlightMode": "focus",
@@ -663,38 +1049,32 @@
       {
         "id": "seg_027",
         "sourceSegmentIndex": 26,
-        "startSec": 192.8,
-        "endSec": 207.24,
-        "subtitle": "比如有人质疑你，你就可以说“I'm right, thank you very much”，意思是“我是对的，拜托！”，和原文里德思礼夫妇强调自己“很正常”的那种不屑感，简直一模一样。",
-        "type": "PHRASE_EXPLAIN",
-        "sentenceId": "s001",
-        "highlightMode": "focus",
-        "noteId": "n005",
-        "focusIndices": [
-          18,
-          19,
-          20,
-          21
-        ]
-      },
-      {
-        "id": "seg_028",
-        "sourceSegmentIndex": 27,
-        "startSec": 207.24,
-        "endSec": 216.04000000000002,
+        "startSec": 170.571,
+        "endSec": 180.108,
         "subtitle": "这句话是说：住在女贞路4号的德思礼夫妇，总爱得意洋洋地说，他们是再正常不过的普通人，拜托了！",
+        "sourceText": "这句话是说：住在女贞路4号的德思礼夫妇，总爱得意洋洋地说，他们是再正常不过的普通人，拜托了！",
         "type": "MEANING_EXPLAIN",
         "sentenceId": "s001",
         "highlightMode": "none",
         "noteId": "n006"
       },
       {
-        "id": "seg_029",
-        "sourceSegmentIndex": 28,
-        "startSec": 216.04000000000002,
-        "endSec": 227.28,
-        "subtitle": "接下来看第二句：They were the last people you'd expect to be involved in anything strange or mysterious, because they just didn't hold with such nonsense.",
+        "id": "seg_028",
+        "type": "READING_CUE",
+        "startSec": 180.108,
+        "endSec": 181.113,
+        "subtitle": "接下来看第二句：",
+        "sourceSegmentIndex": 27,
+        "sourceText": "接下来看第二句："
+      },
+      {
+        "id": "seg_028_read",
         "type": "SENTENCE_READ",
+        "startSec": 181.113,
+        "endSec": 192.078,
+        "subtitle": "They were the last people you'd expect to be involved in anything strange or mysterious, because they just didn't hold with such nonsense.",
+        "sourceSegmentIndex": 27,
+        "sourceText": "They were the last people you'd expect to be involved in anything strange or mysterious, because they just didn't hold with such nonsense.",
         "sentenceId": "s002",
         "wordRange": [
           22,
@@ -702,14 +1082,151 @@
         ],
         "highlightMode": "progressive",
         "progressUnit": "word",
-        "timingMode": "uniform"
+        "timingMode": "word_timestamps",
+        "wordTimings": [
+          {
+            "startSec": 181.113,
+            "endSec": 181.173,
+            "text": "They"
+          },
+          {
+            "startSec": 181.173,
+            "endSec": 181.253,
+            "text": "were"
+          },
+          {
+            "startSec": 181.253,
+            "endSec": 181.393,
+            "text": "the"
+          },
+          {
+            "startSec": 181.393,
+            "endSec": 181.863,
+            "text": "last"
+          },
+          {
+            "startSec": 181.863,
+            "endSec": 182.323,
+            "text": "people"
+          },
+          {
+            "startSec": 182.323,
+            "endSec": 182.533,
+            "text": "you'd"
+          },
+          {
+            "startSec": 182.533,
+            "endSec": 183.213,
+            "text": "expect"
+          },
+          {
+            "startSec": 183.243,
+            "endSec": 183.403,
+            "text": "to"
+          },
+          {
+            "startSec": 183.403,
+            "endSec": 183.543,
+            "text": "be"
+          },
+          {
+            "startSec": 183.543,
+            "endSec": 184.093,
+            "text": "involved"
+          },
+          {
+            "startSec": 184.123,
+            "endSec": 184.323,
+            "text": "in"
+          },
+          {
+            "startSec": 184.363,
+            "endSec": 184.873,
+            "text": "anything"
+          },
+          {
+            "startSec": 184.873,
+            "endSec": 185.613,
+            "text": "strange"
+          },
+          {
+            "startSec": 185.653,
+            "endSec": 185.833,
+            "text": "or"
+          },
+          {
+            "startSec": 185.833,
+            "endSec": 186.853,
+            "text": "mysterious,"
+          },
+          {
+            "startSec": 187.033,
+            "endSec": 187.493,
+            "text": "because"
+          },
+          {
+            "startSec": 187.493,
+            "endSec": 187.693,
+            "text": "they"
+          },
+          {
+            "startSec": 187.733,
+            "endSec": 188.073,
+            "text": "just"
+          },
+          {
+            "startSec": 188.073,
+            "endSec": 188.433,
+            "text": "didn't"
+          },
+          {
+            "startSec": 188.433,
+            "endSec": 188.883,
+            "text": "hold"
+          },
+          {
+            "startSec": 188.883,
+            "endSec": 189.053,
+            "text": "with"
+          },
+          {
+            "startSec": 189.053,
+            "endSec": 189.423,
+            "text": "such"
+          },
+          {
+            "startSec": 189.423,
+            "endSec": 190.323,
+            "text": "nonsense."
+          }
+        ]
+      },
+      {
+        "id": "seg_029",
+        "sourceSegmentIndex": 28,
+        "startSec": 192.078,
+        "endSec": 195.798,
+        "subtitle": "the last people you'd expect… 这个千万别直译成“最后一个人”，",
+        "sourceText": "the last people you'd expect… 这个千万别直译成“最后一个人”，",
+        "type": "PHRASE_EXPLAIN",
+        "sentenceId": "s002",
+        "highlightMode": "focus",
+        "noteId": "n007",
+        "focusIndices": [
+          24,
+          25,
+          26,
+          27,
+          28
+        ]
       },
       {
         "id": "seg_030",
         "sourceSegmentIndex": 29,
-        "startSec": 227.28,
-        "endSec": 232.32,
-        "subtitle": "the last people you'd expect… 这个表达特别容易翻译错！千万别直译成“最后一个人”，",
+        "startSec": 195.798,
+        "endSec": 202.533,
+        "subtitle": "它真正的意思是“最不可能……的人”，",
+        "sourceText": "它真正的意思是“最不可能……的人”，",
         "type": "PHRASE_EXPLAIN",
         "sentenceId": "s002",
         "highlightMode": "focus",
@@ -725,9 +1242,10 @@
       {
         "id": "seg_031",
         "sourceSegmentIndex": 30,
-        "startSec": 232.32,
-        "endSec": 239.92,
-        "subtitle": "它真正的意思是“最不可能……的人”，语气特别强烈。",
+        "startSec": 202.533,
+        "endSec": 204.068,
+        "subtitle": "语气特别强烈。",
+        "sourceText": "语气特别强烈。",
         "type": "PHRASE_EXPLAIN",
         "sentenceId": "s002",
         "highlightMode": "focus",
@@ -743,9 +1261,10 @@
       {
         "id": "seg_032",
         "sourceSegmentIndex": 31,
-        "startSec": 239.92,
-        "endSec": 248.12,
-        "subtitle": "它的固定结构是the last person you'd expect to do sth，即“你最想不到会做某事的人”。给大家举个简单的例子，",
+        "startSec": 204.068,
+        "endSec": 212.32,
+        "subtitle": "它的固定结构是the last person you'd expect to do sth，即“你最想不到会做某事的人”。",
+        "sourceText": "它的固定结构是the last person you'd expect to do sth，即“你最想不到会做某事的人”。",
         "type": "PHRASE_EXPLAIN",
         "sentenceId": "s002",
         "highlightMode": "focus",
@@ -761,9 +1280,10 @@
       {
         "id": "seg_033",
         "sourceSegmentIndex": 32,
-        "startSec": 248.12,
-        "endSec": 256,
-        "subtitle": "He's the last person I'd trust. 意思是“他是我最不可能信任的人”，",
+        "startSec": 212.32,
+        "endSec": 216.9,
+        "subtitle": "给大家举个简单的例子，He's the last person I'd trust. 意思是“他是我最不可能信任的人”，",
+        "sourceText": "给大家举个简单的例子，He's the last person I'd trust. 意思是“他是我最不可能信任的人”，",
         "type": "PHRASE_EXPLAIN",
         "sentenceId": "s002",
         "highlightMode": "focus",
@@ -779,9 +1299,10 @@
       {
         "id": "seg_034",
         "sourceSegmentIndex": 33,
-        "startSec": 256,
-        "endSec": 261.68,
+        "startSec": 216.9,
+        "endSec": 225.3,
         "subtitle": "比如你身边有爱撒谎的人，就可以用这句话吐槽，非常地道！",
+        "sourceText": "比如你身边有爱撒谎的人，就可以用这句话吐槽，非常地道！",
         "type": "PHRASE_EXPLAIN",
         "sentenceId": "s002",
         "highlightMode": "focus",
@@ -797,9 +1318,10 @@
       {
         "id": "seg_035",
         "sourceSegmentIndex": 34,
-        "startSec": 261.68,
-        "endSec": 269.84,
-        "subtitle": "紧接着是to be involved in。这个短语非常万能，意思是“卷入、参与、和……有关”，",
+        "startSec": 225.3,
+        "endSec": 229.38,
+        "subtitle": "紧接着是to be involved in。",
+        "sourceText": "紧接着是to be involved in。",
         "type": "PHRASE_EXPLAIN",
         "sentenceId": "s002",
         "highlightMode": "focus",
@@ -814,9 +1336,10 @@
       {
         "id": "seg_036",
         "sourceSegmentIndex": 35,
-        "startSec": 269.84,
-        "endSec": 275.47999999999996,
-        "subtitle": "不管是参与活动、卷入麻烦，还是和某件事有关系，都能用它。",
+        "startSec": 229.38,
+        "endSec": 233.56,
+        "subtitle": "这个短语非常万能，意思是“卷入、参与、",
+        "sourceText": "这个短语非常万能，意思是“卷入、参与、",
         "type": "PHRASE_EXPLAIN",
         "sentenceId": "s002",
         "highlightMode": "focus",
@@ -831,26 +1354,28 @@
       {
         "id": "seg_037",
         "sourceSegmentIndex": 36,
-        "startSec": 275.47999999999996,
-        "endSec": 290.03999999999996,
-        "subtitle": "再往下是anything strange or mysterious。strange是“奇怪的”，mysterious是“神秘的”，两个词并列，修饰前面的anything，意思就是“任何奇怪又神秘的事”。",
+        "startSec": 233.56,
+        "endSec": 238.298,
+        "subtitle": "和……有关”，不管是参与活动、卷入麻烦，还是和某件事有关系，都能用它。",
+        "sourceText": "和……有关”，不管是参与活动、卷入麻烦，还是和某件事有关系，都能用它。",
         "type": "PHRASE_EXPLAIN",
         "sentenceId": "s002",
         "highlightMode": "focus",
-        "noteId": "n009",
+        "noteId": "n008",
         "focusIndices": [
-          33,
-          34,
-          35,
-          36
+          29,
+          30,
+          31,
+          32
         ]
       },
       {
         "id": "seg_038",
         "sourceSegmentIndex": 37,
-        "startSec": 290.04,
-        "endSec": 302.28000000000003,
-        "subtitle": "这里要提醒大家，英文里形容词修饰不定代词（比如anything、something），要放在不定代词后面，这也是一个常考知识点，大家记好哦。",
+        "startSec": 238.298,
+        "endSec": 246.883,
+        "subtitle": "再往下是anything strange or mysterious。",
+        "sourceText": "再往下是anything strange or mysterious。",
         "type": "PHRASE_EXPLAIN",
         "sentenceId": "s002",
         "highlightMode": "focus",
@@ -865,39 +1390,46 @@
       {
         "id": "seg_039",
         "sourceSegmentIndex": 38,
-        "startSec": 302.28000000000003,
-        "endSec": 315.96,
-        "subtitle": "接下来是hold with。这个表达偏英式，它的意思是“同意、赞成、容忍”，而且大多用在否定句里，也就是not hold with sth，",
+        "startSec": 246.883,
+        "endSec": 254.123,
+        "subtitle": "strange是“奇怪的”，mysterious是“神秘的”，两个词并列，修饰前面的anything，意思就是“任何奇怪又神秘的事”。",
+        "sourceText": "strange是“奇怪的”，mysterious是“神秘的”，两个词并列，修饰前面的anything，意思就是“任何奇怪又神秘的事”。",
         "type": "PHRASE_EXPLAIN",
         "sentenceId": "s002",
         "highlightMode": "focus",
-        "noteId": "n010",
+        "noteId": "n009",
         "focusIndices": [
-          41,
-          42
+          33,
+          34,
+          35,
+          36
         ]
       },
       {
         "id": "seg_040",
         "sourceSegmentIndex": 39,
-        "startSec": 315.96,
-        "endSec": 320.03999999999996,
-        "subtitle": "翻译过来就是“不赞成某事、看不惯某事”。",
+        "startSec": 254.123,
+        "endSec": 267.038,
+        "subtitle": "这里要提醒大家，英文里形容词修饰不定代词（比如anything、something），要放在不定代词后面，这也是一个常考知识点，大家记好哦。",
+        "sourceText": "这里要提醒大家，英文里形容词修饰不定代词（比如anything、something），要放在不定代词后面，这也是一个常考知识点，大家记好哦。",
         "type": "PHRASE_EXPLAIN",
         "sentenceId": "s002",
         "highlightMode": "focus",
-        "noteId": "n010",
+        "noteId": "n009",
         "focusIndices": [
-          41,
-          42
+          33,
+          34,
+          35,
+          36
         ]
       },
       {
         "id": "seg_041",
         "sourceSegmentIndex": 40,
-        "startSec": 320.03999999999996,
-        "endSec": 327.47999999999996,
-        "subtitle": "原文里they just didn't hold with，就是“他们压根就不赞成、看不惯”的意思。",
+        "startSec": 267.038,
+        "endSec": 268.09,
+        "subtitle": "接下来是hold with。",
+        "sourceText": "接下来是hold with。",
         "type": "PHRASE_EXPLAIN",
         "sentenceId": "s002",
         "highlightMode": "focus",
@@ -910,9 +1442,10 @@
       {
         "id": "seg_042",
         "sourceSegmentIndex": 41,
-        "startSec": 327.47999999999996,
-        "endSec": 336.55999999999995,
-        "subtitle": "比如你看不惯别人乱花钱，就可以说“I don't hold with such waste”，意思是“我不赞成这种浪费行为”。",
+        "startSec": 268.09,
+        "endSec": 282.455,
+        "subtitle": "这个表达偏英式，它的意思是“同意、赞成、容忍”，而且大多用在否定句里，也就是not hold with sth，翻译过来就是“不赞成某事、看不惯某事”。",
+        "sourceText": "这个表达偏英式，它的意思是“同意、赞成、容忍”，而且大多用在否定句里，也就是not hold with sth，翻译过来就是“不赞成某事、看不惯某事”。",
         "type": "PHRASE_EXPLAIN",
         "sentenceId": "s002",
         "highlightMode": "focus",
@@ -925,39 +1458,42 @@
       {
         "id": "seg_043",
         "sourceSegmentIndex": 42,
-        "startSec": 336.55999999999995,
-        "endSec": 343.04,
-        "subtitle": "最后是such nonsense。nonsense是“胡说八道、",
+        "startSec": 282.455,
+        "endSec": 286.58,
+        "subtitle": "原文里they just didn't hold with，就是“他们压根就不赞成、看不惯”的意思。",
+        "sourceText": "原文里they just didn't hold with，就是“他们压根就不赞成、看不惯”的意思。",
         "type": "PHRASE_EXPLAIN",
         "sentenceId": "s002",
         "highlightMode": "focus",
-        "noteId": "n011",
+        "noteId": "n010",
         "focusIndices": [
-          43,
-          44
+          41,
+          42
         ]
       },
       {
         "id": "seg_044",
         "sourceSegmentIndex": 43,
-        "startSec": 343.04,
-        "endSec": 348,
-        "subtitle": "荒唐的事”，such nonsense就是“这种荒唐事、",
+        "startSec": 286.58,
+        "endSec": 297.665,
+        "subtitle": "比如你看不惯别人乱花钱，就可以说“I don't hold with such waste”，意思是“我不赞成这种浪费行为”。",
+        "sourceText": "比如你看不惯别人乱花钱，就可以说“I don't hold with such waste”，意思是“我不赞成这种浪费行为”。",
         "type": "PHRASE_EXPLAIN",
         "sentenceId": "s002",
         "highlightMode": "focus",
-        "noteId": "n011",
+        "noteId": "n010",
         "focusIndices": [
-          43,
-          44
+          41,
+          42
         ]
       },
       {
         "id": "seg_045",
         "sourceSegmentIndex": 44,
-        "startSec": 348,
-        "endSec": 360.15999999999997,
-        "subtitle": "这种无稽之谈”，比如有人跟你说不靠谱的话，你就可以直接说“That's such nonsense”，吐槽感拉满，和原文里德思礼夫妇那种嫌弃又直白的语气，",
+        "startSec": 297.665,
+        "endSec": 298.14,
+        "subtitle": "最后是such nonsense。",
+        "sourceText": "最后是such nonsense。",
         "type": "PHRASE_EXPLAIN",
         "sentenceId": "s002",
         "highlightMode": "focus",
@@ -970,80 +1506,43 @@
       {
         "id": "seg_046",
         "sourceSegmentIndex": 45,
-        "startSec": 360.15999999999997,
-        "endSec": 368.88,
-        "subtitle": "一模一样。\n第二句的主干是They were the last people… because…，也就是“他们是最不可能……的人，",
-        "type": "GRAMMAR_EXPLAIN",
+        "startSec": 298.14,
+        "endSec": 312.179,
+        "subtitle": "nonsense是“胡说八道、荒唐的事”，such nonsense就是“这种荒唐事、这种无稽之谈”，比如有人跟你说不靠谱的话，你就可以直接说“That's such nonsense”。",
+        "sourceText": "nonsense是“胡说八道、荒唐的事”，such nonsense就是“这种荒唐事、这种无稽之谈”，比如有人跟你说不靠谱的话，你就可以直接说“That's such nonsense”。",
+        "type": "PHRASE_EXPLAIN",
         "sentenceId": "s002",
-        "highlightMode": "grammar",
-        "noteId": "n012",
-        "grammarBlocks": [
-        {
-          "indices": [
-            22,
-            23,
-            24,
-            25,
-            26
-          ],
-          "label": "??",
-          "color": "#E8D5B7"
-        },
-        {
-            "indices": [
-              27,
-              28,
-              29,
-              30,
-              31,
-              32,
-              33,
-            34,
-            35,
-            36
-          ],
-          "label": "????",
-          "color": "#D4E8D4"
-        },
-        {
-            "indices": [
-              37,
-              38,
-              39,
-              40,
-              41,
-            42,
-            43,
-            44
-          ],
-          "label": "????",
-          "color": "#D5E5F2"
-        }
-      ]
-    },
+        "highlightMode": "focus",
+        "noteId": "n011",
+        "focusIndices": [
+          43,
+          44
+        ]
+      },
       {
         "id": "seg_047",
         "sourceSegmentIndex": 46,
-        "startSec": 368.88,
-        "endSec": 376.4,
-        "subtitle": "因为……”；you'd expect to be involved in anything strange or mysterious是定语从句，修饰前面的people；",
+        "startSec": 312.179,
+        "endSec": 315.579,
+        "subtitle": "第二句的主干是They were the last people… because…，",
+        "sourceText": "第二句的主干是They were the last people… because…，",
         "type": "GRAMMAR_EXPLAIN",
         "sentenceId": "s002",
         "highlightMode": "grammar",
         "noteId": "n012",
         "grammarBlocks": [
-        {
-          "indices": [
-            22,
-            23,
-            24,
-            25,
-            26
-          ],
-          "label": "??",
-          "color": "#E8D5B7"
-        },
-        {
+          {
+            "indices": [
+              22,
+              23,
+              24,
+              25,
+              26
+            ],
+            "label": "主干",
+            "color": "#E8D5B7"
+          },
+          {
             "indices": [
               27,
               28,
@@ -1052,52 +1551,53 @@
               31,
               32,
               33,
-            34,
-            35,
-            36
-          ],
-          "label": "????",
-          "color": "#D4E8D4"
-        },
-        {
+              34,
+              35,
+              36
+            ],
+            "label": "定语从句",
+            "color": "#D4E8D4"
+          },
+          {
             "indices": [
               37,
               38,
               39,
               40,
               41,
-            42,
-            43,
-            44
-          ],
-          "label": "????",
-          "color": "#D5E5F2"
-        }
-      ]
-    },
+              42,
+              43,
+              44
+            ],
+            "label": "原因从句",
+            "color": "#D5E5F2"
+          }
+        ]
+      },
       {
         "id": "seg_048",
         "sourceSegmentIndex": 47,
-        "startSec": 376.4,
-        "endSec": 384.52,
-        "subtitle": "because后面的从句主干是they just didn't hold with such nonsense，用来解释原因，逻辑特别清晰。",
+        "startSec": 315.579,
+        "endSec": 318.419,
+        "subtitle": "也就是“他们是最不可能……的人，",
+        "sourceText": "也就是“他们是最不可能……的人，",
         "type": "GRAMMAR_EXPLAIN",
         "sentenceId": "s002",
         "highlightMode": "grammar",
         "noteId": "n012",
         "grammarBlocks": [
-        {
-          "indices": [
-            22,
-            23,
-            24,
-            25,
-            26
-          ],
-          "label": "??",
-          "color": "#E8D5B7"
-        },
-        {
+          {
+            "indices": [
+              22,
+              23,
+              24,
+              25,
+              26
+            ],
+            "label": "主干",
+            "color": "#E8D5B7"
+          },
+          {
             "indices": [
               27,
               28,
@@ -1106,85 +1606,271 @@
               31,
               32,
               33,
-            34,
-            35,
-            36
-          ],
-          "label": "????",
-          "color": "#D4E8D4"
-        },
-        {
+              34,
+              35,
+              36
+            ],
+            "label": "定语从句",
+            "color": "#D4E8D4"
+          },
+          {
             "indices": [
               37,
               38,
               39,
               40,
               41,
-            42,
-            43,
-            44
-          ],
-          "label": "????",
-          "color": "#D5E5F2"
-        }
-      ]
-    },
+              42,
+              43,
+              44
+            ],
+            "label": "原因从句",
+            "color": "#D5E5F2"
+          }
+        ]
+      },
       {
         "id": "seg_049",
         "sourceSegmentIndex": 48,
-        "startSec": 384.52,
-        "endSec": 394.48,
+        "startSec": 318.419,
+        "endSec": 321.199,
+        "subtitle": "因为……”；",
+        "sourceText": "因为……”；",
+        "type": "GRAMMAR_EXPLAIN",
+        "sentenceId": "s002",
+        "highlightMode": "grammar",
+        "noteId": "n012",
+        "grammarBlocks": [
+          {
+            "indices": [
+              22,
+              23,
+              24,
+              25,
+              26
+            ],
+            "label": "主干",
+            "color": "#E8D5B7"
+          },
+          {
+            "indices": [
+              27,
+              28,
+              29,
+              30,
+              31,
+              32,
+              33,
+              34,
+              35,
+              36
+            ],
+            "label": "定语从句",
+            "color": "#D4E8D4"
+          },
+          {
+            "indices": [
+              37,
+              38,
+              39,
+              40,
+              41,
+              42,
+              43,
+              44
+            ],
+            "label": "原因从句",
+            "color": "#D5E5F2"
+          }
+        ]
+      },
+      {
+        "id": "seg_050",
+        "sourceSegmentIndex": 49,
+        "startSec": 321.199,
+        "endSec": 326.978,
+        "subtitle": "you'd expect to be involved in anything strange or mysterious是定语从句，修饰前面的people；",
+        "sourceText": "you'd expect to be involved in anything strange or mysterious是定语从句，修饰前面的people；",
+        "type": "GRAMMAR_EXPLAIN",
+        "sentenceId": "s002",
+        "highlightMode": "grammar",
+        "noteId": "n012",
+        "grammarBlocks": [
+          {
+            "indices": [
+              22,
+              23,
+              24,
+              25,
+              26
+            ],
+            "label": "主干",
+            "color": "#E8D5B7"
+          },
+          {
+            "indices": [
+              27,
+              28,
+              29,
+              30,
+              31,
+              32,
+              33,
+              34,
+              35,
+              36
+            ],
+            "label": "定语从句",
+            "color": "#D4E8D4"
+          },
+          {
+            "indices": [
+              37,
+              38,
+              39,
+              40,
+              41,
+              42,
+              43,
+              44
+            ],
+            "label": "原因从句",
+            "color": "#D5E5F2"
+          }
+        ]
+      },
+      {
+        "id": "seg_051",
+        "sourceSegmentIndex": 50,
+        "startSec": 326.978,
+        "endSec": 333.725,
+        "subtitle": "because后面的从句主干是they just didn't hold with such nonsense，用来解释原因。",
+        "sourceText": "because后面的从句主干是they just didn't hold with such nonsense，用来解释原因。",
+        "type": "GRAMMAR_EXPLAIN",
+        "sentenceId": "s002",
+        "highlightMode": "grammar",
+        "noteId": "n012",
+        "grammarBlocks": [
+          {
+            "indices": [
+              22,
+              23,
+              24,
+              25,
+              26
+            ],
+            "label": "主干",
+            "color": "#E8D5B7"
+          },
+          {
+            "indices": [
+              27,
+              28,
+              29,
+              30,
+              31,
+              32,
+              33,
+              34,
+              35,
+              36
+            ],
+            "label": "定语从句",
+            "color": "#D4E8D4"
+          },
+          {
+            "indices": [
+              37,
+              38,
+              39,
+              40,
+              41,
+              42,
+              43,
+              44
+            ],
+            "label": "原因从句",
+            "color": "#D5E5F2"
+          }
+        ]
+      },
+      {
+        "id": "seg_052",
+        "sourceSegmentIndex": 51,
+        "startSec": 333.725,
+        "endSec": 344.255,
         "subtitle": "这句话是说：你绝对想不到他们会和任何稀奇古怪、神秘兮兮的事儿扯上关系，因为他们压根就不认同这种荒唐事。",
+        "sourceText": "这句话是说：你绝对想不到他们会和任何稀奇古怪、神秘兮兮的事儿扯上关系，因为他们压根就不认同这种荒唐事。",
         "type": "MEANING_EXPLAIN",
         "sentenceId": "s002",
         "highlightMode": "none",
         "noteId": "n013"
       },
       {
-        "id": "seg_050",
-        "sourceSegmentIndex": 49,
-        "startSec": 394.48,
-        "endSec": 403.2,
-        "subtitle": "这段话主要介绍了家住女贞路4号的德思礼夫妇，他们最大的特点就是极度骄傲于自己的“正常”，",
-        "type": "SUMMARY",
-        "highlightMode": "none",
-        "noteId": "n014"
-      },
-      {
-        "id": "seg_051",
-        "sourceSegmentIndex": 50,
-        "startSec": 403.2,
-        "endSec": 409.56,
-        "subtitle": "极力排斥任何奇怪、神秘的事物，甚至把这类事物称为“无稽之谈”，",
-        "type": "SUMMARY",
-        "highlightMode": "none",
-        "noteId": "n014"
-      },
-      {
-        "id": "seg_052",
-        "sourceSegmentIndex": 51,
-        "startSec": 409.56,
-        "endSec": 416.48,
-        "subtitle": "既从侧面铺垫了他们与魔法世界的对立，也为后续哈利·波特的出现埋下了伏笔。",
-        "type": "SUMMARY",
-        "highlightMode": "none",
-        "noteId": "n014"
-      },
-      {
         "id": "seg_053",
         "sourceSegmentIndex": 52,
-        "startSec": 416.48,
-        "endSec": 423.84,
-        "subtitle": "今天的内容就到这里了，不管你是第一次读英文原著，还是想巩固英语基础，都可以持续关注我们。",
-        "type": "ENDING"
+        "startSec": 344.255,
+        "endSec": 347.945,
+        "subtitle": "这段话主要介绍了家住女贞路4号的德思礼夫妇，",
+        "sourceText": "这段话主要介绍了家住女贞路4号的德思礼夫妇，",
+        "type": "SUMMARY",
+        "highlightMode": "none",
+        "noteId": "n014"
       },
       {
         "id": "seg_054",
         "sourceSegmentIndex": 53,
-        "startSec": 423.84,
-        "endSec": 425.11999999999995,
-        "subtitle": "我们下期再见！",
-        "type": "ENDING"
+        "startSec": 347.945,
+        "endSec": 351.905,
+        "subtitle": "他们最大的特点就是极度骄傲于自己的“正常”，",
+        "sourceText": "他们最大的特点就是极度骄傲于自己的“正常”，",
+        "type": "SUMMARY",
+        "highlightMode": "none",
+        "noteId": "n014"
+      },
+      {
+        "id": "seg_055",
+        "sourceSegmentIndex": 54,
+        "startSec": 351.905,
+        "endSec": 356.02,
+        "subtitle": "极力排斥任何奇怪、神秘的事物，",
+        "sourceText": "极力排斥任何奇怪、神秘的事物，",
+        "type": "SUMMARY",
+        "highlightMode": "none",
+        "noteId": "n014"
+      },
+      {
+        "id": "seg_056",
+        "sourceSegmentIndex": 55,
+        "startSec": 356.02,
+        "endSec": 359.532,
+        "subtitle": "甚至把这类事物称为“无稽之谈”，",
+        "sourceText": "甚至把这类事物称为“无稽之谈”，",
+        "type": "SUMMARY",
+        "highlightMode": "none",
+        "noteId": "n014"
+      },
+      {
+        "id": "seg_057",
+        "sourceSegmentIndex": 56,
+        "startSec": 359.532,
+        "endSec": 361.937,
+        "subtitle": "既从侧面铺垫了他们与魔法世界的对立，",
+        "sourceText": "既从侧面铺垫了他们与魔法世界的对立，",
+        "type": "SUMMARY",
+        "highlightMode": "none",
+        "noteId": "n014"
+      },
+      {
+        "id": "seg_058",
+        "sourceSegmentIndex": 57,
+        "startSec": 361.937,
+        "endSec": 365.187,
+        "subtitle": "也为后续哈利·波特的出现埋下了伏笔。",
+        "sourceText": "也为后续哈利·波特的出现埋下了伏笔。",
+        "type": "SUMMARY",
+        "highlightMode": "none",
+        "noteId": "n014"
       }
     ]
   }

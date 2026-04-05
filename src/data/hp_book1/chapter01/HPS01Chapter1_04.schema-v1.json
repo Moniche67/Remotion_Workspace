@@ -1,0 +1,1261 @@
+{
+  "version": "1.1",
+  "id": "hps01_ch01_04",
+  "meta": {
+    "series": "Harry Potter Close Reading",
+    "sourceName": "HPS01Chapter1_04",
+    "sourceTimelineFile": "HPS01Chapter1_04.srt",
+    "sourceAudioFile": "HPS01Chapter1_04.wav",
+    "chapter": 1,
+    "episode": 4,
+    "generatedFrom": "best-effort schema-v1.1 structural conversion from SRT; notes, noteId binding, and explanation semantics were added in semantic review against the episode markdown.",
+    "chapterTitle": "The Boy Who Lived"
+  },
+  "text": "When Mr. and Mrs. Dursley woke up on the dull, gray Tuesday our story starts, there was nothing about the cloudy sky outside to suggest that strange and mysterious things would soon be happening all over the country. Mr. Dursley hummed as he picked out his most boring tie for work, and Mrs. Dursley gossiped away happily as she wrestled a screaming Dudley into his high chair. None of them noticed a large, tawny owl flutter past the window.",
+  "sentences": [
+    {
+      "id": "s001",
+      "range": [
+        0,
+        37
+      ],
+      "text": "When Mr. and Mrs. Dursley woke up on the dull, gray Tuesday our story starts, there was nothing about the cloudy sky outside to suggest that strange and mysterious things would soon be happening all over the country."
+    },
+    {
+      "id": "s002",
+      "range": [
+        38,
+        66
+      ],
+      "text": "Mr. Dursley hummed as he picked out his most boring tie for work, and Mrs. Dursley gossiped away happily as she wrestled a screaming Dudley into his high chair."
+    },
+    {
+      "id": "s003",
+      "range": [
+        67,
+        78
+      ],
+      "text": "None of them noticed a large, tawny owl flutter past the window."
+    }
+  ],
+  "words": [
+    {
+      "text": "When",
+      "phonetic": "/wen/"
+    },
+    {
+      "text": "Mr."
+    },
+    {
+      "text": "and"
+    },
+    {
+      "text": "Mrs."
+    },
+    {
+      "text": "Dursley",
+      "phonetic": "/dɜːzlɪ/"
+    },
+    {
+      "text": "woke"
+    },
+    {
+      "text": "up"
+    },
+    {
+      "text": "on"
+    },
+    {
+      "text": "the"
+    },
+    {
+      "text": "dull,"
+    },
+    {
+      "text": "gray"
+    },
+    {
+      "text": "Tuesday"
+    },
+    {
+      "text": "our"
+    },
+    {
+      "text": "story"
+    },
+    {
+      "text": "starts,"
+    },
+    {
+      "text": "there"
+    },
+    {
+      "text": "was"
+    },
+    {
+      "text": "nothing"
+    },
+    {
+      "text": "about"
+    },
+    {
+      "text": "the"
+    },
+    {
+      "text": "cloudy"
+    },
+    {
+      "text": "sky"
+    },
+    {
+      "text": "outside"
+    },
+    {
+      "text": "to"
+    },
+    {
+      "text": "suggest"
+    },
+    {
+      "text": "that"
+    },
+    {
+      "text": "strange"
+    },
+    {
+      "text": "and"
+    },
+    {
+      "text": "mysterious"
+    },
+    {
+      "text": "things"
+    },
+    {
+      "text": "would"
+    },
+    {
+      "text": "soon"
+    },
+    {
+      "text": "be"
+    },
+    {
+      "text": "happening"
+    },
+    {
+      "text": "all"
+    },
+    {
+      "text": "over"
+    },
+    {
+      "text": "the"
+    },
+    {
+      "text": "country."
+    },
+    {
+      "text": "Mr."
+    },
+    {
+      "text": "Dursley"
+    },
+    {
+      "text": "hummed"
+    },
+    {
+      "text": "as"
+    },
+    {
+      "text": "he"
+    },
+    {
+      "text": "picked"
+    },
+    {
+      "text": "out"
+    },
+    {
+      "text": "his"
+    },
+    {
+      "text": "most"
+    },
+    {
+      "text": "boring"
+    },
+    {
+      "text": "tie"
+    },
+    {
+      "text": "for"
+    },
+    {
+      "text": "work,"
+    },
+    {
+      "text": "and"
+    },
+    {
+      "text": "Mrs."
+    },
+    {
+      "text": "Dursley"
+    },
+    {
+      "text": "gossiped"
+    },
+    {
+      "text": "away"
+    },
+    {
+      "text": "happily"
+    },
+    {
+      "text": "as"
+    },
+    {
+      "text": "she"
+    },
+    {
+      "text": "wrestled"
+    },
+    {
+      "text": "a"
+    },
+    {
+      "text": "screaming"
+    },
+    {
+      "text": "Dudley"
+    },
+    {
+      "text": "into"
+    },
+    {
+      "text": "his"
+    },
+    {
+      "text": "high"
+    },
+    {
+      "text": "chair."
+    },
+    {
+      "text": "None"
+    },
+    {
+      "text": "of"
+    },
+    {
+      "text": "them"
+    },
+    {
+      "text": "noticed"
+    },
+    {
+      "text": "a"
+    },
+    {
+      "text": "large,"
+    },
+    {
+      "text": "tawny"
+    },
+    {
+      "text": "owl"
+    },
+    {
+      "text": "flutter"
+    },
+    {
+      "text": "past"
+    },
+    {
+      "text": "the"
+    },
+    {
+      "text": "window."
+    }
+  ],
+  "notes": [
+    {
+      "id": "n001",
+      "type": "GRAMMAR",
+      "title": "When 引导的时间状语从句 + 主句",
+      "description": "这是一个when引导的时间状语从句+主句的复合句，主句里又嵌套了定语从句和宾语从句。",
+      "focusIndices": [
+        0
+      ]
+    },
+    {
+      "id": "n003",
+      "type": "PHRASE",
+      "title": "woke up",
+      "description": "woke up 是 wake up 的过去式，表示“醒来”。",
+      "focusIndices": [
+        5,
+        6
+      ]
+    },
+    {
+      "id": "n004",
+      "type": "PHRASE",
+      "title": "dull, gray Tuesday",
+      "description": "dull, gray Tuesday：两个形容词并列修饰Tuesday，dull表示“沉闷的、阴沉的”，gray表示“灰蒙蒙的”，两个词叠加，直接渲染出平淡无奇、毫无生机的天气氛围。",
+      "focusIndices": [
+        9,
+        10,
+        11
+      ]
+    },
+    {
+      "id": "n005",
+      "type": "PHRASE",
+      "title": "our story starts",
+      "description": "our story starts 是省略了关系词的定语从句，修饰前面的Tuesday，还原就是the Tuesday when our story starts，意思是“故事开始的这个灰蒙蒙的周二”。",
+      "focusIndices": [
+        12,
+        13,
+        14
+      ]
+    },
+    {
+      "id": "n007",
+      "type": "PHRASE",
+      "title": "there was nothing",
+      "description": "there was nothing表示“没有任何迹象、什么都没有”，是典型的否定陈述句。",
+      "focusIndices": [
+        15,
+        16,
+        17
+      ]
+    },
+    {
+      "id": "n008",
+      "type": "PHRASE",
+      "title": "cloudy sky",
+      "description": "cloudy sky 固定搭配“多云的天空、阴天”，和前文dull、gray呼应，强化氛围。",
+      "focusIndices": [
+        20,
+        21
+      ]
+    },
+    {
+      "id": "n009",
+      "type": "PHRASE",
+      "title": "suggest",
+      "description": "suggest 这里不是“建议”，而是熟词生义，表示“暗示、表明、预示”。例如 Her pale face suggests that she is ill，表示“她苍白的脸色表明她生病了”。",
+      "focusIndices": [
+        24
+      ]
+    },
+    {
+      "id": "n011",
+      "type": "GRAMMAR",
+      "title": "that 引导的宾语从句",
+      "description": "这里的 that 引导宾语从句，具体说明“没有任何迹象表明”的内容，即 strange and mysterious things would soon be happening all over the country。",
+      "focusIndices": [
+        25
+      ]
+    },
+    {
+      "id": "n012",
+      "type": "PHRASE",
+      "title": "would soon be happening",
+      "description": "would soon be happening 过去将来进行时，表示“从过去看，即将发生某事”，突出事情的突发性。",
+      "focusIndices": [
+        30,
+        31,
+        32,
+        33
+      ]
+    },
+    {
+      "id": "n013",
+      "type": "PHRASE",
+      "title": "all over the country",
+      "description": "all over the country 固定短语“全国各地、全国范围内”。",
+      "focusIndices": [
+        34,
+        35,
+        36,
+        37
+      ]
+    },
+    {
+      "id": "n014",
+      "type": "GRAMMAR",
+      "title": "and 连接的并列句 + as 引导的时间状语从句",
+      "description": "这是由and连接的并列句，前后分句各有一个as引导的时间状语从句，表示“一边……一边……”，刻画德思礼夫妇的日常状态。",
+      "focusIndices": [
+        41,
+        51,
+        57
+      ]
+    },
+    {
+      "id": "n015",
+      "type": "EXPRESSION",
+      "title": "hummed",
+      "description": "hummed 动词原形hum，意思是“哼着小曲、嗡嗡作响”。",
+      "focusIndices": [
+        40
+      ]
+    },
+    {
+      "id": "n016",
+      "type": "PHRASE",
+      "title": "picked out",
+      "description": "picked out 固定短语“挑选、选出”，相当于choose，过去式和原形一致。",
+      "focusIndices": [
+        43,
+        44
+      ]
+    },
+    {
+      "id": "n017",
+      "type": "PHRASE",
+      "title": "most boring tie",
+      "description": "most boring tie：“最无趣的领带”，侧面体现德思礼先生古板、平庸的性格。",
+      "focusIndices": [
+        46,
+        47,
+        48
+      ]
+    },
+    {
+      "id": "n019",
+      "type": "EXPRESSION",
+      "title": "gossiped away",
+      "description": "gossiped away 是固定搭配，表示“不停地八卦、喋喋不休地闲聊”。例如 She likes to gossip away with her friends after school，表示“她放学后喜欢和朋友们八卦闲聊”。",
+      "focusIndices": [
+        54,
+        55
+      ]
+    },
+    {
+      "id": "n021",
+      "type": "EXPRESSION",
+      "title": "wrestled",
+      "description": "wrestled 来自动词 wrestle，本义是“摔跤、搏斗”；这里是夸张用法，形容德思礼太太费劲地摆弄哭闹的达力。",
+      "focusIndices": [
+        59
+      ]
+    },
+    {
+      "id": "n022",
+      "type": "GRAMMAR",
+      "title": "screaming Dudley",
+      "description": "screaming Dudley：现在分词screaming修饰Dudley，“尖叫的达力”，体现孩子的闹腾。",
+      "focusIndices": [
+        61,
+        62
+      ]
+    },
+    {
+      "id": "n023",
+      "type": "PHRASE",
+      "title": "high chair",
+      "description": "high chair 固定短语“（幼儿吃饭用的）高脚椅”。",
+      "focusIndices": [
+        65,
+        66
+      ]
+    },
+    {
+      "id": "n024",
+      "type": "PHRASE",
+      "title": "None of them",
+      "description": "None of them 表示“三者及以上都不、没有一个人”，这里对应前文的一家三口（德思礼先生、德思礼太太和达力），强调三者整体都没有注意到窗外的异常。",
+      "focusIndices": [
+        67,
+        68,
+        69
+      ]
+    },
+    {
+      "id": "n025",
+      "type": "PHRASE",
+      "title": "notice sb/sth do sth",
+      "description": "noticed 动词原形notice“注意到、察觉”，后文用notice sb/sth do sth 固定结构，“注意到某人/某物做某事”，这里flutter用原形，强调动作全过程。",
+      "focusIndices": [
+        70,
+        75
+      ]
+    },
+    {
+      "id": "n026",
+      "type": "PHRASE",
+      "title": "tawny owl",
+      "description": "tawny owl：tawny是“黄褐色的、茶色的”，owl是“猫头鹰”，魔法世界的标志性生物首次登场。",
+      "focusIndices": [
+        73,
+        74
+      ]
+    },
+    {
+      "id": "n027",
+      "type": "PHRASE",
+      "title": "flutter past the window",
+      "description": "flutter past the window：flutter“振翅、拍打翅膀”，past the window“飞过窗户”。",
+      "focusIndices": [
+        75,
+        76,
+        77,
+        78
+      ]
+    },
+    {
+      "id": "n028",
+      "type": "TRANSLATION",
+      "title": "第一句句意",
+      "description": "故事开始的这个周二，天气阴沉灰暗，德思礼夫妇醒来时，窗外灰蒙蒙的天空没有任何迹象表明，全国各地即将怪事频发、异象丛生。"
+    },
+    {
+      "id": "n029",
+      "type": "TRANSLATION",
+      "title": "第二句句意",
+      "description": "德思礼先生一边哼着小曲，一边挑出自己最无趣的领带准备上班；德思礼太太则一边开心地八卦闲聊，一边费劲地把尖叫的达力塞进高脚餐椅里。"
+    },
+    {
+      "id": "n030",
+      "type": "TRANSLATION",
+      "title": "第三句句意",
+      "description": "可他们一家三口，谁都没注意到一只硕大的黄褐色猫头鹰从窗外振翅飞过。"
+    },
+    {
+      "id": "n031",
+      "type": "SUMMARY",
+      "title": "反差叙事",
+      "description": "这段话采用反差叙事手法，先用大量笔墨描写德思礼一家平淡无奇、毫无波澜的日常，营造出普通生活的假象；紧接着笔锋一转，写猫头鹰悄然飞过，而一家人毫无察觉，既制造了悬念，又暗示魔法世界即将闯入麻瓜生活，为后续离奇事件的爆发做好铺垫。"
+    }
+  ],
+  "audioTimeline": {
+    "audioSrc": "HPS01Chapter1_04.wav",
+    "durationSec": 414.133,
+    "segmentCount": 49,
+    "hasWordTimestamps": false,
+    "source": "srt_best_effort_conversion",
+    "sourceTimelineFile": "HPS01Chapter1_04.srt",
+    "sourceAudioFile": "HPS01Chapter1_04.wav",
+    "correction": {
+      "status": "converted_from_source",
+      "method": "best_effort_srt_to_schema_v1"
+    },
+    "segments": [
+      {
+        "id": "seg_001",
+        "sourceSegmentIndex": 0,
+        "startSec": 0.3,
+        "endSec": 2.266,
+        "subtitle": "今天我们继续看下第一章",
+        "sourceText": "今天我们继续看下第一章",
+        "type": "INTRO"
+      },
+      {
+        "id": "seg_002",
+        "sourceSegmentIndex": 1,
+        "startSec": 2.266,
+        "endSec": 6.233,
+        "subtitle": "先看下原文，接下来我们再逐句讲解",
+        "sourceText": "先看下原文，接下来我们再逐句讲解",
+        "type": "READING_CUE"
+      },
+      {
+        "id": "seg_003",
+        "sourceSegmentIndex": 2,
+        "startSec": 6.433,
+        "endSec": 13.166,
+        "subtitle": "When Mr. and Mrs. Dursley woke up on the dull, gray Tuesday our story starts,",
+        "sourceText": "When Mr. and Mrs. Dursley woke up on the dull, gray Tuesday our story starts,",
+        "type": "PARAGRAPH_READ",
+        "highlightMode": "progressive",
+        "progressUnit": "word",
+        "wordRange": [
+          0,
+          14
+        ],
+        "sentenceId": "s001"
+      },
+      {
+        "id": "seg_004",
+        "sourceSegmentIndex": 3,
+        "startSec": 13.7,
+        "endSec": 22.8,
+        "subtitle": "there was nothing about the cloudy sky outside to suggest that strange and mysterious things would soon be happening all over the country.",
+        "sourceText": "there was nothing about the cloudy sky outside to suggest that strange and mysterious things would soon be happening all over the country.",
+        "type": "PARAGRAPH_READ",
+        "highlightMode": "progressive",
+        "progressUnit": "word",
+        "wordRange": [
+          15,
+          37
+        ],
+        "sentenceId": "s001"
+      },
+      {
+        "id": "seg_005",
+        "sourceSegmentIndex": 4,
+        "startSec": 23.333,
+        "endSec": 36.366,
+        "subtitle": "Mr. Dursley hummed as he picked out his most boring tie for work, and Mrs. Dursley gossiped away happily as she wrestled a screaming Dudley into his high chair.",
+        "sourceText": "Mr. Dursley hummed as he picked out his most boring tie for work, and Mrs. Dursley gossiped away happily as she wrestled a screaming Dudley into his high chair.",
+        "type": "PARAGRAPH_READ",
+        "highlightMode": "progressive",
+        "progressUnit": "word",
+        "wordRange": [
+          38,
+          66
+        ],
+        "sentenceId": "s002"
+      },
+      {
+        "id": "seg_006",
+        "sourceSegmentIndex": 5,
+        "startSec": 36.866,
+        "endSec": 42.266,
+        "subtitle": "None of them noticed a large, tawny owl flutter past the window.",
+        "sourceText": "None of them noticed a large, tawny owl flutter past the window.",
+        "type": "PARAGRAPH_READ",
+        "highlightMode": "progressive",
+        "progressUnit": "word",
+        "wordRange": [
+          67,
+          78
+        ],
+        "sentenceId": "s003"
+      },
+      {
+        "id": "seg_007",
+        "sourceSegmentIndex": 6,
+        "startSec": 42.8,
+        "endSec": 45.533,
+        "subtitle": "先看第一段，第一句长难句",
+        "sourceText": "先看第一段，第一句长难句",
+        "type": "READING_CUE"
+      },
+      {
+        "id": "seg_008",
+        "sourceSegmentIndex": 7,
+        "startSec": 45.866,
+        "endSec": 52.6,
+        "subtitle": "When Mr. and Mrs. Dursley woke up on the dull, gray Tuesday our story starts,",
+        "sourceText": "When Mr. and Mrs. Dursley woke up on the dull, gray Tuesday our story starts,",
+        "type": "SENTENCE_READ",
+        "highlightMode": "progressive",
+        "progressUnit": "word",
+        "wordRange": [
+          0,
+          14
+        ],
+        "sentenceId": "s001"
+      },
+      {
+        "id": "seg_009",
+        "sourceSegmentIndex": 8,
+        "startSec": 53.066,
+        "endSec": 62.1,
+        "subtitle": "there was nothing about the cloudy sky outside to suggest that strange and mysterious things would soon be happening all over the country.",
+        "sourceText": "there was nothing about the cloudy sky outside to suggest that strange and mysterious things would soon be happening all over the country.",
+        "type": "SENTENCE_READ",
+        "highlightMode": "progressive",
+        "progressUnit": "word",
+        "wordRange": [
+          15,
+          37
+        ],
+        "sentenceId": "s001"
+      },
+      {
+        "id": "seg_010",
+        "sourceSegmentIndex": 9,
+        "startSec": 62.633,
+        "endSec": 71.766,
+        "subtitle": "这是一个when引导的时间状语从句+主句的复合句，主句里又嵌套了定语从句和宾语从句。",
+        "sourceText": "这是一个when引导的时间状语从句+主句的复合句，主句里又嵌套了定语从句和宾语从句。",
+        "type": "GRAMMAR_EXPLAIN",
+        "noteId": "n001",
+        "sentenceId": "s001"
+      },
+      {
+        "id": "seg_011",
+        "sourceSegmentIndex": 10,
+        "startSec": 72.4,
+        "endSec": 80.533,
+        "subtitle": "先看从句部分：When Mr. and Mrs. Dursley woke up on the dull, gray Tuesday our story starts",
+        "sourceText": "先看从句部分：When Mr. and Mrs. Dursley woke up on the dull, gray Tuesday our story starts",
+        "type": "PHRASE_EXPLAIN",
+        "sentenceId": "s001",
+        "focusIndices": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5
+        ],
+        "highlightMode": "focus"
+      },
+      {
+        "id": "seg_012",
+        "sourceSegmentIndex": 11,
+        "startSec": 81,
+        "endSec": 87.366,
+        "subtitle": "woke up是wake up的过去式固定短语，醒来，日常口语必备",
+        "sourceText": "woke up是wake up的过去式固定短语，醒来，日常口语必备",
+        "type": "PHRASE_EXPLAIN",
+        "noteId": "n003",
+        "sentenceId": "s001",
+        "focusIndices": [
+          5,
+          6
+        ],
+        "highlightMode": "focus"
+      },
+      {
+        "id": "seg_013",
+        "sourceSegmentIndex": 12,
+        "startSec": 87.866,
+        "endSec": 103.8,
+        "subtitle": "dull, gray Tuesday：两个形容词并列修饰Tuesday，dull表示“沉闷的、阴沉的”，gray表示“灰蒙蒙的”，两个词叠加，直接渲染出平淡无奇、毫无生机的天气氛围。",
+        "sourceText": "dull, gray Tuesday：两个形容词并列修饰Tuesday，dull表示“沉闷的、阴沉的”，gray表示“灰蒙蒙的”，两个词叠加，直接渲染出平淡无奇、毫无生机的天气氛围。",
+        "type": "PHRASE_EXPLAIN",
+        "noteId": "n004",
+        "sentenceId": "s001",
+        "focusIndices": [
+          9,
+          10,
+          11
+        ],
+        "highlightMode": "focus"
+      },
+      {
+        "id": "seg_014",
+        "sourceSegmentIndex": 13,
+        "startSec": 104.233,
+        "endSec": 118.3,
+        "subtitle": "our story starts 是省略了关系词的定语从句，修饰前面的Tuesday，还原就是the Tuesday when our story starts，意思是“故事开始的这个灰蒙蒙的周二”。",
+        "sourceText": "our story starts 是省略了关系词的定语从句，修饰前面的Tuesday，还原就是the Tuesday when our story starts，意思是“故事开始的这个灰蒙蒙的周二”。",
+        "type": "PHRASE_EXPLAIN",
+        "noteId": "n005",
+        "sentenceId": "s001",
+        "focusIndices": [
+          12,
+          13,
+          14
+        ],
+        "highlightMode": "focus"
+      },
+      {
+        "id": "seg_015",
+        "sourceSegmentIndex": 14,
+        "startSec": 118.9,
+        "endSec": 124.933,
+        "subtitle": "再看主句核心：there was nothing about the cloudy sky outside to suggest that...",
+        "sourceText": "再看主句核心：there was nothing about the cloudy sky outside to suggest that...",
+        "type": "PHRASE_EXPLAIN",
+        "sentenceId": "s001",
+        "focusIndices": [
+          15,
+          16,
+          17,
+          18,
+          19,
+          20,
+          21,
+          22,
+          23,
+          24,
+          25
+        ],
+        "highlightMode": "focus"
+      },
+      {
+        "id": "seg_016",
+        "sourceSegmentIndex": 15,
+        "startSec": 125.533,
+        "endSec": 132.533,
+        "subtitle": "there was nothing：表示没有任何迹象,什么都没有.是典型的否定陈述句",
+        "sourceText": "there was nothing：表示没有任何迹象,什么都没有.是典型的否定陈述句",
+        "type": "PHRASE_EXPLAIN",
+        "noteId": "n007",
+        "sentenceId": "s001",
+        "focusIndices": [
+          15,
+          16,
+          17
+        ],
+        "highlightMode": "focus"
+      },
+      {
+        "id": "seg_017",
+        "sourceSegmentIndex": 16,
+        "startSec": 132.8,
+        "endSec": 140.9,
+        "subtitle": "cloudy sky 固定搭配“多云的天空、阴天”，和前文dull、gray呼应，强化氛围。",
+        "sourceText": "cloudy sky 固定搭配“多云的天空、阴天”，和前文dull、gray呼应，强化氛围。",
+        "type": "PHRASE_EXPLAIN",
+        "noteId": "n008",
+        "sentenceId": "s001",
+        "focusIndices": [
+          20,
+          21
+        ],
+        "highlightMode": "focus"
+      },
+      {
+        "id": "seg_018",
+        "sourceSegmentIndex": 17,
+        "startSec": 141.266,
+        "endSec": 152.2,
+        "subtitle": "suggest 这里不是“建议”，而是熟词生义，意思是“暗示、表明、预示”，文学作品里超常用，也是考点词汇。",
+        "sourceText": "suggest 这里不是“建议”，而是熟词生义，意思是“暗示、表明、预示”，文学作品里超常用，也是考点词汇。",
+        "type": "PHRASE_EXPLAIN",
+        "noteId": "n009",
+        "sentenceId": "s001",
+        "focusIndices": [
+          24
+        ],
+        "highlightMode": "focus"
+      },
+      {
+        "id": "seg_019",
+        "sourceSegmentIndex": 18,
+        "startSec": 152.5,
+        "endSec": 157.266,
+        "subtitle": "例如her pale face suggests that she is ill",
+        "sourceText": "例如her pale face suggests that she is ill",
+        "type": "PHRASE_EXPLAIN",
+        "noteId": "n009"
+      },
+      {
+        "id": "seg_020",
+        "sourceSegmentIndex": 19,
+        "startSec": 157.433,
+        "endSec": 160.266,
+        "subtitle": "她苍白的脸色,表明她生病了",
+        "sourceText": "她苍白的脸色,表明她生病了",
+        "type": "MEANING_EXPLAIN",
+        "noteId": "n009"
+      },
+      {
+        "id": "seg_021",
+        "sourceSegmentIndex": 20,
+        "startSec": 160.466,
+        "endSec": 169.066,
+        "subtitle": "最后是that引导的宾语从句：strange and mysterious things would soon be happening all over the country",
+        "sourceText": "最后是that引导的宾语从句：strange and mysterious things would soon be happening all over the country",
+        "type": "GRAMMAR_EXPLAIN",
+        "noteId": "n011",
+        "sentenceId": "s001"
+      },
+      {
+        "id": "seg_022",
+        "sourceSegmentIndex": 21,
+        "startSec": 169.433,
+        "endSec": 178.466,
+        "subtitle": "would soon be happening 过去将来进行时，表示“从过去看，即将发生某事”，突出事情的突发性。",
+        "sourceText": "would soon be happening 过去将来进行时，表示“从过去看，即将发生某事”，突出事情的突发性。",
+        "type": "PHRASE_EXPLAIN",
+        "noteId": "n012",
+        "sentenceId": "s001",
+        "focusIndices": [
+          30,
+          31,
+          32,
+          33
+        ],
+        "highlightMode": "focus"
+      },
+      {
+        "id": "seg_023",
+        "sourceSegmentIndex": 22,
+        "startSec": 178.9,
+        "endSec": 184,
+        "subtitle": "all over the country固定短语全国各地,全国范围内",
+        "sourceText": "all over the country固定短语全国各地,全国范围内",
+        "type": "PHRASE_EXPLAIN",
+        "noteId": "n013",
+        "sentenceId": "s001",
+        "focusIndices": [
+          34,
+          35,
+          36,
+          37
+        ],
+        "highlightMode": "focus"
+      },
+      {
+        "id": "seg_024",
+        "sourceSegmentIndex": 23,
+        "startSec": 184.133,
+        "endSec": 198.966,
+        "subtitle": "整句话就是说:故事开始的这个周二，天气阴沉灰暗，德思礼夫妇醒来时，窗外灰蒙蒙的天空没有任何迹象表明，全国各地即将怪事频发、异象丛生。",
+        "sourceText": "整句话就是说:故事开始的这个周二，天气阴沉灰暗，德思礼夫妇醒来时，窗外灰蒙蒙的天空没有任何迹象表明，全国各地即将怪事频发、异象丛生。",
+        "type": "MEANING_EXPLAIN",
+        "noteId": "n028",
+        "sentenceId": "s001"
+      },
+      {
+        "id": "seg_025",
+        "sourceSegmentIndex": 24,
+        "startSec": 199.2,
+        "endSec": 201.233,
+        "subtitle": "接下来看第一段第二句.",
+        "sourceText": "接下来看第一段第二句.",
+        "type": "READING_CUE"
+      },
+      {
+        "id": "seg_026",
+        "sourceSegmentIndex": 25,
+        "startSec": 201.633,
+        "endSec": 214.133,
+        "subtitle": "Mr. Dursley hummed as he picked out his most boring tie for work, and Mrs. Dursley gossiped away happily as she wrestled a screaming Dudley into his high chair.",
+        "sourceText": "Mr. Dursley hummed as he picked out his most boring tie for work, and Mrs. Dursley gossiped away happily as she wrestled a screaming Dudley into his high chair.",
+        "type": "SENTENCE_READ",
+        "highlightMode": "progressive",
+        "progressUnit": "word",
+        "wordRange": [
+          38,
+          66
+        ],
+        "sentenceId": "s002"
+      },
+      {
+        "id": "seg_027",
+        "sourceSegmentIndex": 26,
+        "startSec": 214.733,
+        "endSec": 226.8,
+        "subtitle": "这是由and连接的并列句，前后分句各有一个as引导的时间状语从句，表示“一边……一边……”，刻画德思礼夫妇的日常状态。",
+        "sourceText": "这是由and连接的并列句，前后分句各有一个as引导的时间状语从句，表示“一边……一边……”，刻画德思礼夫妇的日常状态。",
+        "type": "GRAMMAR_EXPLAIN",
+        "noteId": "n014",
+        "sentenceId": "s002"
+      },
+      {
+        "id": "seg_028",
+        "sourceSegmentIndex": 27,
+        "startSec": 227.066,
+        "endSec": 228.4,
+        "subtitle": "先看前半句",
+        "sourceText": "先看前半句",
+        "type": "READING_CUE"
+      },
+      {
+        "id": "seg_029",
+        "sourceSegmentIndex": 28,
+        "startSec": 228.633,
+        "endSec": 234.266,
+        "subtitle": "Mr. Dursley hummed as he picked out his most boring tie for work,",
+        "sourceText": "Mr. Dursley hummed as he picked out his most boring tie for work,",
+        "type": "SENTENCE_READ",
+        "highlightMode": "progressive",
+        "progressUnit": "word",
+        "wordRange": [
+          38,
+          50
+        ],
+        "sentenceId": "s002"
+      },
+      {
+        "id": "seg_030",
+        "sourceSegmentIndex": 29,
+        "startSec": 234.5,
+        "endSec": 240.633,
+        "subtitle": "hummed 动词原形hum，意思是“哼着小曲、嗡嗡作响”。",
+        "sourceText": "hummed 动词原形hum，意思是“哼着小曲、嗡嗡作响”。",
+        "type": "PHRASE_EXPLAIN",
+        "noteId": "n015",
+        "sentenceId": "s002",
+        "focusIndices": [
+          40
+        ],
+        "highlightMode": "focus"
+      },
+      {
+        "id": "seg_031",
+        "sourceSegmentIndex": 30,
+        "startSec": 240.933,
+        "endSec": 248.2,
+        "subtitle": "picked out 固定短语“挑选、选出”，相当于choose，过去式和原形一致。",
+        "sourceText": "picked out 固定短语“挑选、选出”，相当于choose，过去式和原形一致。",
+        "type": "PHRASE_EXPLAIN",
+        "noteId": "n016",
+        "sentenceId": "s002",
+        "focusIndices": [
+          43,
+          44
+        ],
+        "highlightMode": "focus"
+      },
+      {
+        "id": "seg_032",
+        "sourceSegmentIndex": 31,
+        "startSec": 248.433,
+        "endSec": 257.166,
+        "subtitle": "most boring tie：“最无趣的领带”，侧面体现德思礼先生古板、平庸的性格。再看后半句",
+        "sourceText": "most boring tie：“最无趣的领带”，侧面体现德思礼先生古板、平庸的性格。再看后半句",
+        "type": "PHRASE_EXPLAIN",
+        "noteId": "n017",
+        "sentenceId": "s002",
+        "focusIndices": [
+          46,
+          47,
+          48
+        ],
+        "highlightMode": "focus"
+      },
+      {
+        "id": "seg_033",
+        "sourceSegmentIndex": 32,
+        "startSec": 257.5,
+        "endSec": 264.166,
+        "subtitle": "Mrs. Dursley gossiped away happily as she wrestled a screaming Dudley into his high chair.",
+        "sourceText": "Mrs. Dursley gossiped away happily as she wrestled a screaming Dudley into his high chair.",
+        "type": "SENTENCE_READ",
+        "highlightMode": "progressive",
+        "progressUnit": "word",
+        "wordRange": [
+          52,
+          66
+        ],
+        "sentenceId": "s002"
+      },
+      {
+        "id": "seg_034",
+        "sourceSegmentIndex": 33,
+        "startSec": 264.733,
+        "endSec": 272.3,
+        "subtitle": "gossiped away： Gossip是闲聊，八卦比如经典美剧Gossip girl绯闻女孩",
+        "sourceText": "gossiped away： Gossip是闲聊，八卦比如经典美剧Gossip girl绯闻女孩",
+        "type": "PHRASE_EXPLAIN",
+        "noteId": "n019",
+        "sentenceId": "s002",
+        "focusIndices": [
+          54,
+          55
+        ],
+        "highlightMode": "focus"
+      },
+      {
+        "id": "seg_035",
+        "sourceSegmentIndex": 34,
+        "startSec": 272.5,
+        "endSec": 277.566,
+        "subtitle": "Gossip away是固定搭配，不停地八卦，喋喋不休地闲聊",
+        "sourceText": "Gossip away是固定搭配，不停地八卦，喋喋不休地闲聊",
+        "type": "PHRASE_EXPLAIN",
+        "noteId": "n019",
+        "sentenceId": "s002",
+        "focusIndices": [
+          54,
+          55
+        ],
+        "highlightMode": "focus"
+      },
+      {
+        "id": "seg_036",
+        "sourceSegmentIndex": 35,
+        "startSec": 277.933,
+        "endSec": 282.3,
+        "subtitle": "例如she likes to gossip away with her friends after school",
+        "sourceText": "例如she likes to gossip away with her friends after school",
+        "type": "PHRASE_EXPLAIN",
+        "noteId": "n019"
+      },
+      {
+        "id": "seg_037",
+        "sourceSegmentIndex": 36,
+        "startSec": 282.466,
+        "endSec": 285.633,
+        "subtitle": "她放学后喜欢和朋友们八卦闲聊",
+        "sourceText": "她放学后喜欢和朋友们八卦闲聊",
+        "type": "MEANING_EXPLAIN",
+        "noteId": "n019"
+      },
+      {
+        "id": "seg_038",
+        "sourceSegmentIndex": 37,
+        "startSec": 285.833,
+        "endSec": 297.766,
+        "subtitle": "wrestled 动词原形wrestle，本义“摔跤、搏斗”，这里是夸张用法，形容德思礼太太费劲地摆弄哭闹的达力，画面感极强。",
+        "sourceText": "wrestled 动词原形wrestle，本义“摔跤、搏斗”，这里是夸张用法，形容德思礼太太费劲地摆弄哭闹的达力，画面感极强。",
+        "type": "PHRASE_EXPLAIN",
+        "noteId": "n021",
+        "sentenceId": "s002",
+        "focusIndices": [
+          59
+        ],
+        "highlightMode": "focus"
+      },
+      {
+        "id": "seg_039",
+        "sourceSegmentIndex": 38,
+        "startSec": 298,
+        "endSec": 305.766,
+        "subtitle": "screaming Dudley：现在分词screaming修饰Dudley，“尖叫的达力”，体现孩子的闹腾。",
+        "sourceText": "screaming Dudley：现在分词screaming修饰Dudley，“尖叫的达力”，体现孩子的闹腾。",
+        "type": "GRAMMAR_EXPLAIN",
+        "noteId": "n022",
+        "sentenceId": "s002",
+        "focusIndices": [
+          61,
+          62
+        ],
+        "highlightMode": "grammar",
+        "grammarBlocks": [
+          {
+            "label": "grammar",
+            "color": "rgba(225, 235, 178, 0.65)",
+            "indices": [
+              61,
+              62
+            ]
+          }
+        ]
+      },
+      {
+        "id": "seg_040",
+        "sourceSegmentIndex": 39,
+        "startSec": 306,
+        "endSec": 310.433,
+        "subtitle": "high chair 固定短语“（幼儿吃饭用的）高脚椅”。",
+        "sourceText": "high chair 固定短语“（幼儿吃饭用的）高脚椅”。",
+        "type": "PHRASE_EXPLAIN",
+        "noteId": "n023",
+        "sentenceId": "s002",
+        "focusIndices": [
+          65,
+          66
+        ],
+        "highlightMode": "focus"
+      },
+      {
+        "id": "seg_041",
+        "sourceSegmentIndex": 40,
+        "startSec": 310.7,
+        "endSec": 325.333,
+        "subtitle": "整句翻译：德思礼先生一边哼着小曲，一边挑出自己最无趣的领带准备上班；德思礼太太则一边开心地八卦闲聊，一边费劲地把尖叫的达力塞进高脚餐椅里。",
+        "sourceText": "整句翻译：德思礼先生一边哼着小曲，一边挑出自己最无趣的领带准备上班；德思礼太太则一边开心地八卦闲聊，一边费劲地把尖叫的达力塞进高脚餐椅里。",
+        "type": "MEANING_EXPLAIN",
+        "noteId": "n029",
+        "sentenceId": "s002"
+      },
+      {
+        "id": "seg_042",
+        "sourceSegmentIndex": 41,
+        "startSec": 325.733,
+        "endSec": 327.6,
+        "subtitle": "最后看第二段短句",
+        "sourceText": "最后看第二段短句",
+        "type": "READING_CUE"
+      },
+      {
+        "id": "seg_043",
+        "sourceSegmentIndex": 42,
+        "startSec": 327.866,
+        "endSec": 332.6,
+        "subtitle": "None of them noticed a large, tawny owl flutter past the window.",
+        "sourceText": "None of them noticed a large, tawny owl flutter past the window.",
+        "type": "SENTENCE_READ",
+        "highlightMode": "progressive",
+        "progressUnit": "word",
+        "wordRange": [
+          67,
+          78
+        ],
+        "sentenceId": "s003"
+      },
+      {
+        "id": "seg_044",
+        "sourceSegmentIndex": 43,
+        "startSec": 333.1,
+        "endSec": 345,
+        "subtitle": "None of them 表示“三者及以上都不、没有一个人”，这里对应前文的一家三口（德思礼夫妇+达力）。",
+        "sourceText": "None of them 表示“三者及以上都不、没有一个人”，这里对应前文的一家三口（德思礼夫妇+达力）。",
+        "type": "PHRASE_EXPLAIN",
+        "noteId": "n024",
+        "focusIndices": [
+          67,
+          68,
+          69
+        ],
+        "highlightMode": "focus",
+        "sentenceId": "s003"
+      },
+      {
+        "id": "seg_045",
+        "sourceSegmentIndex": 44,
+        "startSec": 345.333,
+        "endSec": 362.433,
+        "subtitle": "noticed 动词原形notice“注意到、察觉”，后文用notice sb/sth do sth 固定结构，“注意到某人/某物做某事”，这里flutter用原形，强调动作全过程。",
+        "sourceText": "noticed 动词原形notice“注意到、察觉”，后文用notice sb/sth do sth 固定结构，“注意到某人/某物做某事”，这里flutter用原形，强调动作全过程。",
+        "type": "PHRASE_EXPLAIN",
+        "noteId": "n025",
+        "sentenceId": "s003",
+        "focusIndices": [
+          70,
+          75
+        ],
+        "highlightMode": "focus"
+      },
+      {
+        "id": "seg_046",
+        "sourceSegmentIndex": 45,
+        "startSec": 362.833,
+        "endSec": 372.033,
+        "subtitle": "tawny owl：tawny是“黄褐色的、茶色的”，owl是“猫头鹰”，魔法世界的标志性生物首次登场。",
+        "sourceText": "tawny owl：tawny是“黄褐色的、茶色的”，owl是“猫头鹰”，魔法世界的标志性生物首次登场。",
+        "type": "PHRASE_EXPLAIN",
+        "noteId": "n026",
+        "sentenceId": "s003",
+        "focusIndices": [
+          73,
+          74
+        ],
+        "highlightMode": "focus"
+      },
+      {
+        "id": "seg_047",
+        "sourceSegmentIndex": 46,
+        "startSec": 372.4,
+        "endSec": 379.5,
+        "subtitle": "flutter past the window：flutter“振翅、拍打翅膀”，past the window“飞过窗户”。",
+        "sourceText": "flutter past the window：flutter“振翅、拍打翅膀”，past the window“飞过窗户”。",
+        "type": "PHRASE_EXPLAIN",
+        "noteId": "n027",
+        "sentenceId": "s003",
+        "focusIndices": [
+          75,
+          76,
+          77,
+          78
+        ],
+        "highlightMode": "focus"
+      },
+      {
+        "id": "seg_048",
+        "sourceSegmentIndex": 47,
+        "startSec": 379.8,
+        "endSec": 388.466,
+        "subtitle": "整句翻译就是：可他们一家三口，谁都没注意到一只硕大的黄褐色猫头鹰从窗外振翅飞过。",
+        "sourceText": "整句翻译就是：可他们一家三口，谁都没注意到一只硕大的黄褐色猫头鹰从窗外振翅飞过。",
+        "type": "MEANING_EXPLAIN",
+        "noteId": "n030",
+        "sentenceId": "s003"
+      },
+      {
+        "id": "seg_049",
+        "sourceSegmentIndex": 48,
+        "startSec": 388.7,
+        "endSec": 414.133,
+        "subtitle": "这段话采用反差叙事手法，先用大量笔墨描写德思礼一家平淡无奇、毫无波澜的日常，营造出普通生活的假象；紧接着笔锋一转，写猫头鹰悄然飞过，而一家人毫无察觉，既制造了悬念，又暗示魔法世界即将闯入麻瓜生活，为后续离奇事件的爆发做好铺垫。",
+        "sourceText": "这段话采用反差叙事手法，先用大量笔墨描写德思礼一家平淡无奇、毫无波澜的日常，营造出普通生活的假象；紧接着笔锋一转，写猫头鹰悄然飞过，而一家人毫无察觉，既制造了悬念，又暗示魔法世界即将闯入麻瓜生活，为后续离奇事件的爆发做好铺垫。",
+        "type": "SUMMARY",
+        "noteId": "n031"
+      }
+    ]
+  }
+}

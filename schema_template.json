@@ -1,0 +1,187 @@
+{
+  "id": "template_id",
+  "meta": {
+    "series": "Harry Potter Close Reading",
+    "sourceName": "HPS01Chapter1_07",
+    "sourceTimelineFile": "HPS01Chapter1_07.srt",
+    "sourceAudioFile": "HPS01Chapter1_07.wav",
+    "chapter": 1,
+    "episode": 7,
+    "generatedFrom": "best-effort schema-v1.1 structural conversion from SRT; text/sentences/words and reading timeline are high confidence when a matching markdown source exists. IMPORTANT: segment.type and segment.noteId require manual review by KNOWLEDGE POINT GROUPS - all segments explaining the same concept must share the same type and noteId. See .agents/skills/srt-to-schema/SKILL.md for review guidelines."
+  },
+  "words": [
+    {
+      "text": "It",
+      "phonetic": "/ɪt/"
+    }
+  ],
+  "notes": [
+    {
+      "id": "n001",
+      "type": "PHRASE",
+      "title": "It was...that...",
+      "description": "强调句型，用来突出地点状语on the corner of the street，去掉框架后句子依然完整，意思是'就在街角，他注意到了异样'，不是普通的陈述句。",
+      "focusIndices": [
+        0,
+        1,
+        8
+      ]
+    },
+    {
+      "id": "n005",
+      "type": "GRAMMAR",
+      "title": "didn’t realize what he had seen",
+      "description": "realize表示“意识到、察觉”；what引导宾语从句，时态用过去完成时had seen，强调“看到”的动作发生在“察觉”之前。",
+      "focusIndices": [
+        28,
+        29,
+        30,
+        31,
+        32,
+        33
+      ]
+    },
+    {
+      "id": "n012",
+      "type": "EXPRESSION",
+      "title": "blinked",
+      "description": "动词原形blink，意为“眨眼睛”，试图看清眼前的画面。",
+      "focusIndices": [
+        81
+      ]
+    },
+    {
+      "id": "n022",
+      "type": "TRANSLATION",
+      "title": "句子1翻译",
+      "description": "就在街角，他注意到了第一桩怪事——一只猫正在看地图。",
+      "sentenceId": "s001"
+    }
+  ],
+  "audioTimeline": {
+    "audioSrc": "HPS01Chapter1_07.wav",
+    "durationSec": 519.366,
+    "segmentCount": 74,
+    "hasWordTimestamps": false,
+    "source": "srt_best_effort_conversion",
+    "sourceTimelineFile": "HPS01Chapter1_07.srt",
+    "sourceAudioFile": "HPS01Chapter1_07.wav",
+    "correction": {
+      "status": "converted_from_source",
+      "method": "best_effort_srt_to_schema_v1"
+    },
+    "segments": [
+      {
+        "id": "seg_001",
+        "sourceSegmentIndex": 0,
+        "startSec": 0.2,
+        "endSec": 4.933,
+        "subtitle": "今天我们继续精读哈利波特与魔法石第一章，先看第一句：",
+        "sourceText": "今天我们继续精读哈利波特与魔法石第一章，先看第一句：",
+        "type": "READING_CUE"
+      },
+      {
+        "id": "seg_002",
+        "sourceSegmentIndex": 1,
+        "startSec": 5.366,
+        "endSec": 13.2,
+        "subtitle": "It was on the corner of the street that he noticed the first sign of something peculiar — a cat reading a map.",
+        "sourceText": "It was on the corner of the street that he noticed the first sign of something peculiar — a cat reading a map.",
+        "type": "SENTENCE_READ",
+        "sentenceId": "s001",
+        "wordRange": [
+          0,
+          22
+        ],
+        "highlightMode": "progressive",
+        "progressUnit": "word"
+      },
+      {
+        "id": "seg_003",
+        "sourceSegmentIndex": 2,
+        "startSec": 13.666,
+        "endSec": 17.6,
+        "subtitle": "It was...that...：这是英语里的强调句型，",
+        "sourceText": "It was...that...：这是英语里的强调句型，",
+        "type": "PHRASE_EXPLAIN",
+        "noteId": "n001",
+        "focusIndices": [
+          0,
+          1,
+          8
+        ],
+        "highlightMode": "focus",
+        "sentenceId": "s001"
+      },
+      {
+        "id": "seg_008",
+        "sourceSegmentIndex": 7,
+        "startSec": 49.3,
+        "endSec": 60.233,
+        "subtitle": "a cat reading a map：现在分词短语作后置定语，指“一只正在看地图的猫”，直接抛出第一个诡异情节，打破平淡日常。",
+        "sourceText": "a cat reading a map：现在分词短语作后置定语，指“一只正在看地图的猫”，直接抛出第一个诡异情节，打破平淡日常。",
+        "type": "GRAMMAR_EXPLAIN",
+        "noteId": "n003",
+        "grammarBlocks": [
+          {
+            "label": "noun",
+            "color": "rgba(225, 235, 178, 0.65)",
+            "indices": [
+              18,
+              19,
+              20,
+              21,
+              22
+            ]
+          }
+        ],
+        "focusIndices": [
+          18,
+          19,
+          20,
+          21,
+          22
+        ],
+        "highlightMode": "focus",
+        "sentenceId": "s001"
+      },
+      {
+        "id": "seg_009",
+        "sourceSegmentIndex": 8,
+        "startSec": 60.966,
+        "endSec": 67.466,
+        "subtitle": "整句意思是说：就在街角，他注意到了第一桩怪事——一只猫正在看地图。",
+        "sourceText": "整句意思是说：就在街角，他注意到了第一桩怪事——一只猫正在看地图。",
+        "type": "MEANING_EXPLAIN",
+        "highlightMode": "focus",
+        "noteId": "n022",
+        "sentenceId": "s001"
+      },
+      {
+        "id": "seg_062",
+        "sourceSegmentIndex": 61,
+        "startSec": 420.9,
+        "endSec": 438.733,
+        "subtitle": "这段话是剧情的关键转折点，德思礼先生首次遭遇魔法世界的异象——会看路牌的猫，作者通过他的错愕、自我怀疑到刻意忽略的心理变化，进一步强化他追求“正常”、排斥神秘事物的性格；",
+        "sourceText": "这段话是剧情的关键转折点，德思礼先生首次遭遇魔法世界的异象——会看路牌的猫，作者通过他的错愕、自我怀疑到刻意忽略的心理变化，进一步强化他追求“正常”、排斥神秘事物的性格；",
+        "type": "SUMMARY"
+      },
+      {
+        "id": "seg_065",
+        "sourceSegmentIndex": 64,
+        "startSec": 453.066,
+        "endSec": 460.9,
+        "subtitle": "It was on the corner of the street that he noticed the first sign of something peculiar — a cat reading a map.",
+        "sourceText": "It was on the corner of the street that he noticed the first sign of something peculiar — a cat reading a map.",
+        "type": "PARAGRAPH_READ",
+        "highlightMode": "progressive",
+        "progressUnit": "word",
+        "wordRange": [
+          0,
+          22
+        ],
+        "sentenceId": "s001"
+      }
+    ]
+  }
+}

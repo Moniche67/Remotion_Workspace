@@ -51,7 +51,7 @@ npm run lint
 **Render video**
 
 ```console
-npx remotion render src/index.ts CloseReadingVideo out/HPS01Chapter1_01.mp4 --codec=h264
+npx remotion render src/index.ts SchemaCloseReadingVideo out/HPS01Chapter1_01.mp4 --codec=h264
 ```
 
 ## Assets

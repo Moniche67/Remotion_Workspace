@@ -1,0 +1,2283 @@
+{
+  "version": "1.1",
+  "id": "hps01_ch01_07",
+  "meta": {
+    "series": "Harry Potter Close Reading",
+    "sourceName": "HPS01Chapter1_07",
+    "sourceTimelineFile": "HPS01Chapter1_07.srt",
+    "sourceAudioFile": "HPS01Chapter1_07.wav",
+    "chapter": 1,
+    "episode": 7,
+    "generatedFrom": "best-effort schema-v1.1 structural conversion from SRT; text/sentences/words and reading timeline are high confidence when a matching markdown source exists. IMPORTANT: segment.type and segment.noteId require manual review by KNOWLEDGE POINT GROUPS - all segments explaining the same concept must share the same type and noteId. See .agents/skills/srt-to-schema/SKILL.md for review guidelines."
+  },
+  "text": "It was on the corner of the street that he noticed the first sign of something peculiar — a cat reading a map. For a second, Mr. Dursley didn’t realize what he had seen — then he jerked his head around to look again. There was a tabby cat standing on the corner of Privet Drive, but there wasn’t a map in sight. What could he have been thinking of? It must have been a trick of the light. Mr. Dursley blinked and stared at the cat. It stared back. As Mr. Dursley drove around the corner and up the road, he watched the cat in his mirror. It was now reading the sign that said Privet Drive — no, looking at the sign; cats couldn’t read maps or signs. Mr. Dursley gave himself a little shake and put the cat out of his mind. As he drove toward town he thought of nothing except a large order of drills he was hoping to get that day.",
+  "sentences": [
+    {
+      "id": "s001",
+      "range": [
+        0,
+        22
+      ],
+      "text": "It was on the corner of the street that he noticed the first sign of something peculiar — a cat reading a map."
+    },
+    {
+      "id": "s002",
+      "range": [
+        23,
+        43
+      ],
+      "text": "For a second, Mr. Dursley didn’t realize what he had seen — then he jerked his head around to look again."
+    },
+    {
+      "id": "s003",
+      "range": [
+        44,
+        62
+      ],
+      "text": "There was a tabby cat standing on the corner of Privet Drive, but there wasn’t a map in sight."
+    },
+    {
+      "id": "s004",
+      "range": [
+        63,
+        78
+      ],
+      "text": "What could he have been thinking of? It must have been a trick of the light."
+    },
+    {
+      "id": "s005",
+      "range": [
+        79,
+        89
+      ],
+      "text": "Mr. Dursley blinked and stared at the cat. It stared back."
+    },
+    {
+      "id": "s006",
+      "range": [
+        90,
+        107
+      ],
+      "text": "As Mr. Dursley drove around the corner and up the road, he watched the cat in his mirror."
+    },
+    {
+      "id": "s007",
+      "range": [
+        108,
+        129
+      ],
+      "text": "It was now reading the sign that said Privet Drive — no, looking at the sign; cats couldn’t read maps or signs."
+    },
+    {
+      "id": "s008",
+      "range": [
+        130,
+        144
+      ],
+      "text": "Mr. Dursley gave himself a little shake and put the cat out of his mind."
+    },
+    {
+      "id": "s009",
+      "range": [
+        145,
+        166
+      ],
+      "text": "As he drove toward town he thought of nothing except a large order of drills he was hoping to get that day."
+    }
+  ],
+  "words": [
+    {
+      "text": "It",
+      "phonetic": "/ɪt/"
+    },
+    {
+      "text": "was",
+      "phonetic": "/wɑz/"
+    },
+    {
+      "text": "on",
+      "phonetic": "/ɔn/"
+    },
+    {
+      "text": "the",
+      "phonetic": "/ðə/"
+    },
+    {
+      "text": "corner",
+      "phonetic": "/ˈkɔrnər/"
+    },
+    {
+      "text": "of",
+      "phonetic": "/əv/"
+    },
+    {
+      "text": "the",
+      "phonetic": "/ðə/"
+    },
+    {
+      "text": "street",
+      "phonetic": "/strit/"
+    },
+    {
+      "text": "that",
+      "phonetic": "/ðət/"
+    },
+    {
+      "text": "he",
+      "phonetic": "/hi/"
+    },
+    {
+      "text": "noticed",
+      "phonetic": "/ˈnoʊtɪst/"
+    },
+    {
+      "text": "the",
+      "phonetic": "/ðə/"
+    },
+    {
+      "text": "first",
+      "phonetic": "/fərst/"
+    },
+    {
+      "text": "sign",
+      "phonetic": "/saɪn/"
+    },
+    {
+      "text": "of",
+      "phonetic": "/əv/"
+    },
+    {
+      "text": "something",
+      "phonetic": "/ˈsəmθɪŋ/"
+    },
+    {
+      "text": "peculiar",
+      "phonetic": "/pɪˈkjuljər/"
+    },
+    {
+      "text": "—",
+      "phonetic": ""
+    },
+    {
+      "text": "a",
+      "phonetic": "/ə/"
+    },
+    {
+      "text": "cat",
+      "phonetic": "/kæt/"
+    },
+    {
+      "text": "reading",
+      "phonetic": "/ˈrɛdɪŋ/"
+    },
+    {
+      "text": "a",
+      "phonetic": "/ə/"
+    },
+    {
+      "text": "map.",
+      "phonetic": "/mæp/"
+    },
+    {
+      "text": "For",
+      "phonetic": "/fər/"
+    },
+    {
+      "text": "a",
+      "phonetic": "/ə/"
+    },
+    {
+      "text": "second,",
+      "phonetic": "/ˈsɛkənd/"
+    },
+    {
+      "text": "Mr.",
+      "phonetic": "/ˈmɪstər/"
+    },
+    {
+      "text": "Dursley",
+      "phonetic": ""
+    },
+    {
+      "text": "didn’t",
+      "phonetic": ""
+    },
+    {
+      "text": "realize",
+      "phonetic": "/ˈriəˌlaɪz/"
+    },
+    {
+      "text": "what",
+      "phonetic": "/wət/"
+    },
+    {
+      "text": "he",
+      "phonetic": "/hi/"
+    },
+    {
+      "text": "had",
+      "phonetic": "/hæd/"
+    },
+    {
+      "text": "seen",
+      "phonetic": "/sin/"
+    },
+    {
+      "text": "—",
+      "phonetic": ""
+    },
+    {
+      "text": "then",
+      "phonetic": "/ðɛn/"
+    },
+    {
+      "text": "he",
+      "phonetic": "/hi/"
+    },
+    {
+      "text": "jerked",
+      "phonetic": "/ʤərkt/"
+    },
+    {
+      "text": "his",
+      "phonetic": "/hɪz/"
+    },
+    {
+      "text": "head",
+      "phonetic": "/hɛd/"
+    },
+    {
+      "text": "around",
+      "phonetic": "/əraʊnd/"
+    },
+    {
+      "text": "to",
+      "phonetic": "/tɪ/"
+    },
+    {
+      "text": "look",
+      "phonetic": "/lʊk/"
+    },
+    {
+      "text": "again.",
+      "phonetic": "/əˈgɛn/"
+    },
+    {
+      "text": "There",
+      "phonetic": "/ðɛr/"
+    },
+    {
+      "text": "was",
+      "phonetic": "/wɑz/"
+    },
+    {
+      "text": "a",
+      "phonetic": "/ə/"
+    },
+    {
+      "text": "tabby",
+      "phonetic": "/ˈtæbi/"
+    },
+    {
+      "text": "cat",
+      "phonetic": "/kæt/"
+    },
+    {
+      "text": "standing",
+      "phonetic": "/ˈstændɪŋ/"
+    },
+    {
+      "text": "on",
+      "phonetic": "/ɔn/"
+    },
+    {
+      "text": "the",
+      "phonetic": "/ðə/"
+    },
+    {
+      "text": "corner",
+      "phonetic": "/ˈkɔrnər/"
+    },
+    {
+      "text": "of",
+      "phonetic": "/əv/"
+    },
+    {
+      "text": "Privet",
+      "phonetic": ""
+    },
+    {
+      "text": "Drive,",
+      "phonetic": "/draɪv/"
+    },
+    {
+      "text": "but",
+      "phonetic": "/bət/"
+    },
+    {
+      "text": "there",
+      "phonetic": "/ðɛr/"
+    },
+    {
+      "text": "wasn’t",
+      "phonetic": ""
+    },
+    {
+      "text": "a",
+      "phonetic": "/ə/"
+    },
+    {
+      "text": "map",
+      "phonetic": "/mæp/"
+    },
+    {
+      "text": "in",
+      "phonetic": "/ɪn/"
+    },
+    {
+      "text": "sight.",
+      "phonetic": "/saɪt/"
+    },
+    {
+      "text": "What",
+      "phonetic": "/wət/"
+    },
+    {
+      "text": "could",
+      "phonetic": "/kʊd/"
+    },
+    {
+      "text": "he",
+      "phonetic": "/hi/"
+    },
+    {
+      "text": "have",
+      "phonetic": "/hæv/"
+    },
+    {
+      "text": "been",
+      "phonetic": "/bɪn/"
+    },
+    {
+      "text": "thinking",
+      "phonetic": "/ˈθɪŋkɪŋ/"
+    },
+    {
+      "text": "of?",
+      "phonetic": "/əv/"
+    },
+    {
+      "text": "It",
+      "phonetic": "/ɪt/"
+    },
+    {
+      "text": "must",
+      "phonetic": "/məst/"
+    },
+    {
+      "text": "have",
+      "phonetic": "/hæv/"
+    },
+    {
+      "text": "been",
+      "phonetic": "/bɪn/"
+    },
+    {
+      "text": "a",
+      "phonetic": "/ə/"
+    },
+    {
+      "text": "trick",
+      "phonetic": "/trɪk/"
+    },
+    {
+      "text": "of",
+      "phonetic": "/əv/"
+    },
+    {
+      "text": "the",
+      "phonetic": "/ðə/"
+    },
+    {
+      "text": "light.",
+      "phonetic": "/laɪt/"
+    },
+    {
+      "text": "Mr.",
+      "phonetic": "/ˈmɪstər/"
+    },
+    {
+      "text": "Dursley",
+      "phonetic": ""
+    },
+    {
+      "text": "blinked",
+      "phonetic": "/blɪŋkt/"
+    },
+    {
+      "text": "and",
+      "phonetic": "/ənd/"
+    },
+    {
+      "text": "stared",
+      "phonetic": "/stɛrd/"
+    },
+    {
+      "text": "at",
+      "phonetic": "/æt/"
+    },
+    {
+      "text": "the",
+      "phonetic": "/ðə/"
+    },
+    {
+      "text": "cat.",
+      "phonetic": "/kæt/"
+    },
+    {
+      "text": "It",
+      "phonetic": "/ɪt/"
+    },
+    {
+      "text": "stared",
+      "phonetic": "/stɛrd/"
+    },
+    {
+      "text": "back.",
+      "phonetic": "/bæk/"
+    },
+    {
+      "text": "As",
+      "phonetic": "/ɛz/"
+    },
+    {
+      "text": "Mr.",
+      "phonetic": "/ˈmɪstər/"
+    },
+    {
+      "text": "Dursley",
+      "phonetic": ""
+    },
+    {
+      "text": "drove",
+      "phonetic": "/droʊv/"
+    },
+    {
+      "text": "around",
+      "phonetic": "/əraʊnd/"
+    },
+    {
+      "text": "the",
+      "phonetic": "/ðə/"
+    },
+    {
+      "text": "corner",
+      "phonetic": "/ˈkɔrnər/"
+    },
+    {
+      "text": "and",
+      "phonetic": "/ənd/"
+    },
+    {
+      "text": "up",
+      "phonetic": "/əp/"
+    },
+    {
+      "text": "the",
+      "phonetic": "/ðə/"
+    },
+    {
+      "text": "road,",
+      "phonetic": "/roʊd/"
+    },
+    {
+      "text": "he",
+      "phonetic": "/hi/"
+    },
+    {
+      "text": "watched",
+      "phonetic": "/wɔʧt/"
+    },
+    {
+      "text": "the",
+      "phonetic": "/ðə/"
+    },
+    {
+      "text": "cat",
+      "phonetic": "/kæt/"
+    },
+    {
+      "text": "in",
+      "phonetic": "/ɪn/"
+    },
+    {
+      "text": "his",
+      "phonetic": "/hɪz/"
+    },
+    {
+      "text": "mirror.",
+      "phonetic": "/ˈmɪrər/"
+    },
+    {
+      "text": "It",
+      "phonetic": "/ɪt/"
+    },
+    {
+      "text": "was",
+      "phonetic": "/wɑz/"
+    },
+    {
+      "text": "now",
+      "phonetic": "/naʊ/"
+    },
+    {
+      "text": "reading",
+      "phonetic": "/ˈrɛdɪŋ/"
+    },
+    {
+      "text": "the",
+      "phonetic": "/ðə/"
+    },
+    {
+      "text": "sign",
+      "phonetic": "/saɪn/"
+    },
+    {
+      "text": "that",
+      "phonetic": "/ðət/"
+    },
+    {
+      "text": "said",
+      "phonetic": "/sɛd/"
+    },
+    {
+      "text": "Privet",
+      "phonetic": ""
+    },
+    {
+      "text": "Drive",
+      "phonetic": "/draɪv/"
+    },
+    {
+      "text": "—",
+      "phonetic": ""
+    },
+    {
+      "text": "no,",
+      "phonetic": "/noʊ/"
+    },
+    {
+      "text": "looking",
+      "phonetic": "/ˈlʊkɪŋ/"
+    },
+    {
+      "text": "at",
+      "phonetic": "/æt/"
+    },
+    {
+      "text": "the",
+      "phonetic": "/ðə/"
+    },
+    {
+      "text": "sign;",
+      "phonetic": "/saɪn/"
+    },
+    {
+      "text": "cats",
+      "phonetic": "/kæts/"
+    },
+    {
+      "text": "couldn’t",
+      "phonetic": ""
+    },
+    {
+      "text": "read",
+      "phonetic": "/rɛd/"
+    },
+    {
+      "text": "maps",
+      "phonetic": "/mæps/"
+    },
+    {
+      "text": "or",
+      "phonetic": "/ər/"
+    },
+    {
+      "text": "signs.",
+      "phonetic": "/saɪnz/"
+    },
+    {
+      "text": "Mr.",
+      "phonetic": "/ˈmɪstər/"
+    },
+    {
+      "text": "Dursley",
+      "phonetic": ""
+    },
+    {
+      "text": "gave",
+      "phonetic": "/geɪv/"
+    },
+    {
+      "text": "himself",
+      "phonetic": "/hɪmˈsɛlf/"
+    },
+    {
+      "text": "a",
+      "phonetic": "/ə/"
+    },
+    {
+      "text": "little",
+      "phonetic": "/ˈlɪtəl/"
+    },
+    {
+      "text": "shake",
+      "phonetic": "/ʃeɪk/"
+    },
+    {
+      "text": "and",
+      "phonetic": "/ənd/"
+    },
+    {
+      "text": "put",
+      "phonetic": "/pʊt/"
+    },
+    {
+      "text": "the",
+      "phonetic": "/ðə/"
+    },
+    {
+      "text": "cat",
+      "phonetic": "/kæt/"
+    },
+    {
+      "text": "out",
+      "phonetic": "/aʊt/"
+    },
+    {
+      "text": "of",
+      "phonetic": "/əv/"
+    },
+    {
+      "text": "his",
+      "phonetic": "/hɪz/"
+    },
+    {
+      "text": "mind.",
+      "phonetic": "/maɪnd/"
+    },
+    {
+      "text": "As",
+      "phonetic": "/ɛz/"
+    },
+    {
+      "text": "he",
+      "phonetic": "/hi/"
+    },
+    {
+      "text": "drove",
+      "phonetic": "/droʊv/"
+    },
+    {
+      "text": "toward",
+      "phonetic": "/təˈwɔrd/"
+    },
+    {
+      "text": "town",
+      "phonetic": "/taʊn/"
+    },
+    {
+      "text": "he",
+      "phonetic": "/hi/"
+    },
+    {
+      "text": "thought",
+      "phonetic": "/θɔt/"
+    },
+    {
+      "text": "of",
+      "phonetic": "/əv/"
+    },
+    {
+      "text": "nothing",
+      "phonetic": "/ˈnəθɪŋ/"
+    },
+    {
+      "text": "except",
+      "phonetic": "/ɪkˈsɛpt/"
+    },
+    {
+      "text": "a",
+      "phonetic": "/ə/"
+    },
+    {
+      "text": "large",
+      "phonetic": "/lɑrʤ/"
+    },
+    {
+      "text": "order",
+      "phonetic": "/ˈɔrdər/"
+    },
+    {
+      "text": "of",
+      "phonetic": "/əv/"
+    },
+    {
+      "text": "drills",
+      "phonetic": "/drɪlz/"
+    },
+    {
+      "text": "he",
+      "phonetic": "/hi/"
+    },
+    {
+      "text": "was",
+      "phonetic": "/wɑz/"
+    },
+    {
+      "text": "hoping",
+      "phonetic": "/ˈhoʊpɪŋ/"
+    },
+    {
+      "text": "to",
+      "phonetic": "/tɪ/"
+    },
+    {
+      "text": "get",
+      "phonetic": "/gɪt/"
+    },
+    {
+      "text": "that",
+      "phonetic": "/ðət/"
+    },
+    {
+      "text": "day.",
+      "phonetic": "/deɪ/"
+    }
+  ],
+  "notes": [
+    {
+      "id": "n001",
+      "type": "PHRASE",
+      "title": "It was...that...",
+      "description": "强调句型，用来突出地点状语on the corner of the street，去掉框架后句子依然完整，意思是'就在街角，他注意到了异样'，不是普通的陈述句。",
+      "focusIndices": [
+        0,
+        1,
+        8
+      ]
+    },
+    {
+      "id": "n002",
+      "type": "PHRASE",
+      "title": "the first sign of something peculiar",
+      "description": "sign表示“迹象、征兆”；peculiar是核心形容词，意为“奇怪的、异常的、古怪的”，修饰不定代词something后置，和前文strange、mysterious呼应。",
+      "focusIndices": [
+        11,
+        12,
+        13,
+        14,
+        15,
+        16
+      ]
+    },
+    {
+      "id": "n003",
+      "type": "PHRASE",
+      "title": "a cat reading a map",
+      "description": "现在分词短语作后置定语，指“一只正在看地图的猫”，直接抛出第一个诡异情节，打破平淡日常。",
+      "focusIndices": [
+        18,
+        19,
+        20,
+        21,
+        22
+      ]
+    },
+    {
+      "id": "n004",
+      "type": "PHRASE",
+      "title": "For a second",
+      "description": "固定短语，意为“一瞬间、刹那间”。",
+      "focusIndices": [
+        23,
+        24,
+        25
+      ]
+    },
+    {
+      "id": "n005",
+      "type": "GRAMMAR",
+      "title": "didn’t realize what he had seen",
+      "description": "realize表示“意识到、察觉”；what引导宾语从句，时态用过去完成时had seen，强调“看到”的动作发生在“察觉”之前。",
+      "focusIndices": [
+        28,
+        29,
+        30,
+        31,
+        32,
+        33
+      ]
+    },
+    {
+      "id": "n006",
+      "type": "PHRASE",
+      "title": "jerked his head around",
+      "description": "jerk作动词，意为“猛地扭动、猛然抬起”，形容动作急促、吃惊，刻画他的错愕神态。",
+      "focusIndices": [
+        37,
+        38,
+        39,
+        40
+      ]
+    },
+    {
+      "id": "n007",
+      "type": "PHRASE",
+      "title": "tabby cat",
+      "description": "固定表达，指“虎斑猫、斑猫”，是常见的猫咪品种描述。",
+      "focusIndices": [
+        47,
+        48
+      ]
+    },
+    {
+      "id": "n008",
+      "type": "PHRASE",
+      "title": "Privet Drive",
+      "description": "前文讲过的女贞路，德思礼一家的住址，前后文呼应。",
+      "focusIndices": [
+        54,
+        55
+      ]
+    },
+    {
+      "id": "n009",
+      "type": "PHRASE",
+      "title": "in sight",
+      "description": "固定短语，意为“看得见、在视线范围内”，否定形式就是“看不见地图的踪影”。",
+      "focusIndices": [
+        61,
+        62
+      ]
+    },
+    {
+      "id": "n010",
+      "type": "PHRASE",
+      "title": "What could he have been thinking of?",
+      "description": "虚拟语气用法，表自责、疑惑，意为“我刚才是怎么回事？/我刚才在想什么呢？”，体现德思礼先生自我怀疑的心理。",
+      "focusIndices": [
+        63,
+        64,
+        65,
+        66,
+        67,
+        68,
+        69
+      ]
+    },
+    {
+      "id": "n011",
+      "type": "PHRASE",
+      "title": "a trick of the light",
+      "description": "地道固定表达，意为“光线造成的错觉、光影把戏”，是德思礼先生给自己找的借口，贴合他排斥怪事的性格。",
+      "focusIndices": [
+        74,
+        75,
+        76,
+        77,
+        78
+      ]
+    },
+    {
+      "id": "n012",
+      "type": "EXPRESSION",
+      "title": "blinked",
+      "description": "动词原形blink，意为“眨眼睛”，试图看清眼前的画面。",
+      "focusIndices": [
+        81
+      ]
+    },
+    {
+      "id": "n013",
+      "type": "PHRASE",
+      "title": "stared at",
+      "description": "固定短语，意为“盯着、凝视”，语气比look重；stare back就是“回瞪、盯着看回去”，短短两句营造出诡异的对峙感。",
+      "focusIndices": [
+        83,
+        84
+      ]
+    },
+    {
+      "id": "n014",
+      "type": "GRAMMAR",
+      "title": "As",
+      "description": "引导时间状语从句，意为“当什么什么的时候”。",
+      "focusIndices": [
+        90
+      ]
+    },
+    {
+      "id": "n015",
+      "type": "PHRASE",
+      "title": "drove around the corner and up the road",
+      "description": "drive around the corner指“开车转过街角”，up the road指“沿路向前开”，连贯描述行车动作。",
+      "focusIndices": [
+        93,
+        94,
+        95,
+        96,
+        97,
+        98,
+        99,
+        100
+      ]
+    },
+    {
+      "id": "n016",
+      "type": "PHRASE",
+      "title": "in his mirror",
+      "description": "意为“从后视镜里”，补充观察视角。",
+      "focusIndices": [
+        105,
+        106,
+        107
+      ]
+    },
+    {
+      "id": "n017",
+      "type": "GRAMMAR",
+      "title": "reading the sign that said...",
+      "description": "that引导定语从句，修饰sign，指“写着女贞路字样的路牌”。",
+      "focusIndices": [
+        111,
+        112,
+        113,
+        114,
+        115
+      ]
+    },
+    {
+      "id": "n018",
+      "type": "PHRASE",
+      "title": "gave himself a little shake",
+      "description": "地道口语表达，意为“晃了晃脑袋、回过神”，试图摆脱诡异画面。",
+      "focusIndices": [
+        132,
+        133,
+        134,
+        135,
+        136
+      ]
+    },
+    {
+      "id": "n019",
+      "type": "PHRASE",
+      "title": "put sth out of his mind",
+      "description": "固定短语，意为“把某事抛在脑后、不再想某事”，体现他刻意忽略异常、回归日常的心态。",
+      "focusIndices": [
+        138,
+        139,
+        140,
+        141,
+        142,
+        143,
+        144
+      ]
+    },
+    {
+      "id": "n020",
+      "type": "GRAMMAR",
+      "title": "thought of nothing except...",
+      "description": "固定结构，意为“除了……什么都没想、一门心思只想着……”。",
+      "focusIndices": [
+        151,
+        152,
+        153,
+        154
+      ]
+    },
+    {
+      "id": "n021",
+      "type": "PHRASE",
+      "title": "a large order of drills",
+      "description": "drill指“钻头、钻具”，是德思礼先生的生意相关，说明他强行把注意力拉回工作，彻底无视魔法异象。",
+      "focusIndices": [
+        155,
+        156,
+        157,
+        158,
+        159
+      ]
+    },
+    {
+      "id": "n022",
+      "type": "TRANSLATION",
+      "title": "句子1翻译",
+      "description": "就在街角，他注意到了第一桩怪事——一只猫正在看地图。",
+      "sentenceId": "s001"
+    },
+    {
+      "id": "n023",
+      "type": "TRANSLATION",
+      "title": "句子2翻译",
+      "description": "刹那间，德思礼先生没反应过来自己看到了什么——紧接着他猛地扭过头，再看了一眼。",
+      "sentenceId": "s002"
+    },
+    {
+      "id": "n024",
+      "type": "TRANSLATION",
+      "title": "句子3翻译",
+      "description": "女贞路的街角确实站着一只虎斑猫，可哪里有地图的影子。",
+      "sentenceId": "s003"
+    },
+    {
+      "id": "n025",
+      "type": "TRANSLATION",
+      "title": "句子4翻译",
+      "description": "自己刚才是眼花了吗？肯定是光线搞的鬼。",
+      "sentenceId": "s004"
+    },
+    {
+      "id": "n026",
+      "type": "TRANSLATION",
+      "title": "句子5翻译",
+      "description": "德思礼先生眨了眨眼，盯着那只猫，猫也回盯着他。",
+      "sentenceId": "s005"
+    },
+    {
+      "id": "n027",
+      "type": "TRANSLATION",
+      "title": "句子6翻译",
+      "description": "德思礼先生开车转过街角、沿路前行时，从后视镜里看着这只猫。",
+      "sentenceId": "s006"
+    },
+    {
+      "id": "n028",
+      "type": "TRANSLATION",
+      "title": "句子7翻译",
+      "description": "它这会儿居然在看写着“女贞路”的路牌——不，只是看着路牌而已，猫是不会看地图、认路牌的。",
+      "sentenceId": "s007"
+    },
+    {
+      "id": "n029",
+      "type": "TRANSLATION",
+      "title": "句子8翻译",
+      "description": "德思礼先生晃了晃脑袋，把这只猫的事抛到了九霄云外。",
+      "sentenceId": "s008"
+    },
+    {
+      "id": "n030",
+      "type": "TRANSLATION",
+      "title": "句子9翻译",
+      "description": "开车前往市区的路上，他一门心思只想着当天要拿下的一笔大额钻头订单，再无他想。",
+      "sentenceId": "s009"
+    }
+  ],
+  "audioTimeline": {
+    "audioSrc": "HPS01Chapter1_07.wav",
+    "durationSec": 519.366,
+    "segmentCount": 74,
+    "hasWordTimestamps": false,
+    "source": "srt_best_effort_conversion",
+    "sourceTimelineFile": "HPS01Chapter1_07.srt",
+    "sourceAudioFile": "HPS01Chapter1_07.wav",
+    "correction": {
+      "status": "converted_from_source",
+      "method": "best_effort_srt_to_schema_v1"
+    },
+    "segments": [
+      {
+        "id": "seg_001",
+        "sourceSegmentIndex": 0,
+        "startSec": 0.2,
+        "endSec": 4.933,
+        "subtitle": "今天我们继续精读哈利波特与魔法石第一章，先看第一句：",
+        "sourceText": "今天我们继续精读哈利波特与魔法石第一章，先看第一句：",
+        "type": "READING_CUE"
+      },
+      {
+        "id": "seg_002",
+        "sourceSegmentIndex": 1,
+        "startSec": 5.366,
+        "endSec": 13.2,
+        "subtitle": "It was on the corner of the street that he noticed the first sign of something peculiar — a cat reading a map.",
+        "sourceText": "It was on the corner of the street that he noticed the first sign of something peculiar — a cat reading a map.",
+        "type": "SENTENCE_READ",
+        "sentenceId": "s001",
+        "wordRange": [
+          0,
+          22
+        ],
+        "highlightMode": "progressive",
+        "progressUnit": "word"
+      },
+      {
+        "id": "seg_003",
+        "sourceSegmentIndex": 2,
+        "startSec": 13.666,
+        "endSec": 17.6,
+        "subtitle": "It was...that...：这是英语里的强调句型，",
+        "sourceText": "It was...that...：这是英语里的强调句型，",
+        "type": "PHRASE_EXPLAIN",
+        "noteId": "n001",
+        "focusIndices": [
+          0,
+          1,
+          8
+        ],
+        "highlightMode": "focus",
+        "sentenceId": "s001"
+      },
+      {
+        "id": "seg_004",
+        "sourceSegmentIndex": 3,
+        "startSec": 17.933,
+        "endSec": 22,
+        "subtitle": "用来突出地点状语on the corner of the street，",
+        "sourceText": "用来突出地点状语on the corner of the street，",
+        "type": "PHRASE_EXPLAIN",
+        "noteId": "n001",
+        "focusIndices": [
+          0,
+          1,
+          8
+        ],
+        "highlightMode": "focus",
+        "sentenceId": "s001"
+      },
+      {
+        "id": "seg_005",
+        "sourceSegmentIndex": 4,
+        "startSec": 22.333,
+        "endSec": 30.266,
+        "subtitle": "去掉框架后句子依然完整，意思是“就在街角，他注意到了异样”，不是普通的陈述句。",
+        "sourceText": "去掉框架后句子依然完整，意思是“就在街角，他注意到了异样”，不是普通的陈述句。",
+        "type": "PHRASE_EXPLAIN",
+        "noteId": "n001",
+        "focusIndices": [
+          0,
+          1,
+          8
+        ],
+        "highlightMode": "focus",
+        "sentenceId": "s001"
+      },
+      {
+        "id": "seg_006",
+        "sourceSegmentIndex": 5,
+        "startSec": 30.6,
+        "endSec": 35.5,
+        "subtitle": "the first sign of something peculiar：sign表示“迹象、征兆”；",
+        "sourceText": "the first sign of something peculiar：sign表示“迹象、征兆”；",
+        "type": "PHRASE_EXPLAIN",
+        "noteId": "n002",
+        "focusIndices": [
+          11,
+          12,
+          13,
+          14,
+          15,
+          16
+        ],
+        "highlightMode": "focus",
+        "sentenceId": "s001"
+      },
+      {
+        "id": "seg_007",
+        "sourceSegmentIndex": 6,
+        "startSec": 36.5,
+        "endSec": 48.7,
+        "subtitle": "peculiar是核心形容词，意为“奇怪的、异常的、古怪的”，修饰不定代词something后置，和前文strange、mysterious呼应。",
+        "sourceText": "peculiar是核心形容词，意为“奇怪的、异常的、古怪的”，修饰不定代词something后置，和前文strange、mysterious呼应。",
+        "type": "PHRASE_EXPLAIN",
+        "noteId": "n002",
+        "focusIndices": [
+          11,
+          12,
+          13,
+          14,
+          15,
+          16
+        ],
+        "highlightMode": "focus",
+        "sentenceId": "s001"
+      },
+      {
+        "id": "seg_008",
+        "sourceSegmentIndex": 7,
+        "startSec": 49.3,
+        "endSec": 60.233,
+        "subtitle": "a cat reading a map：现在分词短语作后置定语，指“一只正在看地图的猫”，直接抛出第一个诡异情节，打破平淡日常。",
+        "sourceText": "a cat reading a map：现在分词短语作后置定语，指“一只正在看地图的猫”，直接抛出第一个诡异情节，打破平淡日常。",
+        "type": "GRAMMAR_EXPLAIN",
+        "noteId": "n003",
+        "grammarBlocks": [
+          {
+            "label": "noun",
+            "color": "rgba(225, 235, 178, 0.65)",
+            "indices": [
+              18,
+              19,
+              20,
+              21,
+              22
+            ]
+          }
+        ],
+        "focusIndices": [
+          18,
+          19,
+          20,
+          21,
+          22
+        ],
+        "highlightMode": "focus",
+        "sentenceId": "s001"
+      },
+      {
+        "id": "seg_009",
+        "sourceSegmentIndex": 8,
+        "startSec": 60.966,
+        "endSec": 67.466,
+        "subtitle": "整句意思是说：就在街角，他注意到了第一桩怪事——一只猫正在看地图。",
+        "sourceText": "整句意思是说：就在街角，他注意到了第一桩怪事——一只猫正在看地图。",
+        "type": "MEANING_EXPLAIN",
+        "highlightMode": "focus",
+        "noteId": "n022",
+        "sentenceId": "s001"
+      },
+      {
+        "id": "seg_010",
+        "sourceSegmentIndex": 9,
+        "startSec": 68.066,
+        "endSec": 68.833,
+        "subtitle": "先看第二句：",
+        "sourceText": "先看第二句：",
+        "type": "READING_CUE"
+      },
+      {
+        "id": "seg_011",
+        "sourceSegmentIndex": 10,
+        "startSec": 69.633,
+        "endSec": 77.466,
+        "subtitle": "For a second, Mr. Dursley didn't realize what he had seen — then he jerked his head around to look again.",
+        "sourceText": "For a second, Mr. Dursley didn't realize what he had seen — then he jerked his head around to look again.",
+        "type": "SENTENCE_READ",
+        "sentenceId": "s002",
+        "wordRange": [
+          23,
+          43
+        ],
+        "highlightMode": "progressive",
+        "progressUnit": "word"
+      },
+      {
+        "id": "seg_012",
+        "sourceSegmentIndex": 11,
+        "startSec": 78.033,
+        "endSec": 82.133,
+        "subtitle": "For a second：固定短语，意为“一瞬间、刹那间”。",
+        "sourceText": "For a second：固定短语，意为“一瞬间、刹那间”。",
+        "type": "PHRASE_EXPLAIN",
+        "noteId": "n004",
+        "focusIndices": [
+          23,
+          24,
+          25
+        ],
+        "highlightMode": "focus",
+        "sentenceId": "s002"
+      },
+      {
+        "id": "seg_013",
+        "sourceSegmentIndex": 12,
+        "startSec": 83,
+        "endSec": 87.8,
+        "subtitle": "didn't realize what he had seen：realize表示“意识到、察觉”；",
+        "sourceText": "didn't realize what he had seen：realize表示“意识到、察觉”；",
+        "type": "PHRASE_EXPLAIN",
+        "noteId": "n005",
+        "focusIndices": [
+          28,
+          29,
+          30,
+          31,
+          32,
+          33
+        ],
+        "highlightMode": "focus",
+        "sentenceId": "s002"
+      },
+      {
+        "id": "seg_014",
+        "sourceSegmentIndex": 13,
+        "startSec": 91.5,
+        "endSec": 97.566,
+        "subtitle": "what引导宾语从句，时态用过去完成时had seen，强调“看到”的动作发生在“察觉”之前。",
+        "sourceText": "what引导宾语从句，时态用过去完成时had seen，强调“看到”的动作发生在“察觉”之前。",
+        "type": "GRAMMAR_EXPLAIN",
+        "noteId": "n005",
+        "focusIndices": [
+          28,
+          29,
+          30,
+          31,
+          32,
+          33
+        ],
+        "highlightMode": "grammar",
+        "sentenceId": "s002",
+        "grammarBlocks": [
+          {
+            "label": "grammar",
+            "color": "rgba(225, 235, 178, 0.65)",
+            "indices": [
+              28,
+              29,
+              30,
+              31,
+              32,
+              33
+            ]
+          }
+        ]
+      },
+      {
+        "id": "seg_015",
+        "sourceSegmentIndex": 14,
+        "startSec": 100.1,
+        "endSec": 109.1,
+        "subtitle": "jerked his head around：jerk作动词，意为“猛地扭动、猛然抬起”，形容动作急促、吃惊，刻画他的错愕神态。",
+        "sourceText": "jerked his head around：jerk作动词，意为“猛地扭动、猛然抬起”，形容动作急促、吃惊，刻画他的错愕神态。",
+        "type": "PHRASE_EXPLAIN",
+        "noteId": "n006",
+        "focusIndices": [
+          37,
+          38,
+          39,
+          40
+        ],
+        "highlightMode": "focus",
+        "sentenceId": "s002"
+      },
+      {
+        "id": "seg_016",
+        "sourceSegmentIndex": 15,
+        "startSec": 111.9,
+        "endSec": 121.1,
+        "subtitle": "举个例子：He jerked his head around when he heard a loud noise.（他听到巨响后猛地扭过头）",
+        "sourceText": "举个例子：He jerked his head around when he heard a loud noise.（他听到巨响后猛地扭过头）",
+        "type": "PHRASE_EXPLAIN",
+        "noteId": "n006",
+        "focusIndices": [
+          37,
+          38,
+          39,
+          40
+        ],
+        "highlightMode": "focus",
+        "sentenceId": "s002"
+      },
+      {
+        "id": "seg_017",
+        "sourceSegmentIndex": 16,
+        "startSec": 121.333,
+        "endSec": 126.6,
+        "subtitle": "整句意思是说：刹那间，德思礼先生没反应过来自己看到了什么——紧接着他猛地扭过头，再看了一眼。",
+        "sourceText": "整句意思是说：刹那间，德思礼先生没反应过来自己看到了什么——紧接着他猛地扭过头，再看了一眼。",
+        "type": "MEANING_EXPLAIN",
+        "sentenceId": "s002",
+        "highlightMode": "focus",
+        "noteId": "n023"
+      },
+      {
+        "id": "seg_018",
+        "sourceSegmentIndex": 17,
+        "startSec": 127.166,
+        "endSec": 128.633,
+        "subtitle": "先看第三句：",
+        "sourceText": "先看第三句：",
+        "type": "READING_CUE"
+      },
+      {
+        "id": "seg_019",
+        "sourceSegmentIndex": 18,
+        "startSec": 128.9,
+        "endSec": 135.6,
+        "subtitle": "There was a tabby cat standing on the corner of Privet Drive, but there wasn't a map in sight.",
+        "sourceText": "There was a tabby cat standing on the corner of Privet Drive, but there wasn't a map in sight.",
+        "type": "SENTENCE_READ",
+        "highlightMode": "progressive",
+        "progressUnit": "word",
+        "wordRange": [
+          44,
+          62
+        ],
+        "sentenceId": "s003"
+      },
+      {
+        "id": "seg_020",
+        "sourceSegmentIndex": 19,
+        "startSec": 136.033,
+        "endSec": 142.566,
+        "subtitle": "tabby cat：固定表达，指“虎斑猫、斑猫”，是常见的猫咪品种描述。",
+        "sourceText": "tabby cat：固定表达，指“虎斑猫、斑猫”，是常见的猫咪品种描述。",
+        "type": "PHRASE_EXPLAIN",
+        "noteId": "n007",
+        "focusIndices": [
+          47,
+          48
+        ],
+        "highlightMode": "focus",
+        "sentenceId": "s003"
+      },
+      {
+        "id": "seg_021",
+        "sourceSegmentIndex": 20,
+        "startSec": 143,
+        "endSec": 149.2,
+        "subtitle": "Privet Drive：前文讲过的女贞路，德思礼一家的住址，前后文呼应。",
+        "sourceText": "Privet Drive：前文讲过的女贞路，德思礼一家的住址，前后文呼应。",
+        "type": "PHRASE_EXPLAIN",
+        "noteId": "n008",
+        "focusIndices": [
+          54,
+          55
+        ],
+        "highlightMode": "focus",
+        "sentenceId": "s003"
+      },
+      {
+        "id": "seg_022",
+        "sourceSegmentIndex": 21,
+        "startSec": 149.8,
+        "endSec": 158.266,
+        "subtitle": "in sight：固定短语，意为“看得见、在视线范围内”，否定形式就是“看不见地图的踪影”。",
+        "sourceText": "in sight：固定短语，意为“看得见、在视线范围内”，否定形式就是“看不见地图的踪影”。",
+        "type": "PHRASE_EXPLAIN",
+        "noteId": "n009",
+        "focusIndices": [
+          61,
+          62
+        ],
+        "highlightMode": "focus",
+        "sentenceId": "s003"
+      },
+      {
+        "id": "seg_023",
+        "sourceSegmentIndex": 22,
+        "startSec": 159.6,
+        "endSec": 166.233,
+        "subtitle": "举个例子：There is no tree in sight in the desert.（沙漠里看不到一棵树）",
+        "sourceText": "举个例子：There is no tree in sight in the desert.（沙漠里看不到一棵树）",
+        "type": "PHRASE_EXPLAIN",
+        "noteId": "n009",
+        "focusIndices": [
+          61,
+          62
+        ],
+        "highlightMode": "focus",
+        "sentenceId": "s003"
+      },
+      {
+        "id": "seg_024",
+        "sourceSegmentIndex": 23,
+        "startSec": 166.233,
+        "endSec": 172.333,
+        "subtitle": "整句意思是说：女贞路的街角确实站着一只虎斑猫，可哪里有地图的影子。",
+        "sourceText": "整句意思是说：女贞路的街角确实站着一只虎斑猫，可哪里有地图的影子。",
+        "type": "MEANING_EXPLAIN",
+        "highlightMode": "focus",
+        "noteId": "n024",
+        "sentenceId": "s003"
+      },
+      {
+        "id": "seg_025",
+        "sourceSegmentIndex": 24,
+        "startSec": 172.9,
+        "endSec": 174.166,
+        "subtitle": "先看第四句：",
+        "sourceText": "先看第四句：",
+        "type": "READING_CUE"
+      },
+      {
+        "id": "seg_026",
+        "sourceSegmentIndex": 25,
+        "startSec": 174.466,
+        "endSec": 179.366,
+        "subtitle": "What could he have been thinking of? It must have been a trick of the light.",
+        "sourceText": "What could he have been thinking of? It must have been a trick of the light.",
+        "type": "SENTENCE_READ",
+        "highlightMode": "progressive",
+        "progressUnit": "word",
+        "wordRange": [
+          63,
+          78
+        ],
+        "sentenceId": "s004"
+      },
+      {
+        "id": "seg_027",
+        "sourceSegmentIndex": 26,
+        "startSec": 179.833,
+        "endSec": 187.766,
+        "subtitle": "What could he have been thinking of?：虚拟语气用法，表自责、疑惑，意为“我刚才是怎么回事？",
+        "sourceText": "What could he have been thinking of?：虚拟语气用法，表自责、疑惑，意为“我刚才是怎么回事？",
+        "type": "PHRASE_EXPLAIN",
+        "noteId": "n010",
+        "focusIndices": [
+          63,
+          64,
+          65,
+          66,
+          67,
+          68,
+          69
+        ],
+        "highlightMode": "focus",
+        "sentenceId": "s004"
+      },
+      {
+        "id": "seg_028",
+        "sourceSegmentIndex": 27,
+        "startSec": 188.033,
+        "endSec": 192.633,
+        "subtitle": "我刚才在想什么呢？”体现德思礼先生自我怀疑的心理。",
+        "sourceText": "我刚才在想什么呢？”体现德思礼先生自我怀疑的心理。",
+        "type": "PHRASE_EXPLAIN",
+        "noteId": "n010",
+        "focusIndices": [
+          63,
+          64,
+          65,
+          66,
+          67,
+          68,
+          69
+        ],
+        "highlightMode": "focus",
+        "sentenceId": "s004"
+      },
+      {
+        "id": "seg_029",
+        "sourceSegmentIndex": 28,
+        "startSec": 193.033,
+        "endSec": 204.733,
+        "subtitle": "a trick of the light：地道固定表达，意为“光线造成的错觉、光影把戏”，是德思礼先生给自己找的借口，贴合他排斥怪事的性格。",
+        "sourceText": "a trick of the light：地道固定表达，意为“光线造成的错觉、光影把戏”，是德思礼先生给自己找的借口，贴合他排斥怪事的性格。",
+        "type": "PHRASE_EXPLAIN",
+        "noteId": "n011",
+        "focusIndices": [
+          74,
+          75,
+          76,
+          77,
+          78
+        ],
+        "highlightMode": "focus",
+        "sentenceId": "s004"
+      },
+      {
+        "id": "seg_030",
+        "sourceSegmentIndex": 29,
+        "startSec": 205.2,
+        "endSec": 208.466,
+        "subtitle": "整句意思是说：自己刚才是眼花了吗？",
+        "sourceText": "整句意思是说：自己刚才是眼花了吗？",
+        "type": "MEANING_EXPLAIN",
+        "highlightMode": "focus",
+        "noteId": "n025",
+        "sentenceId": "s004"
+      },
+      {
+        "id": "seg_031",
+        "sourceSegmentIndex": 30,
+        "startSec": 208.733,
+        "endSec": 210.4,
+        "subtitle": "肯定是光线搞的鬼。",
+        "sourceText": "肯定是光线搞的鬼。",
+        "type": "MEANING_EXPLAIN",
+        "highlightMode": "focus",
+        "noteId": "n025",
+        "sentenceId": "s004"
+      },
+      {
+        "id": "seg_032",
+        "sourceSegmentIndex": 31,
+        "startSec": 210.966,
+        "endSec": 212.066,
+        "subtitle": "先看第五句：",
+        "sourceText": "先看第五句：",
+        "type": "READING_CUE"
+      },
+      {
+        "id": "seg_033",
+        "sourceSegmentIndex": 32,
+        "startSec": 212.3,
+        "endSec": 217.4,
+        "subtitle": "Mr. Dursley blinked and stared at the cat. It stared back.",
+        "sourceText": "Mr. Dursley blinked and stared at the cat. It stared back.",
+        "type": "SENTENCE_READ",
+        "highlightMode": "progressive",
+        "progressUnit": "word",
+        "wordRange": [
+          79,
+          89
+        ],
+        "sentenceId": "s005"
+      },
+      {
+        "id": "seg_034",
+        "sourceSegmentIndex": 33,
+        "startSec": 217.966,
+        "endSec": 224.533,
+        "subtitle": "blinked：动词原形blink，意为“眨眼睛”，试图看清眼前的画面。",
+        "sourceText": "blinked：动词原形blink，意为“眨眼睛”，试图看清眼前的画面。",
+        "type": "PHRASE_EXPLAIN",
+        "noteId": "n012",
+        "focusIndices": [
+          81
+        ],
+        "highlightMode": "focus",
+        "sentenceId": "s005"
+      },
+      {
+        "id": "seg_035",
+        "sourceSegmentIndex": 34,
+        "startSec": 224.666,
+        "endSec": 229.866,
+        "subtitle": "stared at：固定短语，意为“盯着、凝视”，语气比look重；",
+        "sourceText": "stared at：固定短语，意为“盯着、凝视”，语气比look重；",
+        "type": "PHRASE_EXPLAIN",
+        "noteId": "n013",
+        "focusIndices": [
+          83,
+          84
+        ],
+        "highlightMode": "focus",
+        "sentenceId": "s005"
+      },
+      {
+        "id": "seg_036",
+        "sourceSegmentIndex": 35,
+        "startSec": 231,
+        "endSec": 238.166,
+        "subtitle": "stare back就是“回瞪、盯着看回去”，短短两句营造出诡异的对峙感。",
+        "sourceText": "stare back就是“回瞪、盯着看回去”，短短两句营造出诡异的对峙感。",
+        "type": "PHRASE_EXPLAIN",
+        "noteId": "n013",
+        "focusIndices": [
+          83,
+          84
+        ],
+        "highlightMode": "focus",
+        "sentenceId": "s005"
+      },
+      {
+        "id": "seg_037",
+        "sourceSegmentIndex": 36,
+        "startSec": 238.533,
+        "endSec": 246.6,
+        "subtitle": "举个例子：She stared at the stranger, and he stared back.（她盯着陌生人，对方也回瞪着她）",
+        "sourceText": "举个例子：She stared at the stranger, and he stared back.（她盯着陌生人，对方也回瞪着她）",
+        "type": "PHRASE_EXPLAIN",
+        "noteId": "n013",
+        "focusIndices": [
+          83,
+          84
+        ],
+        "highlightMode": "focus",
+        "sentenceId": "s005"
+      },
+      {
+        "id": "seg_038",
+        "sourceSegmentIndex": 37,
+        "startSec": 246.6,
+        "endSec": 253.666,
+        "subtitle": "整句意思是说：德思礼先生眨了眨眼，盯着那只猫，猫也回盯着他。",
+        "sourceText": "整句意思是说：德思礼先生眨了眨眼，盯着那只猫，猫也回盯着他。",
+        "type": "MEANING_EXPLAIN",
+        "highlightMode": "focus",
+        "noteId": "n026",
+        "sentenceId": "s005"
+      },
+      {
+        "id": "seg_039",
+        "sourceSegmentIndex": 38,
+        "startSec": 253.833,
+        "endSec": 254.966,
+        "subtitle": "先看第六句：",
+        "sourceText": "先看第六句：",
+        "type": "READING_CUE"
+      },
+      {
+        "id": "seg_040",
+        "sourceSegmentIndex": 39,
+        "startSec": 255.266,
+        "endSec": 261.9,
+        "subtitle": "As Mr. Dursley drove around the corner and up the road, he watched the cat in his mirror.",
+        "sourceText": "As Mr. Dursley drove around the corner and up the road, he watched the cat in his mirror.",
+        "type": "SENTENCE_READ",
+        "highlightMode": "progressive",
+        "progressUnit": "word",
+        "wordRange": [
+          90,
+          107
+        ],
+        "sentenceId": "s006"
+      },
+      {
+        "id": "seg_041",
+        "sourceSegmentIndex": 40,
+        "startSec": 262.233,
+        "endSec": 267.533,
+        "subtitle": "As：引导时间状语从句，意为“当什么什么的时候”。",
+        "sourceText": "As：引导时间状语从句，意为“当什么什么的时候”。",
+        "type": "GRAMMAR_EXPLAIN",
+        "noteId": "n014",
+        "focusIndices": [
+          90
+        ],
+        "highlightMode": "grammar",
+        "sentenceId": "s006",
+        "grammarBlocks": [
+          {
+            "label": "grammar",
+            "color": "rgba(225, 235, 178, 0.65)",
+            "indices": [
+              90
+            ]
+          }
+        ]
+      },
+      {
+        "id": "seg_042",
+        "sourceSegmentIndex": 41,
+        "startSec": 267.8,
+        "endSec": 279.266,
+        "subtitle": "drove around the corner and up the road：drive around the corner指“开车转过街角”，up the road指“沿路向前开”，连贯描述行车动作。",
+        "sourceText": "drove around the corner and up the road：drive around the corner指“开车转过街角”，up the road指“沿路向前开”，连贯描述行车动作。",
+        "type": "PHRASE_EXPLAIN",
+        "noteId": "n015",
+        "focusIndices": [
+          93,
+          94,
+          95,
+          96,
+          97,
+          98,
+          99,
+          100
+        ],
+        "highlightMode": "focus",
+        "sentenceId": "s006"
+      },
+      {
+        "id": "seg_043",
+        "sourceSegmentIndex": 42,
+        "startSec": 279.266,
+        "endSec": 284.133,
+        "subtitle": "in his mirror：意为“从后视镜里”，补充观察视角。",
+        "sourceText": "in his mirror：意为“从后视镜里”，补充观察视角。",
+        "type": "PHRASE_EXPLAIN",
+        "noteId": "n016",
+        "focusIndices": [
+          105,
+          106,
+          107
+        ],
+        "highlightMode": "focus",
+        "sentenceId": "s006"
+      },
+      {
+        "id": "seg_044",
+        "sourceSegmentIndex": 43,
+        "startSec": 284.5,
+        "endSec": 292.133,
+        "subtitle": "整句意思是说：德思礼先生开车转过街角、沿路前行时，从后视镜里看着这只猫。",
+        "sourceText": "整句意思是说：德思礼先生开车转过街角、沿路前行时，从后视镜里看着这只猫。",
+        "type": "MEANING_EXPLAIN",
+        "highlightMode": "focus",
+        "noteId": "n027",
+        "sentenceId": "s006"
+      },
+      {
+        "id": "seg_045",
+        "sourceSegmentIndex": 44,
+        "startSec": 292.133,
+        "endSec": 293.666,
+        "subtitle": "先看第七句：",
+        "sourceText": "先看第七句：",
+        "type": "READING_CUE"
+      },
+      {
+        "id": "seg_046",
+        "sourceSegmentIndex": 45,
+        "startSec": 294,
+        "endSec": 303.833,
+        "subtitle": "It was now reading the sign that said Privet Drive — no, looking at the sign; cats couldn't read maps or signs.",
+        "sourceText": "It was now reading the sign that said Privet Drive — no, looking at the sign; cats couldn't read maps or signs.",
+        "type": "SENTENCE_READ",
+        "sentenceId": "s007",
+        "wordRange": [
+          108,
+          129
+        ],
+        "highlightMode": "progressive",
+        "progressUnit": "word"
+      },
+      {
+        "id": "seg_047",
+        "sourceSegmentIndex": 46,
+        "startSec": 304.233,
+        "endSec": 313.6,
+        "subtitle": "reading the sign that said...：that引导定语从句，修饰sign，指“写着女贞路字样的路牌”。",
+        "sourceText": "reading the sign that said...：that引导定语从句，修饰sign，指“写着女贞路字样的路牌”。",
+        "type": "GRAMMAR_EXPLAIN",
+        "noteId": "n017",
+        "focusIndices": [
+          111,
+          112,
+          113,
+          114,
+          115
+        ],
+        "highlightMode": "grammar",
+        "sentenceId": "s007",
+        "grammarBlocks": [
+          {
+            "label": "grammar",
+            "color": "rgba(225, 235, 178, 0.65)",
+            "indices": [
+              111,
+              112,
+              113,
+              114,
+              115
+            ]
+          }
+        ]
+      },
+      {
+        "id": "seg_048",
+        "sourceSegmentIndex": 47,
+        "startSec": 313.6,
+        "endSec": 325.166,
+        "subtitle": "破折号后是德思礼先生的自我纠正：把reading改成looking at，强行说服自己“猫不会认字”，凸显他不愿接受怪事的心理。",
+        "sourceText": "破折号后是德思礼先生的自我纠正：把reading改成looking at，强行说服自己“猫不会认字”，凸显他不愿接受怪事的心理。",
+        "type": "GRAMMAR_EXPLAIN",
+        "noteId": "n017",
+        "focusIndices": [
+          111,
+          112,
+          113,
+          114,
+          115
+        ],
+        "highlightMode": "grammar",
+        "sentenceId": "s007",
+        "grammarBlocks": [
+          {
+            "label": "grammar",
+            "color": "rgba(225, 235, 178, 0.65)",
+            "indices": [
+              111,
+              112,
+              113,
+              114,
+              115
+            ]
+          }
+        ]
+      },
+      {
+        "id": "seg_049",
+        "sourceSegmentIndex": 48,
+        "startSec": 325.166,
+        "endSec": 336.066,
+        "subtitle": "整句意思是说：它这会儿居然在看写着“女贞路”的路牌——不，只是看着路牌而已，猫是不会看地图、认路牌的。",
+        "sourceText": "整句意思是说：它这会儿居然在看写着“女贞路”的路牌——不，只是看着路牌而已，猫是不会看地图、认路牌的。",
+        "type": "MEANING_EXPLAIN",
+        "highlightMode": "focus",
+        "noteId": "n028",
+        "sentenceId": "s007"
+      },
+      {
+        "id": "seg_050",
+        "sourceSegmentIndex": 49,
+        "startSec": 336.166,
+        "endSec": 337.333,
+        "subtitle": "先看第八句：",
+        "sourceText": "先看第八句：",
+        "type": "READING_CUE"
+      },
+      {
+        "id": "seg_051",
+        "sourceSegmentIndex": 50,
+        "startSec": 337.733,
+        "endSec": 343.4,
+        "subtitle": "Mr. Dursley gave himself a little shake and put the cat out of his mind.",
+        "sourceText": "Mr. Dursley gave himself a little shake and put the cat out of his mind.",
+        "type": "SENTENCE_READ",
+        "highlightMode": "progressive",
+        "progressUnit": "word",
+        "wordRange": [
+          130,
+          144
+        ],
+        "sentenceId": "s008"
+      },
+      {
+        "id": "seg_052",
+        "sourceSegmentIndex": 51,
+        "startSec": 344,
+        "endSec": 352.566,
+        "subtitle": "gave himself a little shake：地道口语表达，意为“晃了晃脑袋、回过神”，试图摆脱诡异画面。",
+        "sourceText": "gave himself a little shake：地道口语表达，意为“晃了晃脑袋、回过神”，试图摆脱诡异画面。",
+        "type": "PHRASE_EXPLAIN",
+        "noteId": "n018",
+        "focusIndices": [
+          132,
+          133,
+          134,
+          135,
+          136
+        ],
+        "highlightMode": "focus",
+        "sentenceId": "s008"
+      },
+      {
+        "id": "seg_053",
+        "sourceSegmentIndex": 52,
+        "startSec": 353.033,
+        "endSec": 364.566,
+        "subtitle": "put sth out of his mind：固定短语，意为“把某事抛在脑后、不再想某事”，体现他刻意忽略异常、回归日常的心态。",
+        "sourceText": "put sth out of his mind：固定短语，意为“把某事抛在脑后、不再想某事”，体现他刻意忽略异常、回归日常的心态。",
+        "type": "PHRASE_EXPLAIN",
+        "noteId": "n019",
+        "focusIndices": [
+          138,
+          139,
+          140,
+          141,
+          142,
+          143,
+          144
+        ],
+        "highlightMode": "focus",
+        "sentenceId": "s008"
+      },
+      {
+        "id": "seg_054",
+        "sourceSegmentIndex": 53,
+        "startSec": 364.733,
+        "endSec": 372.866,
+        "subtitle": "举个例子：I put the bad news out of my mind and went to work.（我把坏消息抛在脑后，继续上班）",
+        "sourceText": "举个例子：I put the bad news out of my mind and went to work.（我把坏消息抛在脑后，继续上班）",
+        "type": "PHRASE_EXPLAIN",
+        "noteId": "n019",
+        "focusIndices": [
+          138,
+          139,
+          140,
+          141,
+          142,
+          143,
+          144
+        ],
+        "highlightMode": "focus",
+        "sentenceId": "s008"
+      },
+      {
+        "id": "seg_055",
+        "sourceSegmentIndex": 54,
+        "startSec": 373.266,
+        "endSec": 377.6,
+        "subtitle": "整句意思是说：德思礼先生晃了晃脑袋，把这只猫的事抛到了九霄云外。",
+        "sourceText": "整句意思是说：德思礼先生晃了晃脑袋，把这只猫的事抛到了九霄云外。",
+        "type": "MEANING_EXPLAIN",
+        "highlightMode": "focus",
+        "noteId": "n029",
+        "sentenceId": "s008"
+      },
+      {
+        "id": "seg_056",
+        "sourceSegmentIndex": 55,
+        "startSec": 379.966,
+        "endSec": 381.3,
+        "subtitle": "先看第九句：",
+        "sourceText": "先看第九句：",
+        "type": "READING_CUE"
+      },
+      {
+        "id": "seg_057",
+        "sourceSegmentIndex": 56,
+        "startSec": 381.6,
+        "endSec": 389.7,
+        "subtitle": "As he drove toward town he thought of nothing except a large order of drills he was hoping to get that day.",
+        "sourceText": "As he drove toward town he thought of nothing except a large order of drills he was hoping to get that day.",
+        "type": "SENTENCE_READ",
+        "highlightMode": "progressive",
+        "progressUnit": "word",
+        "wordRange": [
+          145,
+          166
+        ],
+        "sentenceId": "s009"
+      },
+      {
+        "id": "seg_058",
+        "sourceSegmentIndex": 57,
+        "startSec": 390.1,
+        "endSec": 394.8,
+        "subtitle": "thought of nothing except...：固定结构，意为“除了……",
+        "sourceText": "thought of nothing except...：固定结构，意为“除了……",
+        "type": "PHRASE_EXPLAIN",
+        "noteId": "n020",
+        "focusIndices": [
+          151,
+          152,
+          153,
+          154
+        ],
+        "highlightMode": "focus",
+        "sentenceId": "s009"
+      },
+      {
+        "id": "seg_059",
+        "sourceSegmentIndex": 58,
+        "startSec": 394.8,
+        "endSec": 398.033,
+        "subtitle": "什么都没想、一门心思只想着……”。",
+        "sourceText": "什么都没想、一门心思只想着……”。",
+        "type": "PHRASE_EXPLAIN",
+        "noteId": "n020",
+        "focusIndices": [
+          151,
+          152,
+          153,
+          154
+        ],
+        "highlightMode": "focus",
+        "sentenceId": "s009"
+      },
+      {
+        "id": "seg_060",
+        "sourceSegmentIndex": 59,
+        "startSec": 398.433,
+        "endSec": 410.8,
+        "subtitle": "a large order of drills：drill指“钻头、钻具”，是德思礼先生的生意相关，说明他强行把注意力拉回工作，彻底无视魔法异象。",
+        "sourceText": "a large order of drills：drill指“钻头、钻具”，是德思礼先生的生意相关，说明他强行把注意力拉回工作，彻底无视魔法异象。",
+        "type": "PHRASE_EXPLAIN",
+        "noteId": "n021",
+        "focusIndices": [
+          155,
+          156,
+          157,
+          158,
+          159
+        ],
+        "highlightMode": "focus",
+        "sentenceId": "s009"
+      },
+      {
+        "id": "seg_061",
+        "sourceSegmentIndex": 60,
+        "startSec": 411,
+        "endSec": 420.5,
+        "subtitle": "整句意思是说：开车前往市区的路上，他一门心思只想着当天要拿下的一笔大额钻头订单，再无他想。",
+        "sourceText": "整句意思是说：开车前往市区的路上，他一门心思只想着当天要拿下的一笔大额钻头订单，再无他想。",
+        "type": "MEANING_EXPLAIN",
+        "highlightMode": "focus",
+        "noteId": "n030",
+        "sentenceId": "s009"
+      },
+      {
+        "id": "seg_062",
+        "sourceSegmentIndex": 61,
+        "startSec": 420.9,
+        "endSec": 438.733,
+        "subtitle": "这段话是剧情的关键转折点，德思礼先生首次遭遇魔法世界的异象——会看路牌的猫，作者通过他的错愕、自我怀疑到刻意忽略的心理变化，进一步强化他追求“正常”、排斥神秘事物的性格；",
+        "sourceText": "这段话是剧情的关键转折点，德思礼先生首次遭遇魔法世界的异象——会看路牌的猫，作者通过他的错愕、自我怀疑到刻意忽略的心理变化，进一步强化他追求“正常”、排斥神秘事物的性格；",
+        "type": "SUMMARY"
+      },
+      {
+        "id": "seg_063",
+        "sourceSegmentIndex": 62,
+        "startSec": 438.933,
+        "endSec": 450.1,
+        "subtitle": "同时用诡异的猫咪铺垫魔法世界的临近，让平淡的麻瓜日常开始出现裂痕，为后续更多怪事发生埋下伏笔。",
+        "sourceText": "同时用诡异的猫咪铺垫魔法世界的临近，让平淡的麻瓜日常开始出现裂痕，为后续更多怪事发生埋下伏笔。",
+        "type": "SUMMARY"
+      },
+      {
+        "id": "seg_064",
+        "sourceSegmentIndex": 63,
+        "startSec": 450.366,
+        "endSec": 452.633,
+        "subtitle": "最后来整体读下这段原文：",
+        "sourceText": "最后来整体读下这段原文：",
+        "type": "READING_CUE"
+      },
+      {
+        "id": "seg_065",
+        "sourceSegmentIndex": 64,
+        "startSec": 453.066,
+        "endSec": 460.9,
+        "subtitle": "It was on the corner of the street that he noticed the first sign of something peculiar — a cat reading a map.",
+        "sourceText": "It was on the corner of the street that he noticed the first sign of something peculiar — a cat reading a map.",
+        "type": "PARAGRAPH_READ",
+        "highlightMode": "progressive",
+        "progressUnit": "word",
+        "wordRange": [
+          0,
+          22
+        ],
+        "sentenceId": "s001"
+      },
+      {
+        "id": "seg_066",
+        "sourceSegmentIndex": 65,
+        "startSec": 461.333,
+        "endSec": 469.1,
+        "subtitle": "For a second, Mr. Dursley didn't realize what he had seen — then he jerked his head around to look again.",
+        "sourceText": "For a second, Mr. Dursley didn't realize what he had seen — then he jerked his head around to look again.",
+        "type": "PARAGRAPH_READ",
+        "highlightMode": "progressive",
+        "progressUnit": "word",
+        "wordRange": [
+          23,
+          43
+        ],
+        "sentenceId": "s002"
+      },
+      {
+        "id": "seg_067",
+        "sourceSegmentIndex": 66,
+        "startSec": 469.566,
+        "endSec": 476.2,
+        "subtitle": "There was a tabby cat standing on the corner of Privet Drive, but there wasn't a map in sight.",
+        "sourceText": "There was a tabby cat standing on the corner of Privet Drive, but there wasn't a map in sight.",
+        "type": "PARAGRAPH_READ",
+        "highlightMode": "progressive",
+        "progressUnit": "word",
+        "wordRange": [
+          44,
+          62
+        ],
+        "sentenceId": "s003"
+      },
+      {
+        "id": "seg_068",
+        "sourceSegmentIndex": 67,
+        "startSec": 476.633,
+        "endSec": 478.8,
+        "subtitle": "What could he have been thinking of?",
+        "sourceText": "What could he have been thinking of?",
+        "type": "PARAGRAPH_READ",
+        "highlightMode": "progressive",
+        "progressUnit": "word",
+        "wordRange": [
+          63,
+          69
+        ],
+        "sentenceId": "s004"
+      },
+      {
+        "id": "seg_069",
+        "sourceSegmentIndex": 68,
+        "startSec": 479.2,
+        "endSec": 485.266,
+        "subtitle": "It must have been a trick of the light. Mr. Dursley blinked and stared at the cat.",
+        "sourceText": "It must have been a trick of the light. Mr. Dursley blinked and stared at the cat.",
+        "type": "PARAGRAPH_READ",
+        "highlightMode": "progressive",
+        "progressUnit": "word",
+        "wordRange": [
+          70,
+          86
+        ]
+      },
+      {
+        "id": "seg_070",
+        "sourceSegmentIndex": 69,
+        "startSec": 485.666,
+        "endSec": 486.833,
+        "subtitle": "It stared back.",
+        "sourceText": "It stared back.",
+        "type": "PARAGRAPH_READ",
+        "highlightMode": "progressive",
+        "progressUnit": "word",
+        "wordRange": [
+          87,
+          89
+        ],
+        "sentenceId": "s005"
+      },
+      {
+        "id": "seg_071",
+        "sourceSegmentIndex": 70,
+        "startSec": 487.3,
+        "endSec": 493.733,
+        "subtitle": "As Mr. Dursley drove around the corner and up the road, he watched the cat in his mirror.",
+        "sourceText": "As Mr. Dursley drove around the corner and up the road, he watched the cat in his mirror.",
+        "type": "PARAGRAPH_READ",
+        "highlightMode": "progressive",
+        "progressUnit": "word",
+        "wordRange": [
+          90,
+          107
+        ],
+        "sentenceId": "s006"
+      },
+      {
+        "id": "seg_072",
+        "sourceSegmentIndex": 71,
+        "startSec": 494.2,
+        "endSec": 501,
+        "subtitle": "It was now reading the sign that said Privet Drive — no, looking at the sign;",
+        "sourceText": "It was now reading the sign that said Privet Drive — no, looking at the sign;",
+        "type": "PARAGRAPH_READ",
+        "highlightMode": "progressive",
+        "progressUnit": "word",
+        "wordRange": [
+          108,
+          123
+        ]
+      },
+      {
+        "id": "seg_073",
+        "sourceSegmentIndex": 72,
+        "startSec": 501.366,
+        "endSec": 510.566,
+        "subtitle": "cats couldn't read maps or signs. Mr. Dursley gave himself a little shake and put the cat out of his mind.",
+        "sourceText": "cats couldn't read maps or signs. Mr. Dursley gave himself a little shake and put the cat out of his mind.",
+        "type": "SENTENCE_READ",
+        "highlightMode": "progressive",
+        "progressUnit": "word",
+        "wordRange": [
+          124,
+          144
+        ],
+        "sentenceId": "s008"
+      },
+      {
+        "id": "seg_074",
+        "sourceSegmentIndex": 73,
+        "startSec": 511,
+        "endSec": 519.366,
+        "subtitle": "As he drove toward town he thought of nothing except a large order of drills he was hoping to get that day.",
+        "sourceText": "As he drove toward town he thought of nothing except a large order of drills he was hoping to get that day.",
+        "type": "SENTENCE_READ",
+        "highlightMode": "progressive",
+        "progressUnit": "word",
+        "wordRange": [
+          145,
+          166
+        ],
+        "sentenceId": "s009"
+      }
+    ]
+  }
+}

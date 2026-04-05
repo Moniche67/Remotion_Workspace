@@ -1,0 +1,3097 @@
+{
+  "version": "1.1",
+  "id": "hps01_ch01_02",
+  "meta": {
+    "series": "Harry Potter Close Reading",
+    "sourceName": "HPS01Chapter1_02",
+    "chapter": 1,
+    "chapterTitle": "The Boy Who Lived",
+    "episode": 2,
+    "sourceTimelineFile": "HPS01Chapter1_02.tts.timeline.json",
+    "sourceAudioFile": "HPS01Chapter1_02.mp3",
+    "generatedFrom": "schema-v1.1 realigned to refreshed HPS01Chapter1_02 timeline/audio"
+  },
+  "text": "Mr. Dursley was the director of a firm called Grunnings, which made drills. He was a big, beefy man with hardly any neck, although he did have a very large mustache. Mrs. Dursley was thin and blonde and had nearly twice the usual amount of neck, which came in very useful as she spent so much of her time craning over garden fences, spying on the neighbors. The Dursleys had a small son called Dudley and in their opinion there was no finer boy anywhere.",
+  "sentences": [
+    {
+      "id": "s001",
+      "range": [
+        0,
+        12
+      ],
+      "text": "Mr. Dursley was the director of a firm called Grunnings, which made drills."
+    },
+    {
+      "id": "s002",
+      "range": [
+        13,
+        30
+      ],
+      "text": "He was a big, beefy man with hardly any neck, although he did have a very large mustache."
+    },
+    {
+      "id": "s003",
+      "range": [
+        31,
+        66
+      ],
+      "text": "Mrs. Dursley was thin and blonde and had nearly twice the usual amount of neck, which came in very useful as she spent so much of her time craning over garden fences, spying on the neighbors."
+    },
+    {
+      "id": "s004",
+      "range": [
+        67,
+        84
+      ],
+      "text": "The Dursleys had a small son called Dudley and in their opinion there was no finer boy anywhere."
+    }
+  ],
+  "words": [
+    {
+      "text": "Mr."
+    },
+    {
+      "text": "Dursley"
+    },
+    {
+      "text": "was"
+    },
+    {
+      "text": "the"
+    },
+    {
+      "text": "director"
+    },
+    {
+      "text": "of"
+    },
+    {
+      "text": "a"
+    },
+    {
+      "text": "firm"
+    },
+    {
+      "text": "called"
+    },
+    {
+      "text": "Grunnings,"
+    },
+    {
+      "text": "which"
+    },
+    {
+      "text": "made"
+    },
+    {
+      "text": "drills."
+    },
+    {
+      "text": "He"
+    },
+    {
+      "text": "was"
+    },
+    {
+      "text": "a"
+    },
+    {
+      "text": "big,"
+    },
+    {
+      "text": "beefy"
+    },
+    {
+      "text": "man"
+    },
+    {
+      "text": "with"
+    },
+    {
+      "text": "hardly"
+    },
+    {
+      "text": "any"
+    },
+    {
+      "text": "neck,"
+    },
+    {
+      "text": "although"
+    },
+    {
+      "text": "he"
+    },
+    {
+      "text": "did"
+    },
+    {
+      "text": "have"
+    },
+    {
+      "text": "a"
+    },
+    {
+      "text": "very"
+    },
+    {
+      "text": "large"
+    },
+    {
+      "text": "mustache."
+    },
+    {
+      "text": "Mrs."
+    },
+    {
+      "text": "Dursley"
+    },
+    {
+      "text": "was"
+    },
+    {
+      "text": "thin"
+    },
+    {
+      "text": "and"
+    },
+    {
+      "text": "blonde"
+    },
+    {
+      "text": "and"
+    },
+    {
+      "text": "had"
+    },
+    {
+      "text": "nearly"
+    },
+    {
+      "text": "twice"
+    },
+    {
+      "text": "the"
+    },
+    {
+      "text": "usual"
+    },
+    {
+      "text": "amount"
+    },
+    {
+      "text": "of"
+    },
+    {
+      "text": "neck,"
+    },
+    {
+      "text": "which"
+    },
+    {
+      "text": "came"
+    },
+    {
+      "text": "in"
+    },
+    {
+      "text": "very"
+    },
+    {
+      "text": "useful"
+    },
+    {
+      "text": "as"
+    },
+    {
+      "text": "she"
+    },
+    {
+      "text": "spent"
+    },
+    {
+      "text": "so"
+    },
+    {
+      "text": "much"
+    },
+    {
+      "text": "of"
+    },
+    {
+      "text": "her"
+    },
+    {
+      "text": "time"
+    },
+    {
+      "text": "craning"
+    },
+    {
+      "text": "over"
+    },
+    {
+      "text": "garden"
+    },
+    {
+      "text": "fences,"
+    },
+    {
+      "text": "spying"
+    },
+    {
+      "text": "on"
+    },
+    {
+      "text": "the"
+    },
+    {
+      "text": "neighbors."
+    },
+    {
+      "text": "The"
+    },
+    {
+      "text": "Dursleys"
+    },
+    {
+      "text": "had"
+    },
+    {
+      "text": "a"
+    },
+    {
+      "text": "small"
+    },
+    {
+      "text": "son"
+    },
+    {
+      "text": "called"
+    },
+    {
+      "text": "Dudley"
+    },
+    {
+      "text": "and"
+    },
+    {
+      "text": "in"
+    },
+    {
+      "text": "their"
+    },
+    {
+      "text": "opinion"
+    },
+    {
+      "text": "there"
+    },
+    {
+      "text": "was"
+    },
+    {
+      "text": "no"
+    },
+    {
+      "text": "finer"
+    },
+    {
+      "text": "boy"
+    },
+    {
+      "text": "anywhere."
+    }
+  ],
+  "notes": [
+    {
+      "id": "n001",
+      "type": "PHRASE",
+      "title": "director",
+      "description": "director 为名词，意为“董事、主管、负责人”。在本句中，该词具体指格朗宁公司中的管理层职位。",
+      "focusIndices": [
+        4
+      ]
+    },
+    {
+      "id": "n002",
+      "type": "PHRASE",
+      "title": "firm",
+      "description": "firm 在这里作名词，表示“公司、商号”。短语 the director of a firm 构成固定搭配，可理解为“某家公司的负责人”。",
+      "focusIndices": [
+        7
+      ]
+    },
+    {
+      "id": "n003",
+      "type": "PHRASE",
+      "title": "called Grunnings",
+      "description": "called 为过去分词，后置修饰前面的 firm，相当于 a firm which is called Grunnings，用来补充说明公司的名称。",
+      "focusIndices": [
+        8,
+        9
+      ]
+    },
+    {
+      "id": "n004",
+      "type": "PHRASE",
+      "title": "drills",
+      "description": "drills 为名词复数。结合公司语境，这里应理解为“钻机、钻床”，用于说明格朗宁公司的主营业务是生产钻具。",
+      "focusIndices": [
+        12
+      ]
+    },
+    {
+      "id": "n005",
+      "type": "GRAMMAR",
+      "title": "Sentence 1 Structure",
+      "description": "本句主干是 Mr. Dursley was the director of a firm，说明德思礼先生的身份。called Grunnings 为后置定语，补充 firm 的名称；which made drills 为非限制性定语从句，进一步说明公司的业务范围。",
+      "blocks": [
+        {
+          "text": "Mr. Dursley was the director of a firm",
+          "label": "主干"
+        },
+        {
+          "text": "called Grunnings",
+          "label": "后置定语"
+        },
+        {
+          "text": "which made drills",
+          "label": "非限制性定语从句"
+        }
+      ]
+    },
+    {
+      "id": "n006",
+      "type": "TRANSLATION",
+      "title": "Sentence 1 Meaning",
+      "description": "这句话的意思是：德思礼先生是一家名叫格朗宁的公司的主管，而这家公司生产钻机。"
+    },
+    {
+      "id": "n007",
+      "type": "PHRASE",
+      "title": "beefy",
+      "description": "big 与 beefy 并列修饰 man。beefy 常用于形容人高大魁梧、肌肉结实，因此 big, beefy man 强调德思礼先生体格粗壮、外形敦实。",
+      "focusIndices": [
+        17
+      ]
+    },
+    {
+      "id": "n008",
+      "type": "PHRASE",
+      "title": "with hardly any neck",
+      "description": "with 在这里引出外貌特征；hardly 带有“几乎没有”的否定意味。with hardly any neck 合起来表示“几乎没有脖子”，突出了人物外形的夸张特征。",
+      "focusIndices": [
+        19,
+        20,
+        21,
+        22
+      ]
+    },
+    {
+      "id": "n009",
+      "type": "PHRASE",
+      "title": "a very large mustache",
+      "description": "mustache 指上唇部位的胡须。a very large mustache 表示“一把很大的胡子”，与前文的短脖子形成鲜明、滑稽的外貌刻画。",
+      "focusIndices": [
+        27,
+        28,
+        29,
+        30
+      ]
+    },
+    {
+      "id": "n010",
+      "type": "GRAMMAR",
+      "title": "Sentence 2 Structure",
+      "description": "本句主干是 He was a big, beefy man。with hardly any neck 作为介词短语补充描写其外貌；although he did have a very large mustache 为让步状语从句，表示“尽管如此，他倒确实长着一把大胡子”。",
+      "blocks": [
+        {
+          "text": "He was a big, beefy man",
+          "label": "主干"
+        },
+        {
+          "text": "with hardly any neck",
+          "label": "介词短语"
+        },
+        {
+          "text": "although he did have a very large mustache",
+          "label": "让步状语从句"
+        }
+      ]
+    },
+    {
+      "id": "n011",
+      "type": "TRANSLATION",
+      "title": "Sentence 2 Meaning",
+      "description": "这句话的意思是：他高大魁梧，身材粗壮，几乎没有脖子，不过倒是长着一把浓密的大胡子。"
+    },
+    {
+      "id": "n012",
+      "type": "PHRASE",
+      "title": "nearly twice the usual amount of neck",
+      "description": "the usual amount of neck 可理解为“通常的脖子长度”。nearly twice the usual amount of neck 表示“脖子几乎是常人的两倍长”，属于“倍数 + the usual amount of + 名词”的表达方式。",
+      "focusIndices": [
+        39,
+        40,
+        41,
+        42,
+        43,
+        44,
+        45
+      ]
+    },
+    {
+      "id": "n013",
+      "type": "PHRASE",
+      "title": "come in useful",
+      "description": "come in useful 是固定短语，表示“派上用场、发挥作用”。这里说明德思礼夫人那异常修长的脖子，在窥探邻居时恰好变得十分有用。",
+      "focusIndices": [
+        47,
+        48,
+        49,
+        50
+      ]
+    },
+    {
+      "id": "n014",
+      "type": "PHRASE",
+      "title": "craning over garden fences",
+      "description": "crane 作动词时表示“伸长脖子张望”；over garden fences 表示“越过花园篱笆”。整个短语描写的是她探头越过篱笆张望的动作。",
+      "focusIndices": [
+        59,
+        60,
+        61,
+        62
+      ]
+    },
+    {
+      "id": "n015",
+      "type": "PHRASE",
+      "title": "spying on the neighbors",
+      "description": "spy on sb/sth 表示“窥探、监视某人或某事”。spying on the neighbors 在这里作伴随状语，补充说明她伸长脖子张望的目的其实是窥探邻居。",
+      "focusIndices": [
+        63,
+        64,
+        65,
+        66
+      ]
+    },
+    {
+      "id": "n016",
+      "type": "GRAMMAR",
+      "title": "Sentence 3 Structure",
+      "description": "本句主干是 Mrs. Dursley was thin and blonde and had nearly twice the usual amount of neck。which came in very useful 为非限制性定语从句，说明长脖子的用途；as she spent so much of her time craning over garden fences 为原因状语从句；spying on the neighbors 为现在分词短语，作伴随状语。",
+      "blocks": [
+        {
+          "text": "Mrs. Dursley was thin and blonde and had nearly twice the usual amount of neck",
+          "label": "主干"
+        },
+        {
+          "text": "which came in very useful",
+          "label": "非限制性定语从句"
+        },
+        {
+          "text": "as she spent so much of her time craning over garden fences",
+          "label": "原因状语从句"
+        },
+        {
+          "text": "spying on the neighbors",
+          "label": "伴随状语"
+        }
+      ]
+    },
+    {
+      "id": "n017",
+      "type": "TRANSLATION",
+      "title": "Sentence 3 Meaning",
+      "description": "这句话的意思是：德思礼夫人身材瘦削、金发，脖子几乎是常人的两倍长；这对她来说十分有用，因为她经常趴在花园篱笆上窥探邻居。"
+    },
+    {
+      "id": "n018",
+      "type": "PHRASE",
+      "title": "The Dursleys",
+      "description": "Dursleys 是姓氏的复数形式，表示“德思礼一家”或“德思礼夫妇”。英语中常通过“姓氏 + s”来指代一家人或一对夫妇。",
+      "focusIndices": [
+        67,
+        68
+      ]
+    },
+    {
+      "id": "n019",
+      "type": "PHRASE",
+      "title": "no finer boy anywhere",
+      "description": "finer 是形容词 fine 的比较级。no finer boy anywhere 字面意思是“在任何地方都找不到更好的男孩”，实际上表达了德思礼夫妇对达力近乎盲目的偏爱。",
+      "focusIndices": [
+        81,
+        82,
+        83,
+        84
+      ]
+    },
+    {
+      "id": "n020",
+      "type": "GRAMMAR",
+      "title": "Sentence 4 Structure",
+      "description": "本句主干可概括为 The Dursleys had a small son and there was no finer boy anywhere。called Dudley 为后置定语，补充说明儿子的名字；in their opinion 为插入语，用来引出德思礼夫妇的主观看法。",
+      "blocks": [
+        {
+          "text": "The Dursleys had a small son and there was no finer boy anywhere",
+          "label": "主干"
+        },
+        {
+          "text": "called Dudley",
+          "label": "后置定语"
+        },
+        {
+          "text": "in their opinion",
+          "label": "插入语"
+        }
+      ]
+    },
+    {
+      "id": "n021",
+      "type": "TRANSLATION",
+      "title": "Sentence 4 Meaning",
+      "description": "这句话的意思是：德思礼夫妇有一个名叫达力的小儿子；在他们看来，世界上再也没有比达力更好的男孩了。"
+    },
+    {
+      "id": "n022",
+      "type": "SUMMARY",
+      "title": "Paragraph Summary",
+      "description": "本段主要介绍了德思礼夫妇及其儿子达力，集中刻画了德思礼先生粗壮滑稽的外貌、德思礼夫人爱窥探邻居的习惯，以及夫妻二人对儿子的偏爱。这些描写既塑造了人物性格，也为后续现实世界与魔法世界的碰撞埋下伏笔。"
+    }
+  ],
+  "audioTimeline": {
+    "audioSrc": "HPS01Chapter1_02.wav",
+    "durationSec": 659.450813,
+    "segmentCount": 70,
+    "hasWordTimestamps": true,
+    "source": "doubao_native_subtitles",
+    "sourceTimelineFile": "HPS01Chapter1_02.tts.timeline.json",
+    "sourceAudioFile": "HPS01Chapter1_02.mp3",
+    "correction": {
+      "status": "corrected_from_source",
+      "method": "realigned_to_refreshed_timeline_with_sync_preserved_and_mixed_reading_segments_split"
+    },
+    "segments": [
+      {
+        "id": "seg_001",
+        "sourceSegmentIndex": 0,
+        "startSec": 0.255,
+        "endSec": 2.625,
+        "subtitle": "今天我们继续看第一章的第二段。",
+        "sourceText": "今天我们继续看第一章的第二段。",
+        "type": "INTRO"
+      },
+      {
+        "id": "seg_002",
+        "sourceSegmentIndex": 1,
+        "startSec": 3.035,
+        "endSec": 6.635,
+        "subtitle": "先读一遍这段原文，再逐句精讲：",
+        "sourceText": "先读一遍这段原文，再逐句精讲：",
+        "type": "READING_CUE"
+      },
+      {
+        "id": "seg_003",
+        "sourceSegmentIndex": 2,
+        "startSec": 6.635,
+        "endSec": 12.785,
+        "subtitle": "Mr. Dursley was the director of a firm called Grunnings, which made drills.",
+        "sourceText": "Mr. Dursley was the director of a firm called Grunnings, which made drills.",
+        "type": "PARAGRAPH_READ",
+        "wordRange": [
+          0,
+          12
+        ],
+        "highlightMode": "progressive",
+        "progressUnit": "word",
+        "timingMode": "word_timestamps",
+        "wordTimings": [
+          {
+            "startSec": 6.635,
+            "endSec": 7.155,
+            "text": "Mr."
+          },
+          {
+            "startSec": 7.155,
+            "endSec": 7.975,
+            "text": "Dursley"
+          },
+          {
+            "startSec": 8.025,
+            "endSec": 8.295,
+            "text": "was"
+          },
+          {
+            "startSec": 8.295,
+            "endSec": 8.385,
+            "text": "the"
+          },
+          {
+            "startSec": 8.385,
+            "endSec": 9.075,
+            "text": "director"
+          },
+          {
+            "startSec": 9.105,
+            "endSec": 9.245,
+            "text": "of"
+          },
+          {
+            "startSec": 9.245,
+            "endSec": 9.295,
+            "text": "a"
+          },
+          {
+            "startSec": 9.295,
+            "endSec": 9.795,
+            "text": "firm"
+          },
+          {
+            "startSec": 9.795,
+            "endSec": 10.195,
+            "text": "called"
+          },
+          {
+            "startSec": 11.015,
+            "endSec": 11.045,
+            "text": "Grunnings,"
+          },
+          {
+            "startSec": 11.235,
+            "endSec": 11.485,
+            "text": "which"
+          },
+          {
+            "startSec": 11.485,
+            "endSec": 11.915,
+            "text": "made"
+          },
+          {
+            "startSec": 12.005,
+            "endSec": 12.785,
+            "text": "drills."
+          }
+        ],
+        "sentenceId": "s001"
+      },
+      {
+        "id": "seg_004",
+        "sourceSegmentIndex": 3,
+        "startSec": 13.195,
+        "endSec": 17.015,
+        "subtitle": "He was a big, beefy man with hardly any neck,",
+        "sourceText": "He was a big, beefy man with hardly any neck,",
+        "type": "PARAGRAPH_READ",
+        "wordRange": [
+          13,
+          22
+        ],
+        "highlightMode": "progressive",
+        "progressUnit": "word",
+        "timingMode": "word_timestamps",
+        "wordTimings": [
+          {
+            "startSec": 13.195,
+            "endSec": 13.425,
+            "text": "He"
+          },
+          {
+            "startSec": 13.425,
+            "endSec": 13.645,
+            "text": "was"
+          },
+          {
+            "startSec": 13.645,
+            "endSec": 13.705,
+            "text": "a"
+          },
+          {
+            "startSec": 13.705,
+            "endSec": 14.205,
+            "text": "big,"
+          },
+          {
+            "startSec": 14.355,
+            "endSec": 14.805,
+            "text": "beefy"
+          },
+          {
+            "startSec": 14.805,
+            "endSec": 15.275,
+            "text": "man"
+          },
+          {
+            "startSec": 15.305,
+            "endSec": 15.495,
+            "text": "with"
+          },
+          {
+            "startSec": 15.495,
+            "endSec": 16.125,
+            "text": "hardly"
+          },
+          {
+            "startSec": 16.155,
+            "endSec": 16.525,
+            "text": "any"
+          },
+          {
+            "startSec": 16.525,
+            "endSec": 17.015,
+            "text": "neck,"
+          }
+        ],
+        "sentenceId": "s002"
+      },
+      {
+        "id": "seg_005",
+        "sourceSegmentIndex": 4,
+        "startSec": 17.495,
+        "endSec": 35.845,
+        "subtitle": "although he did have a very large mustache. Mrs. Dursley was thin and blonde and had nearly twice the usual amount of neck, which came in very useful as she spent so much of her time craning over garden fences, spying on the neighbors.",
+        "sourceText": "although he did have a very large mustache. Mrs. Dursley was thin and blonde and had nearly twice the usual amount of neck, which came in very useful as she spent so much of her time craning over garden fences, spying on the neighbors.",
+        "type": "PARAGRAPH_READ",
+        "wordRange": [
+          23,
+          66
+        ],
+        "highlightMode": "progressive",
+        "progressUnit": "word",
+        "timingMode": "word_timestamps",
+        "wordTimings": [
+          {
+            "startSec": 17.495,
+            "endSec": 17.905,
+            "text": "although"
+          },
+          {
+            "startSec": 17.905,
+            "endSec": 18.135,
+            "text": "he"
+          },
+          {
+            "startSec": 18.135,
+            "endSec": 18.405,
+            "text": "did"
+          },
+          {
+            "startSec": 18.405,
+            "endSec": 18.665,
+            "text": "have"
+          },
+          {
+            "startSec": 18.665,
+            "endSec": 18.715,
+            "text": "a"
+          },
+          {
+            "startSec": 18.715,
+            "endSec": 19.195,
+            "text": "very"
+          },
+          {
+            "startSec": 19.195,
+            "endSec": 19.665,
+            "text": "large"
+          },
+          {
+            "startSec": 19.665,
+            "endSec": 20.515,
+            "text": "mustache."
+          },
+          {
+            "startSec": 20.985,
+            "endSec": 21.495,
+            "text": "Mrs."
+          },
+          {
+            "startSec": 21.495,
+            "endSec": 22.205,
+            "text": "Dursley"
+          },
+          {
+            "startSec": 22.235,
+            "endSec": 22.555,
+            "text": "was"
+          },
+          {
+            "startSec": 22.625,
+            "endSec": 23.055,
+            "text": "thin"
+          },
+          {
+            "startSec": 23.115,
+            "endSec": 23.365,
+            "text": "and"
+          },
+          {
+            "startSec": 23.365,
+            "endSec": 23.945,
+            "text": "blonde"
+          },
+          {
+            "startSec": 24.185,
+            "endSec": 24.385,
+            "text": "and"
+          },
+          {
+            "startSec": 24.385,
+            "endSec": 24.585,
+            "text": "had"
+          },
+          {
+            "startSec": 24.585,
+            "endSec": 25.065,
+            "text": "nearly"
+          },
+          {
+            "startSec": 25.065,
+            "endSec": 25.625,
+            "text": "twice"
+          },
+          {
+            "startSec": 25.625,
+            "endSec": 25.745,
+            "text": "the"
+          },
+          {
+            "startSec": 25.745,
+            "endSec": 26.255,
+            "text": "usual"
+          },
+          {
+            "startSec": 26.255,
+            "endSec": 26.615,
+            "text": "amount"
+          },
+          {
+            "startSec": 26.615,
+            "endSec": 26.725,
+            "text": "of"
+          },
+          {
+            "startSec": 26.725,
+            "endSec": 27.145,
+            "text": "neck,"
+          },
+          {
+            "startSec": 27.545,
+            "endSec": 27.805,
+            "text": "which"
+          },
+          {
+            "startSec": 27.805,
+            "endSec": 28.135,
+            "text": "came"
+          },
+          {
+            "startSec": 28.135,
+            "endSec": 28.355,
+            "text": "in"
+          },
+          {
+            "startSec": 28.355,
+            "endSec": 28.695,
+            "text": "very"
+          },
+          {
+            "startSec": 28.695,
+            "endSec": 29.435,
+            "text": "useful"
+          },
+          {
+            "startSec": 29.565,
+            "endSec": 29.735,
+            "text": "as"
+          },
+          {
+            "startSec": 29.735,
+            "endSec": 29.875,
+            "text": "she"
+          },
+          {
+            "startSec": 29.875,
+            "endSec": 30.265,
+            "text": "spent"
+          },
+          {
+            "startSec": 30.265,
+            "endSec": 30.615,
+            "text": "so"
+          },
+          {
+            "startSec": 30.615,
+            "endSec": 30.895,
+            "text": "much"
+          },
+          {
+            "startSec": 30.895,
+            "endSec": 30.985,
+            "text": "of"
+          },
+          {
+            "startSec": 30.985,
+            "endSec": 31.105,
+            "text": "her"
+          },
+          {
+            "startSec": 31.105,
+            "endSec": 31.565,
+            "text": "time"
+          },
+          {
+            "startSec": 31.605,
+            "endSec": 32.295,
+            "text": "craning"
+          },
+          {
+            "startSec": 32.295,
+            "endSec": 32.575,
+            "text": "over"
+          },
+          {
+            "startSec": 32.575,
+            "endSec": 33.105,
+            "text": "garden"
+          },
+          {
+            "startSec": 33.105,
+            "endSec": 33.885,
+            "text": "fences,"
+          },
+          {
+            "startSec": 34.075,
+            "endSec": 34.795,
+            "text": "spying"
+          },
+          {
+            "startSec": 34.825,
+            "endSec": 34.995,
+            "text": "on"
+          },
+          {
+            "startSec": 34.995,
+            "endSec": 35.095,
+            "text": "the"
+          },
+          {
+            "startSec": 35.095,
+            "endSec": 35.845,
+            "text": "neighbors."
+          }
+        ]
+      },
+      {
+        "id": "seg_006",
+        "sourceSegmentIndex": 5,
+        "startSec": 36.397,
+        "endSec": 43.847,
+        "subtitle": "The Dursleys had a small son called Dudley and in their opinion there was no finer boy anywhere.",
+        "sourceText": "The Dursleys had a small son called Dudley and in their opinion there was no finer boy anywhere.",
+        "type": "PARAGRAPH_READ",
+        "wordRange": [
+          67,
+          84
+        ],
+        "highlightMode": "progressive",
+        "progressUnit": "word",
+        "timingMode": "word_timestamps",
+        "wordTimings": [
+          {
+            "startSec": 36.397,
+            "endSec": 36.527,
+            "text": "The"
+          },
+          {
+            "startSec": 37.227,
+            "endSec": 37.257,
+            "text": "Dursleys"
+          },
+          {
+            "startSec": 37.257,
+            "endSec": 37.437,
+            "text": "had"
+          },
+          {
+            "startSec": 37.437,
+            "endSec": 37.497,
+            "text": "a"
+          },
+          {
+            "startSec": 37.497,
+            "endSec": 37.957,
+            "text": "small"
+          },
+          {
+            "startSec": 37.957,
+            "endSec": 38.407,
+            "text": "son"
+          },
+          {
+            "startSec": 38.467,
+            "endSec": 38.787,
+            "text": "called"
+          },
+          {
+            "startSec": 38.857,
+            "endSec": 39.507,
+            "text": "Dudley"
+          },
+          {
+            "startSec": 39.957,
+            "endSec": 40.167,
+            "text": "and"
+          },
+          {
+            "startSec": 40.167,
+            "endSec": 40.297,
+            "text": "in"
+          },
+          {
+            "startSec": 40.297,
+            "endSec": 40.557,
+            "text": "their"
+          },
+          {
+            "startSec": 40.557,
+            "endSec": 41.157,
+            "text": "opinion"
+          },
+          {
+            "startSec": 41.327,
+            "endSec": 41.507,
+            "text": "there"
+          },
+          {
+            "startSec": 41.507,
+            "endSec": 41.717,
+            "text": "was"
+          },
+          {
+            "startSec": 41.717,
+            "endSec": 42.067,
+            "text": "no"
+          },
+          {
+            "startSec": 42.067,
+            "endSec": 42.637,
+            "text": "finer"
+          },
+          {
+            "startSec": 42.637,
+            "endSec": 42.987,
+            "text": "boy"
+          },
+          {
+            "startSec": 43.107,
+            "endSec": 43.847,
+            "text": "anywhere."
+          }
+        ],
+        "sentenceId": "s004"
+      },
+      {
+        "id": "seg_007",
+        "sourceSegmentIndex": 6,
+        "startSec": 44.442,
+        "endSec": 45.832,
+        "subtitle": "先看第一句：",
+        "sourceText": "先看第一句：",
+        "type": "READING_CUE"
+      },
+      {
+        "id": "seg_007_read",
+        "sourceSegmentIndex": 6,
+        "startSec": 45.832,
+        "endSec": 52.202,
+        "subtitle": "Mr. Dursley was the director of a firm called Grunnings, which made drills.",
+        "sourceText": "Mr. Dursley was the director of a firm called Grunnings, which made drills.",
+        "type": "SENTENCE_READ",
+        "wordRange": [
+          0,
+          12
+        ],
+        "highlightMode": "progressive",
+        "progressUnit": "word",
+        "timingMode": "word_timestamps",
+        "wordTimings": [
+          {
+            "startSec": 45.832,
+            "endSec": 46.322,
+            "text": "Mr."
+          },
+          {
+            "startSec": 46.322,
+            "endSec": 47.142,
+            "text": "Dursley"
+          },
+          {
+            "startSec": 47.202,
+            "endSec": 47.462,
+            "text": "was"
+          },
+          {
+            "startSec": 47.462,
+            "endSec": 47.562,
+            "text": "the"
+          },
+          {
+            "startSec": 47.562,
+            "endSec": 48.272,
+            "text": "director"
+          },
+          {
+            "startSec": 48.302,
+            "endSec": 48.442,
+            "text": "of"
+          },
+          {
+            "startSec": 48.442,
+            "endSec": 48.502,
+            "text": "a"
+          },
+          {
+            "startSec": 48.502,
+            "endSec": 49.012,
+            "text": "firm"
+          },
+          {
+            "startSec": 49.012,
+            "endSec": 49.412,
+            "text": "called"
+          },
+          {
+            "startSec": 50.172,
+            "endSec": 50.202,
+            "text": "Grunnings,"
+          },
+          {
+            "startSec": 50.492,
+            "endSec": 50.862,
+            "text": "which"
+          },
+          {
+            "startSec": 50.862,
+            "endSec": 51.282,
+            "text": "made"
+          },
+          {
+            "startSec": 51.382,
+            "endSec": 52.202,
+            "text": "drills."
+          }
+        ],
+        "sentenceId": "s001"
+      },
+      {
+        "id": "seg_008",
+        "sourceSegmentIndex": 7,
+        "startSec": 52.692,
+        "endSec": 62.237,
+        "subtitle": "第一个词：director是名词，意思是“董事、经理、主任”，在这里特指公司的管理层职位。",
+        "sourceText": "第一个词：director是名词，意思是“董事、经理、主任”，在这里特指公司的管理层职位。",
+        "type": "PHRASE_EXPLAIN",
+        "noteId": "n001",
+        "sentenceId": "s001",
+        "highlightMode": "focus",
+        "focusIndices": [
+          4
+        ]
+      },
+      {
+        "id": "seg_009",
+        "sourceSegmentIndex": 8,
+        "startSec": 62.621,
+        "endSec": 70.731,
+        "subtitle": "下一个：firm，名词，意为“公司、商行”，侧重指小型公司或合伙企业，",
+        "sourceText": "下一个：firm，名词，意为“公司、商行”，侧重指小型公司或合伙企业，",
+        "type": "PHRASE_EXPLAIN",
+        "noteId": "n002",
+        "sentenceId": "s001",
+        "highlightMode": "focus",
+        "focusIndices": [
+          7
+        ]
+      },
+      {
+        "id": "seg_010",
+        "sourceSegmentIndex": 9,
+        "startSec": 71.111,
+        "endSec": 82.961,
+        "subtitle": "和我们平时说的company意思相近，但语气更口语化、更简洁，the director of a firm，就是“一家公司的董事”，这是一个固定搭配。",
+        "sourceText": "和我们平时说的company意思相近，但语气更口语化、更简洁，the director of a firm，就是“一家公司的董事”，这是一个固定搭配。",
+        "type": "PHRASE_EXPLAIN",
+        "noteId": "n002",
+        "sentenceId": "s001",
+        "highlightMode": "focus",
+        "focusIndices": [
+          7
+        ]
+      },
+      {
+        "id": "seg_011",
+        "sourceSegmentIndex": 10,
+        "startSec": 83.411,
+        "endSec": 99.341,
+        "subtitle": "再往下，called Grunnings，called是call的过去分词，在这里作后置定语，修饰前面的firm，相当于a firm which is called Grunnings，意思是“一家名叫格朗宁的公司”。",
+        "sourceText": "再往下，called Grunnings，called是call的过去分词，在这里作后置定语，修饰前面的firm，相当于a firm which is called Grunnings，意思是“一家名叫格朗宁的公司”。",
+        "type": "PHRASE_EXPLAIN",
+        "noteId": "n003",
+        "sentenceId": "s001",
+        "highlightMode": "focus",
+        "focusIndices": [
+          8,
+          9
+        ]
+      },
+      {
+        "id": "seg_012",
+        "sourceSegmentIndex": 11,
+        "startSec": 101.318,
+        "endSec": 106.113,
+        "subtitle": "“called + 名称”是英语中介绍人或事物名称的常用简洁表达。",
+        "sourceText": "“called + 名称”是英语中介绍人或事物名称的常用简洁表达。",
+        "type": "PHRASE_EXPLAIN",
+        "noteId": "n003",
+        "sentenceId": "s001",
+        "highlightMode": "focus",
+        "focusIndices": [
+          8,
+          9
+        ]
+      },
+      {
+        "id": "seg_013",
+        "sourceSegmentIndex": 12,
+        "startSec": 107.494,
+        "endSec": 118.459,
+        "subtitle": "drills是名词复数，结合上下文“公司”的设定，这里指“钻机、钻床”，主要是补充说明格朗宁公司的业务范围——生产钻机。",
+        "sourceText": "drills是名词复数，结合上下文“公司”的设定，这里指“钻机、钻床”，主要是补充说明格朗宁公司的业务范围——生产钻机。",
+        "type": "PHRASE_EXPLAIN",
+        "noteId": "n004",
+        "sentenceId": "s001",
+        "highlightMode": "focus",
+        "focusIndices": [
+          12
+        ]
+      },
+      {
+        "id": "seg_014",
+        "sourceSegmentIndex": 13,
+        "startSec": 119.164,
+        "endSec": 121.294,
+        "subtitle": "接下来看下这句话的语法结构。",
+        "sourceText": "接下来看下这句话的语法结构。",
+        "type": "GRAMMAR_EXPLAIN",
+        "noteId": "n005",
+        "sentenceId": "s001",
+        "highlightMode": "none"
+      },
+      {
+        "id": "seg_015",
+        "sourceSegmentIndex": 14,
+        "startSec": 121.736,
+        "endSec": 130.156,
+        "subtitle": "这句话的主干是Mr. Dursley was the director of a firm，意思是“德思礼先生是一家公司的董事”；",
+        "sourceText": "这句话的主干是Mr. Dursley was the director of a firm，意思是“德思礼先生是一家公司的董事”；",
+        "type": "GRAMMAR_EXPLAIN",
+        "noteId": "n005",
+        "sentenceId": "s001",
+        "highlightMode": "grammar",
+        "grammarBlocks": [
+          {
+            "indices": [
+              0,
+              1,
+              2,
+              3,
+              4,
+              5,
+              6,
+              7
+            ],
+            "label": "主干",
+            "color": "#E8D5B7"
+          },
+          {
+            "indices": [
+              8,
+              9
+            ],
+            "label": "后置定语",
+            "color": "#D4E8D4"
+          },
+          {
+            "indices": [
+              10,
+              11,
+              12
+            ],
+            "label": "非限制性定语从句",
+            "color": "#D5E5F2"
+          }
+        ]
+      },
+      {
+        "id": "seg_016",
+        "sourceSegmentIndex": 15,
+        "startSec": 131.306,
+        "endSec": 138.516,
+        "subtitle": "补充成分有两个，一个是called Grunnings，作为后置定语，说明公司的名称；",
+        "sourceText": "补充成分有两个，一个是called Grunnings，作为后置定语，说明公司的名称；",
+        "type": "GRAMMAR_EXPLAIN",
+        "noteId": "n005",
+        "sentenceId": "s001",
+        "highlightMode": "grammar",
+        "grammarBlocks": [
+          {
+            "indices": [
+              0,
+              1,
+              2,
+              3,
+              4,
+              5,
+              6,
+              7
+            ],
+            "label": "主干",
+            "color": "#E8D5B7"
+          },
+          {
+            "indices": [
+              8,
+              9
+            ],
+            "label": "后置定语",
+            "color": "#D4E8D4"
+          },
+          {
+            "indices": [
+              10,
+              11,
+              12
+            ],
+            "label": "非限制性定语从句",
+            "color": "#D5E5F2"
+          }
+        ]
+      },
+      {
+        "id": "seg_017",
+        "sourceSegmentIndex": 16,
+        "startSec": 139.591,
+        "endSec": 146.176,
+        "subtitle": "另一个是which made drills，作为非限制性定语从句，补充说明公司的业务。",
+        "sourceText": "另一个是which made drills，作为非限制性定语从句，补充说明公司的业务。",
+        "type": "GRAMMAR_EXPLAIN",
+        "noteId": "n005",
+        "sentenceId": "s001",
+        "highlightMode": "grammar",
+        "grammarBlocks": [
+          {
+            "indices": [
+              0,
+              1,
+              2,
+              3,
+              4,
+              5,
+              6,
+              7
+            ],
+            "label": "主干",
+            "color": "#E8D5B7"
+          },
+          {
+            "indices": [
+              8,
+              9
+            ],
+            "label": "后置定语",
+            "color": "#D4E8D4"
+          },
+          {
+            "indices": [
+              10,
+              11,
+              12
+            ],
+            "label": "非限制性定语从句",
+            "color": "#D5E5F2"
+          }
+        ]
+      },
+      {
+        "id": "seg_018",
+        "sourceSegmentIndex": 17,
+        "startSec": 146.666,
+        "endSec": 154.826,
+        "subtitle": "这句话的意思是说：德思礼先生是一家名叫格朗宁的公司的董事，这家公司是生产钻机的。",
+        "sourceText": "这句话的意思是说：德思礼先生是一家名叫格朗宁的公司的董事，这家公司是生产钻机的。",
+        "type": "MEANING_EXPLAIN",
+        "noteId": "n006",
+        "sentenceId": "s001",
+        "highlightMode": "none"
+      },
+      {
+        "id": "seg_019",
+        "sourceSegmentIndex": 18,
+        "startSec": 155.374,
+        "endSec": 157.184,
+        "subtitle": "接下来看第二句：",
+        "sourceText": "接下来看第二句：",
+        "type": "READING_CUE"
+      },
+      {
+        "id": "seg_019_read",
+        "sourceSegmentIndex": 18,
+        "startSec": 157.184,
+        "endSec": 164.694,
+        "subtitle": "He was a big, beefy man with hardly any neck, although he did have a very large mustache.",
+        "sourceText": "He was a big, beefy man with hardly any neck, although he did have a very large mustache.",
+        "type": "SENTENCE_READ",
+        "wordRange": [
+          13,
+          30
+        ],
+        "highlightMode": "progressive",
+        "progressUnit": "word",
+        "timingMode": "word_timestamps",
+        "wordTimings": [
+          {
+            "startSec": 157.184,
+            "endSec": 157.404,
+            "text": "He"
+          },
+          {
+            "startSec": 157.404,
+            "endSec": 157.614,
+            "text": "was"
+          },
+          {
+            "startSec": 157.614,
+            "endSec": 157.684,
+            "text": "a"
+          },
+          {
+            "startSec": 157.684,
+            "endSec": 158.214,
+            "text": "big,"
+          },
+          {
+            "startSec": 158.364,
+            "endSec": 158.804,
+            "text": "beefy"
+          },
+          {
+            "startSec": 158.804,
+            "endSec": 159.324,
+            "text": "man"
+          },
+          {
+            "startSec": 159.364,
+            "endSec": 159.604,
+            "text": "with"
+          },
+          {
+            "startSec": 159.604,
+            "endSec": 160.254,
+            "text": "hardly"
+          },
+          {
+            "startSec": 160.284,
+            "endSec": 160.674,
+            "text": "any"
+          },
+          {
+            "startSec": 160.674,
+            "endSec": 161.184,
+            "text": "neck,"
+          },
+          {
+            "startSec": 161.614,
+            "endSec": 162.014,
+            "text": "although"
+          },
+          {
+            "startSec": 162.014,
+            "endSec": 162.234,
+            "text": "he"
+          },
+          {
+            "startSec": 162.234,
+            "endSec": 162.534,
+            "text": "did"
+          },
+          {
+            "startSec": 162.534,
+            "endSec": 162.844,
+            "text": "have"
+          },
+          {
+            "startSec": 162.844,
+            "endSec": 162.914,
+            "text": "a"
+          },
+          {
+            "startSec": 162.914,
+            "endSec": 163.384,
+            "text": "very"
+          },
+          {
+            "startSec": 163.384,
+            "endSec": 163.824,
+            "text": "large"
+          },
+          {
+            "startSec": 163.824,
+            "endSec": 164.694,
+            "text": "mustache."
+          }
+        ],
+        "sentenceId": "s002"
+      },
+      {
+        "id": "seg_020",
+        "sourceSegmentIndex": 19,
+        "startSec": 164.934,
+        "endSec": 185.209,
+        "subtitle": "beefy：形容词，意为“魁梧的、粗壮的、肌肉发达的”，多用来形容男性身材，语气比较口语化，很贴合对德思礼先生外貌的直白描述，big和beefy并列，一起修饰后面的man，形容他高大粗壮的样子。",
+        "sourceText": "beefy：形容词，意为“魁梧的、粗壮的、肌肉发达的”，多用来形容男性身材，语气比较口语化，很贴合对德思礼先生外貌的直白描述，big和beefy并列，一起修饰后面的man，形容他高大粗壮的样子。",
+        "type": "PHRASE_EXPLAIN",
+        "noteId": "n007",
+        "sentenceId": "s002",
+        "highlightMode": "focus",
+        "focusIndices": [
+          17
+        ]
+      },
+      {
+        "id": "seg_021",
+        "sourceSegmentIndex": 20,
+        "startSec": 186.313,
+        "endSec": 204.198,
+        "subtitle": "接下来是with hardly any neck，with在这里是介词，“带着、具有”的意思，“with + 名词/名词短语”是英语中描述人或事物特征的常用表达，比如a girl with long hair（一个长头发的女孩）；",
+        "sourceText": "接下来是with hardly any neck，with在这里是介词，“带着、具有”的意思，“with + 名词/名词短语”是英语中描述人或事物特征的常用表达，比如a girl with long hair（一个长头发的女孩）；",
+        "type": "PHRASE_EXPLAIN",
+        "noteId": "n008",
+        "sentenceId": "s002",
+        "highlightMode": "focus",
+        "focusIndices": [
+          19,
+          20,
+          21,
+          22
+        ]
+      },
+      {
+        "id": "seg_022",
+        "sourceSegmentIndex": 21,
+        "startSec": 204.748,
+        "endSec": 216.528,
+        "subtitle": "hardly是副词，意为“几乎不、几乎没有”，表否定含义，和almost not意思一样，用来强调“数量极少或程度极低”；",
+        "sourceText": "hardly是副词，意为“几乎不、几乎没有”，表否定含义，和almost not意思一样，用来强调“数量极少或程度极低”；",
+        "type": "PHRASE_EXPLAIN",
+        "noteId": "n008",
+        "sentenceId": "s002",
+        "highlightMode": "focus",
+        "focusIndices": [
+          19,
+          20,
+          21,
+          22
+        ]
+      },
+      {
+        "id": "seg_023",
+        "sourceSegmentIndex": 22,
+        "startSec": 217.442,
+        "endSec": 231.122,
+        "subtitle": "hardly any neck就是“几乎没有脖子”，着重强调德思礼先生脖子极短的外貌特点，这也是一个很实用的搭配，hardly any + 名词，就表示“几乎没有…",
+        "sourceText": "hardly any neck就是“几乎没有脖子”，着重强调德思礼先生脖子极短的外貌特点，这也是一个很实用的搭配，hardly any + 名词，就表示“几乎没有…",
+        "type": "PHRASE_EXPLAIN",
+        "noteId": "n008",
+        "sentenceId": "s002",
+        "highlightMode": "focus",
+        "focusIndices": [
+          19,
+          20,
+          21,
+          22
+        ]
+      },
+      {
+        "id": "seg_024",
+        "sourceSegmentIndex": 23,
+        "startSec": 231.127,
+        "endSec": 231.172,
+        "subtitle": "…”。",
+        "sourceText": "…”。",
+        "type": "PHRASE_EXPLAIN",
+        "noteId": "n008",
+        "sentenceId": "s002",
+        "highlightMode": "focus",
+        "focusIndices": [
+          19,
+          20,
+          21,
+          22
+        ]
+      },
+      {
+        "id": "seg_025",
+        "sourceSegmentIndex": 24,
+        "startSec": 233.667,
+        "endSec": 247.052,
+        "subtitle": "mustache是名词，意为“胡子、髭”，特指嘴唇上方的胡子，和我们平时说的beard（下巴上的胡子）要区分开，a very large mustache就是“一把浓密的大胡子”。",
+        "sourceText": "mustache是名词，意为“胡子、髭”，特指嘴唇上方的胡子，和我们平时说的beard（下巴上的胡子）要区分开，a very large mustache就是“一把浓密的大胡子”。",
+        "type": "PHRASE_EXPLAIN",
+        "noteId": "n009",
+        "sentenceId": "s002",
+        "highlightMode": "focus",
+        "focusIndices": [
+          27,
+          28,
+          29,
+          30
+        ]
+      },
+      {
+        "id": "seg_026",
+        "sourceSegmentIndex": 25,
+        "startSec": 248.011,
+        "endSec": 258.291,
+        "subtitle": "接下来看下这句话的语法结构，主干是He was a big, beefy man，意思是“他是一个高大魁梧、身材粗壮的人”；",
+        "sourceText": "接下来看下这句话的语法结构，主干是He was a big, beefy man，意思是“他是一个高大魁梧、身材粗壮的人”；",
+        "type": "GRAMMAR_EXPLAIN",
+        "noteId": "n010",
+        "sentenceId": "s002",
+        "highlightMode": "grammar",
+        "grammarBlocks": [
+          {
+            "indices": [
+              13,
+              14,
+              15,
+              16,
+              17,
+              18
+            ],
+            "label": "主干",
+            "color": "#E8D5B7"
+          },
+          {
+            "indices": [
+              19,
+              20,
+              21,
+              22
+            ],
+            "label": "介词短语",
+            "color": "#D4E8D4"
+          },
+          {
+            "indices": [
+              23,
+              24,
+              25,
+              26,
+              27,
+              28,
+              29,
+              30
+            ],
+            "label": "让步状语从句",
+            "color": "#D5E5F2"
+          }
+        ]
+      },
+      {
+        "id": "seg_027",
+        "sourceSegmentIndex": 26,
+        "startSec": 258.871,
+        "endSec": 267.821,
+        "subtitle": "补充成分有两个，一个是with hardly any neck，作为介词短语作后置定语，描述他的外貌特征；",
+        "sourceText": "补充成分有两个，一个是with hardly any neck，作为介词短语作后置定语，描述他的外貌特征；",
+        "type": "GRAMMAR_EXPLAIN",
+        "noteId": "n010",
+        "sentenceId": "s002",
+        "highlightMode": "grammar",
+        "grammarBlocks": [
+          {
+            "indices": [
+              13,
+              14,
+              15,
+              16,
+              17,
+              18
+            ],
+            "label": "主干",
+            "color": "#E8D5B7"
+          },
+          {
+            "indices": [
+              19,
+              20,
+              21,
+              22
+            ],
+            "label": "介词短语",
+            "color": "#D4E8D4"
+          },
+          {
+            "indices": [
+              23,
+              24,
+              25,
+              26,
+              27,
+              28,
+              29,
+              30
+            ],
+            "label": "让步状语从句",
+            "color": "#D5E5F2"
+          }
+        ]
+      },
+      {
+        "id": "seg_028",
+        "sourceSegmentIndex": 27,
+        "startSec": 269.052,
+        "endSec": 278.157,
+        "subtitle": "另一个是although he did have a very large mustache，作为让步状语从句，表转折，补充说明他的另一个外貌特征。",
+        "sourceText": "另一个是although he did have a very large mustache，作为让步状语从句，表转折，补充说明他的另一个外貌特征。",
+        "type": "GRAMMAR_EXPLAIN",
+        "noteId": "n010",
+        "sentenceId": "s002",
+        "highlightMode": "grammar",
+        "grammarBlocks": [
+          {
+            "indices": [
+              13,
+              14,
+              15,
+              16,
+              17,
+              18
+            ],
+            "label": "主干",
+            "color": "#E8D5B7"
+          },
+          {
+            "indices": [
+              19,
+              20,
+              21,
+              22
+            ],
+            "label": "介词短语",
+            "color": "#D4E8D4"
+          },
+          {
+            "indices": [
+              23,
+              24,
+              25,
+              26,
+              27,
+              28,
+              29,
+              30
+            ],
+            "label": "让步状语从句",
+            "color": "#D5E5F2"
+          }
+        ]
+      },
+      {
+        "id": "seg_029",
+        "sourceSegmentIndex": 28,
+        "startSec": 278.647,
+        "endSec": 287.297,
+        "subtitle": "这句话的意思是说：他高大魁梧，身材粗壮，几乎没有脖子，不过倒是长着一把浓密的大胡子。",
+        "sourceText": "这句话的意思是说：他高大魁梧，身材粗壮，几乎没有脖子，不过倒是长着一把浓密的大胡子。",
+        "type": "MEANING_EXPLAIN",
+        "noteId": "n011",
+        "sentenceId": "s002",
+        "highlightMode": "none"
+      },
+      {
+        "id": "seg_030",
+        "sourceSegmentIndex": 29,
+        "startSec": 287.867,
+        "endSec": 289.657,
+        "subtitle": "接下来看第三句：",
+        "sourceText": "接下来看第三句：",
+        "type": "READING_CUE"
+      },
+      {
+        "id": "seg_030_read",
+        "sourceSegmentIndex": 29,
+        "startSec": 289.657,
+        "endSec": 304.537,
+        "subtitle": "Mrs. Dursley was thin and blonde and had nearly twice the usual amount of neck, which came in very useful as she spent so much of her time craning over garden fences, spying on the neighbors.",
+        "sourceText": "Mrs. Dursley was thin and blonde and had nearly twice the usual amount of neck, which came in very useful as she spent so much of her time craning over garden fences, spying on the neighbors.",
+        "type": "SENTENCE_READ",
+        "wordRange": [
+          31,
+          66
+        ],
+        "highlightMode": "progressive",
+        "progressUnit": "word",
+        "timingMode": "word_timestamps",
+        "wordTimings": [
+          {
+            "startSec": 289.657,
+            "endSec": 290.017,
+            "text": "Mrs."
+          },
+          {
+            "startSec": 290.047,
+            "endSec": 290.897,
+            "text": "Dursley"
+          },
+          {
+            "startSec": 290.957,
+            "endSec": 291.247,
+            "text": "was"
+          },
+          {
+            "startSec": 291.247,
+            "endSec": 291.737,
+            "text": "thin"
+          },
+          {
+            "startSec": 291.777,
+            "endSec": 292.017,
+            "text": "and"
+          },
+          {
+            "startSec": 292.017,
+            "endSec": 292.587,
+            "text": "blonde"
+          },
+          {
+            "startSec": 292.907,
+            "endSec": 293.117,
+            "text": "and"
+          },
+          {
+            "startSec": 293.117,
+            "endSec": 293.357,
+            "text": "had"
+          },
+          {
+            "startSec": 293.357,
+            "endSec": 293.837,
+            "text": "nearly"
+          },
+          {
+            "startSec": 293.837,
+            "endSec": 294.427,
+            "text": "twice"
+          },
+          {
+            "startSec": 294.427,
+            "endSec": 294.557,
+            "text": "the"
+          },
+          {
+            "startSec": 294.557,
+            "endSec": 295.037,
+            "text": "usual"
+          },
+          {
+            "startSec": 295.037,
+            "endSec": 295.397,
+            "text": "amount"
+          },
+          {
+            "startSec": 295.397,
+            "endSec": 295.527,
+            "text": "of"
+          },
+          {
+            "startSec": 295.527,
+            "endSec": 296.027,
+            "text": "neck,"
+          },
+          {
+            "startSec": 296.347,
+            "endSec": 296.577,
+            "text": "which"
+          },
+          {
+            "startSec": 296.577,
+            "endSec": 296.897,
+            "text": "came"
+          },
+          {
+            "startSec": 296.897,
+            "endSec": 297.127,
+            "text": "in"
+          },
+          {
+            "startSec": 297.127,
+            "endSec": 297.487,
+            "text": "very"
+          },
+          {
+            "startSec": 297.487,
+            "endSec": 298.177,
+            "text": "useful"
+          },
+          {
+            "startSec": 298.337,
+            "endSec": 298.497,
+            "text": "as"
+          },
+          {
+            "startSec": 298.497,
+            "endSec": 298.637,
+            "text": "she"
+          },
+          {
+            "startSec": 298.637,
+            "endSec": 299.037,
+            "text": "spent"
+          },
+          {
+            "startSec": 299.037,
+            "endSec": 299.377,
+            "text": "so"
+          },
+          {
+            "startSec": 299.377,
+            "endSec": 299.677,
+            "text": "much"
+          },
+          {
+            "startSec": 299.677,
+            "endSec": 299.757,
+            "text": "of"
+          },
+          {
+            "startSec": 299.757,
+            "endSec": 299.867,
+            "text": "her"
+          },
+          {
+            "startSec": 299.867,
+            "endSec": 300.297,
+            "text": "time"
+          },
+          {
+            "startSec": 300.417,
+            "endSec": 301.097,
+            "text": "craning"
+          },
+          {
+            "startSec": 301.097,
+            "endSec": 301.347,
+            "text": "over"
+          },
+          {
+            "startSec": 301.347,
+            "endSec": 301.827,
+            "text": "garden"
+          },
+          {
+            "startSec": 301.827,
+            "endSec": 302.627,
+            "text": "fences,"
+          },
+          {
+            "startSec": 302.707,
+            "endSec": 303.467,
+            "text": "spying"
+          },
+          {
+            "startSec": 303.497,
+            "endSec": 303.677,
+            "text": "on"
+          },
+          {
+            "startSec": 303.677,
+            "endSec": 303.777,
+            "text": "the"
+          },
+          {
+            "startSec": 303.777,
+            "endSec": 304.537,
+            "text": "neighbors."
+          }
+        ],
+        "sentenceId": "s003"
+      },
+      {
+        "id": "seg_031",
+        "sourceSegmentIndex": 30,
+        "startSec": 304.913,
+        "endSec": 310.123,
+        "subtitle": "这里the usual amount of neck就是“通常的脖子长度（数量）”，",
+        "sourceText": "这里the usual amount of neck就是“通常的脖子长度（数量）”，",
+        "type": "PHRASE_EXPLAIN",
+        "noteId": "n012",
+        "sentenceId": "s003",
+        "highlightMode": "focus",
+        "focusIndices": [
+          39,
+          40,
+          41,
+          42,
+          43,
+          44,
+          45
+        ]
+      },
+      {
+        "id": "seg_032",
+        "sourceSegmentIndex": 31,
+        "startSec": 310.793,
+        "endSec": 314.633,
+        "subtitle": "常用搭配是the amount of + 不可数名词，",
+        "sourceText": "常用搭配是the amount of + 不可数名词，",
+        "type": "PHRASE_EXPLAIN",
+        "noteId": "n012",
+        "sentenceId": "s003",
+        "highlightMode": "focus",
+        "focusIndices": [
+          39,
+          40,
+          41,
+          42,
+          43,
+          44,
+          45
+        ]
+      },
+      {
+        "id": "seg_033",
+        "sourceSegmentIndex": 32,
+        "startSec": 314.943,
+        "endSec": 318.423,
+        "subtitle": "所以nearly twice the usual amount of neck，",
+        "sourceText": "所以nearly twice the usual amount of neck，",
+        "type": "PHRASE_EXPLAIN",
+        "noteId": "n012",
+        "sentenceId": "s003",
+        "highlightMode": "focus",
+        "focusIndices": [
+          39,
+          40,
+          41,
+          42,
+          43,
+          44,
+          45
+        ]
+      },
+      {
+        "id": "seg_034",
+        "sourceSegmentIndex": 33,
+        "startSec": 318.648,
+        "endSec": 321.393,
+        "subtitle": "就是“脖子几乎是常人的两倍长”，",
+        "sourceText": "就是“脖子几乎是常人的两倍长”，",
+        "type": "PHRASE_EXPLAIN",
+        "noteId": "n012",
+        "sentenceId": "s003",
+        "highlightMode": "focus",
+        "focusIndices": [
+          39,
+          40,
+          41,
+          42,
+          43,
+          44,
+          45
+        ]
+      },
+      {
+        "id": "seg_035",
+        "sourceSegmentIndex": 34,
+        "startSec": 321.963,
+        "endSec": 323.543,
+        "subtitle": "这是一个很实用的结构，",
+        "sourceText": "这是一个很实用的结构，",
+        "type": "PHRASE_EXPLAIN",
+        "noteId": "n012",
+        "sentenceId": "s003",
+        "highlightMode": "focus",
+        "focusIndices": [
+          39,
+          40,
+          41,
+          42,
+          43,
+          44,
+          45
+        ]
+      },
+      {
+        "id": "seg_036",
+        "sourceSegmentIndex": 35,
+        "startSec": 325.108,
+        "endSec": 327.053,
+        "subtitle": "“倍数+the usual amount of + 名词”，",
+        "sourceText": "“倍数+the usual amount of + 名词”，",
+        "type": "PHRASE_EXPLAIN",
+        "noteId": "n012",
+        "sentenceId": "s003",
+        "highlightMode": "focus",
+        "focusIndices": [
+          39,
+          40,
+          41,
+          42,
+          43,
+          44,
+          45
+        ]
+      },
+      {
+        "id": "seg_037",
+        "sourceSegmentIndex": 36,
+        "startSec": 328.033,
+        "endSec": 333.863,
+        "subtitle": "用来描述数量/长度是常人的多少倍，比如twice the size of（是……",
+        "sourceText": "用来描述数量/长度是常人的多少倍，比如twice the size of（是……",
+        "type": "PHRASE_EXPLAIN",
+        "noteId": "n012",
+        "sentenceId": "s003",
+        "highlightMode": "focus",
+        "focusIndices": [
+          39,
+          40,
+          41,
+          42,
+          43,
+          44,
+          45
+        ]
+      },
+      {
+        "id": "seg_038",
+        "sourceSegmentIndex": 37,
+        "startSec": 334.598,
+        "endSec": 335.208,
+        "subtitle": "的两倍大）。",
+        "sourceText": "的两倍大）。",
+        "type": "PHRASE_EXPLAIN",
+        "noteId": "n012",
+        "sentenceId": "s003",
+        "highlightMode": "focus",
+        "focusIndices": [
+          39,
+          40,
+          41,
+          42,
+          43,
+          44,
+          45
+        ]
+      },
+      {
+        "id": "seg_039",
+        "sourceSegmentIndex": 38,
+        "startSec": 336.148,
+        "endSec": 355.798,
+        "subtitle": "再往下，come in useful是一个非常实用的固定短语，核心含义是“派上用场、有帮助、发挥作用”，日常交流和书面表达中都很常用，主要描述某件物品、某个技能或某个特点，在特定场景下起到了实际作用。",
+        "sourceText": "再往下，come in useful是一个非常实用的固定短语，核心含义是“派上用场、有帮助、发挥作用”，日常交流和书面表达中都很常用，主要描述某件物品、某个技能或某个特点，在特定场景下起到了实际作用。",
+        "type": "PHRASE_EXPLAIN",
+        "noteId": "n013",
+        "sentenceId": "s003",
+        "highlightMode": "focus",
+        "focusIndices": [
+          47,
+          48,
+          49,
+          50
+        ]
+      },
+      {
+        "id": "seg_040",
+        "sourceSegmentIndex": 39,
+        "startSec": 356.648,
+        "endSec": 363.818,
+        "subtitle": "原文中就是指代德思礼夫人“几乎两倍长的脖子”这个特点，在她窥探邻居时派上了用场。",
+        "sourceText": "原文中就是指代德思礼夫人“几乎两倍长的脖子”这个特点，在她窥探邻居时派上了用场。",
+        "type": "PHRASE_EXPLAIN",
+        "noteId": "n013",
+        "sentenceId": "s003",
+        "highlightMode": "focus",
+        "focusIndices": [
+          47,
+          48,
+          49,
+          50
+        ]
+      },
+      {
+        "id": "seg_041",
+        "sourceSegmentIndex": 40,
+        "startSec": 364.8,
+        "endSec": 374.14,
+        "subtitle": "类似的表达有come in handy（和come in useful用法、含义完全一致，更口语化）和be useful（更简洁，语气偏中性）。",
+        "sourceText": "类似的表达有come in handy（和come in useful用法、含义完全一致，更口语化）和be useful（更简洁，语气偏中性）。",
+        "type": "PHRASE_EXPLAIN",
+        "noteId": "n013",
+        "sentenceId": "s003",
+        "highlightMode": "focus",
+        "focusIndices": [
+          47,
+          48,
+          49,
+          50
+        ]
+      },
+      {
+        "id": "seg_042",
+        "sourceSegmentIndex": 41,
+        "startSec": 376.17,
+        "endSec": 383.86,
+        "subtitle": "举个例子：1. This small knife will come in useful when we go camping.（这把小刀在我们露营时会派上用场。）",
+        "sourceText": "举个例子：1. This small knife will come in useful when we go camping.（这把小刀在我们露营时会派上用场。）",
+        "type": "PHRASE_EXPLAIN",
+        "noteId": "n013",
+        "sentenceId": "s003",
+        "highlightMode": "focus",
+        "focusIndices": [
+          47,
+          48,
+          49,
+          50
+        ]
+      },
+      {
+        "id": "seg_043",
+        "sourceSegmentIndex": 42,
+        "startSec": 384.565,
+        "endSec": 394.57,
+        "subtitle": "2. Her ability to speak English well came in useful during the business trip.（她出色的英语能力在出差时发挥了作用。）",
+        "sourceText": "2. Her ability to speak English well came in useful during the business trip.（她出色的英语能力在出差时发挥了作用。）",
+        "type": "PHRASE_EXPLAIN",
+        "noteId": "n013",
+        "sentenceId": "s003",
+        "highlightMode": "focus",
+        "focusIndices": [
+          47,
+          48,
+          49,
+          50
+        ]
+      },
+      {
+        "id": "seg_044",
+        "sourceSegmentIndex": 43,
+        "startSec": 396.457,
+        "endSec": 410.837,
+        "subtitle": "craning是crane的现在分词形式，crane作为动词，意为“伸长脖子（看）、探头”，这里指德思礼夫人伸长脖子趴在篱笆上的动作，贴合后面“窥探邻居”的场景；",
+        "sourceText": "craning是crane的现在分词形式，crane作为动词，意为“伸长脖子（看）、探头”，这里指德思礼夫人伸长脖子趴在篱笆上的动作，贴合后面“窥探邻居”的场景；",
+        "type": "PHRASE_EXPLAIN",
+        "noteId": "n014",
+        "sentenceId": "s003",
+        "highlightMode": "focus",
+        "focusIndices": [
+          59,
+          60,
+          61,
+          62
+        ]
+      },
+      {
+        "id": "seg_045",
+        "sourceSegmentIndex": 44,
+        "startSec": 411.992,
+        "endSec": 415.792,
+        "subtitle": "over garden fences，over是“越过、趴在……",
+        "sourceText": "over garden fences，over是“越过、趴在……",
+        "type": "PHRASE_EXPLAIN",
+        "noteId": "n014",
+        "sentenceId": "s003",
+        "highlightMode": "focus",
+        "focusIndices": [
+          59,
+          60,
+          61,
+          62
+        ]
+      },
+      {
+        "id": "seg_046",
+        "sourceSegmentIndex": 45,
+        "startSec": 416.202,
+        "endSec": 424.522,
+        "subtitle": "上面”，garden fences是“花园的篱笆”，craning over garden fences就是“趴在花园的篱笆上”。",
+        "sourceText": "上面”，garden fences是“花园的篱笆”，craning over garden fences就是“趴在花园的篱笆上”。",
+        "type": "PHRASE_EXPLAIN",
+        "noteId": "n014",
+        "sentenceId": "s003",
+        "highlightMode": "focus",
+        "focusIndices": [
+          59,
+          60,
+          61,
+          62
+        ]
+      },
+      {
+        "id": "seg_047",
+        "sourceSegmentIndex": 46,
+        "startSec": 425.494,
+        "endSec": 442.434,
+        "subtitle": "最后是spying on the neighbors，spying是spy的现在分词形式，spy作为动词，意为“窥探、监视”，常用搭配是spy on sb/sth（窥探某人/某事）；",
+        "sourceText": "最后是spying on the neighbors，spying是spy的现在分词形式，spy作为动词，意为“窥探、监视”，常用搭配是spy on sb/sth（窥探某人/某事）；",
+        "type": "PHRASE_EXPLAIN",
+        "noteId": "n015",
+        "sentenceId": "s003",
+        "highlightMode": "focus",
+        "focusIndices": [
+          63,
+          64,
+          65,
+          66
+        ]
+      },
+      {
+        "id": "seg_048",
+        "sourceSegmentIndex": 47,
+        "startSec": 443.334,
+        "endSec": 446.334,
+        "subtitle": "spy on the neighbors就是“窥探邻居”。",
+        "sourceText": "spy on the neighbors就是“窥探邻居”。",
+        "type": "PHRASE_EXPLAIN",
+        "noteId": "n015",
+        "sentenceId": "s003",
+        "highlightMode": "focus",
+        "focusIndices": [
+          63,
+          64,
+          65,
+          66
+        ]
+      },
+      {
+        "id": "seg_049",
+        "sourceSegmentIndex": 48,
+        "startSec": 447.119,
+        "endSec": 468.499,
+        "subtitle": "这里spying on the neighbors是现在分词短语作伴随状语，补充说明“craning over garden fences”的目的和状态，就是“趴在篱笆上的同时，在窥探邻居”，而且现在分词作伴随状语时，要和主句主语一致，用逗号与主句隔开。",
+        "sourceText": "这里spying on the neighbors是现在分词短语作伴随状语，补充说明“craning over garden fences”的目的和状态，就是“趴在篱笆上的同时，在窥探邻居”，而且现在分词作伴随状语时，要和主句主语一致，用逗号与主句隔开。",
+        "type": "PHRASE_EXPLAIN",
+        "noteId": "n015",
+        "sentenceId": "s003",
+        "highlightMode": "focus",
+        "focusIndices": [
+          63,
+          64,
+          65,
+          66
+        ]
+      },
+      {
+        "id": "seg_050",
+        "sourceSegmentIndex": 49,
+        "startSec": 469.074,
+        "endSec": 486.344,
+        "subtitle": "接下来看下这句话的语法结构，主干是Mrs. Dursley was thin and blonde and had nearly twice the usual amount of neck，意思是“德思礼夫人身材瘦削，头发金黄，脖子几乎是常人的两倍长”；",
+        "sourceText": "接下来看下这句话的语法结构，主干是Mrs. Dursley was thin and blonde and had nearly twice the usual amount of neck，意思是“德思礼夫人身材瘦削，头发金黄，脖子几乎是常人的两倍长”；",
+        "type": "GRAMMAR_EXPLAIN",
+        "noteId": "n016",
+        "sentenceId": "s003",
+        "highlightMode": "grammar",
+        "grammarBlocks": [
+          {
+            "indices": [
+              31,
+              32,
+              33,
+              34,
+              35,
+              36,
+              37,
+              38,
+              39,
+              40,
+              41,
+              42,
+              43,
+              44,
+              45
+            ],
+            "label": "主干",
+            "color": "#E8D5B7"
+          },
+          {
+            "indices": [
+              46,
+              47,
+              48,
+              49,
+              50
+            ],
+            "label": "非限制性定语从句",
+            "color": "#D4E8D4"
+          },
+          {
+            "indices": [
+              51,
+              52,
+              53,
+              54,
+              55,
+              56,
+              57,
+              58,
+              59,
+              60,
+              61,
+              62
+            ],
+            "label": "原因状语从句",
+            "color": "#D5E5F2"
+          },
+          {
+            "indices": [
+              63,
+              64,
+              65,
+              66
+            ],
+            "label": "伴随状语",
+            "color": "#F2E5D5"
+          }
+        ]
+      },
+      {
+        "id": "seg_051",
+        "sourceSegmentIndex": 50,
+        "startSec": 487.145,
+        "endSec": 496.155,
+        "subtitle": "补充成分有三个，一是which came in very useful，作为非限制性定语从句，说明长脖子的用处；",
+        "sourceText": "补充成分有三个，一是which came in very useful，作为非限制性定语从句，说明长脖子的用处；",
+        "type": "GRAMMAR_EXPLAIN",
+        "noteId": "n016",
+        "sentenceId": "s003",
+        "highlightMode": "grammar",
+        "grammarBlocks": [
+          {
+            "indices": [
+              31,
+              32,
+              33,
+              34,
+              35,
+              36,
+              37,
+              38,
+              39,
+              40,
+              41,
+              42,
+              43,
+              44,
+              45
+            ],
+            "label": "主干",
+            "color": "#E8D5B7"
+          },
+          {
+            "indices": [
+              46,
+              47,
+              48,
+              49,
+              50
+            ],
+            "label": "非限制性定语从句",
+            "color": "#D4E8D4"
+          },
+          {
+            "indices": [
+              51,
+              52,
+              53,
+              54,
+              55,
+              56,
+              57,
+              58,
+              59,
+              60,
+              61,
+              62
+            ],
+            "label": "原因状语从句",
+            "color": "#D5E5F2"
+          },
+          {
+            "indices": [
+              63,
+              64,
+              65,
+              66
+            ],
+            "label": "伴随状语",
+            "color": "#F2E5D5"
+          }
+        ]
+      },
+      {
+        "id": "seg_052",
+        "sourceSegmentIndex": 51,
+        "startSec": 496.645,
+        "endSec": 506.775,
+        "subtitle": "二是as she spent so much of her time craning over garden fences，作为原因状语从句，解释长脖子有帮助的原因；",
+        "sourceText": "二是as she spent so much of her time craning over garden fences，作为原因状语从句，解释长脖子有帮助的原因；",
+        "type": "GRAMMAR_EXPLAIN",
+        "noteId": "n016",
+        "sentenceId": "s003",
+        "highlightMode": "grammar",
+        "grammarBlocks": [
+          {
+            "indices": [
+              31,
+              32,
+              33,
+              34,
+              35,
+              36,
+              37,
+              38,
+              39,
+              40,
+              41,
+              42,
+              43,
+              44,
+              45
+            ],
+            "label": "主干",
+            "color": "#E8D5B7"
+          },
+          {
+            "indices": [
+              46,
+              47,
+              48,
+              49,
+              50
+            ],
+            "label": "非限制性定语从句",
+            "color": "#D4E8D4"
+          },
+          {
+            "indices": [
+              51,
+              52,
+              53,
+              54,
+              55,
+              56,
+              57,
+              58,
+              59,
+              60,
+              61,
+              62
+            ],
+            "label": "原因状语从句",
+            "color": "#D5E5F2"
+          },
+          {
+            "indices": [
+              63,
+              64,
+              65,
+              66
+            ],
+            "label": "伴随状语",
+            "color": "#F2E5D5"
+          }
+        ]
+      },
+      {
+        "id": "seg_053",
+        "sourceSegmentIndex": 52,
+        "startSec": 508.068,
+        "endSec": 513.733,
+        "subtitle": "三是spying on the neighbors，作为现在分词伴随状语，补充动作状态。",
+        "sourceText": "三是spying on the neighbors，作为现在分词伴随状语，补充动作状态。",
+        "type": "GRAMMAR_EXPLAIN",
+        "noteId": "n016",
+        "sentenceId": "s003",
+        "highlightMode": "grammar",
+        "grammarBlocks": [
+          {
+            "indices": [
+              31,
+              32,
+              33,
+              34,
+              35,
+              36,
+              37,
+              38,
+              39,
+              40,
+              41,
+              42,
+              43,
+              44,
+              45
+            ],
+            "label": "主干",
+            "color": "#E8D5B7"
+          },
+          {
+            "indices": [
+              46,
+              47,
+              48,
+              49,
+              50
+            ],
+            "label": "非限制性定语从句",
+            "color": "#D4E8D4"
+          },
+          {
+            "indices": [
+              51,
+              52,
+              53,
+              54,
+              55,
+              56,
+              57,
+              58,
+              59,
+              60,
+              61,
+              62
+            ],
+            "label": "原因状语从句",
+            "color": "#D5E5F2"
+          },
+          {
+            "indices": [
+              63,
+              64,
+              65,
+              66
+            ],
+            "label": "伴随状语",
+            "color": "#F2E5D5"
+          }
+        ]
+      },
+      {
+        "id": "seg_054",
+        "sourceSegmentIndex": 53,
+        "startSec": 514.203,
+        "endSec": 529.683,
+        "subtitle": "这句话的意思是说：德思礼夫人身材瘦削，头发金黄，脖子几乎是常人的两倍长——这对她来说非常有用，因为她大部分时间都在趴在花园的篱笆上，窥探邻居的一举一动。",
+        "sourceText": "这句话的意思是说：德思礼夫人身材瘦削，头发金黄，脖子几乎是常人的两倍长——这对她来说非常有用，因为她大部分时间都在趴在花园的篱笆上，窥探邻居的一举一动。",
+        "type": "MEANING_EXPLAIN",
+        "noteId": "n017",
+        "sentenceId": "s003",
+        "highlightMode": "none"
+      },
+      {
+        "id": "seg_055",
+        "sourceSegmentIndex": 54,
+        "startSec": 530.933,
+        "endSec": 532.008,
+        "subtitle": "接下来看第四句：",
+        "sourceText": "接下来看第四句：",
+        "type": "READING_CUE"
+      },
+      {
+        "id": "seg_055_read",
+        "sourceSegmentIndex": 54,
+        "startSec": 532.008,
+        "endSec": 539.448,
+        "subtitle": "The Dursleys had a small son called Dudley and in their opinion there was no finer boy anywhere.",
+        "sourceText": "The Dursleys had a small son called Dudley and in their opinion there was no finer boy anywhere.",
+        "type": "SENTENCE_READ",
+        "wordRange": [
+          67,
+          84
+        ],
+        "highlightMode": "progressive",
+        "progressUnit": "word",
+        "timingMode": "word_timestamps",
+        "wordTimings": [
+          {
+            "startSec": 532.008,
+            "endSec": 532.148,
+            "text": "The"
+          },
+          {
+            "startSec": 532.848,
+            "endSec": 532.878,
+            "text": "Dursleys"
+          },
+          {
+            "startSec": 532.908,
+            "endSec": 533.138,
+            "text": "had"
+          },
+          {
+            "startSec": 533.138,
+            "endSec": 533.198,
+            "text": "a"
+          },
+          {
+            "startSec": 533.198,
+            "endSec": 533.658,
+            "text": "small"
+          },
+          {
+            "startSec": 533.658,
+            "endSec": 534.098,
+            "text": "son"
+          },
+          {
+            "startSec": 534.148,
+            "endSec": 534.488,
+            "text": "called"
+          },
+          {
+            "startSec": 534.608,
+            "endSec": 535.278,
+            "text": "Dudley"
+          },
+          {
+            "startSec": 535.628,
+            "endSec": 535.798,
+            "text": "and"
+          },
+          {
+            "startSec": 535.798,
+            "endSec": 535.928,
+            "text": "in"
+          },
+          {
+            "startSec": 535.928,
+            "endSec": 536.178,
+            "text": "their"
+          },
+          {
+            "startSec": 536.178,
+            "endSec": 536.768,
+            "text": "opinion"
+          },
+          {
+            "startSec": 536.938,
+            "endSec": 537.118,
+            "text": "there"
+          },
+          {
+            "startSec": 537.118,
+            "endSec": 537.338,
+            "text": "was"
+          },
+          {
+            "startSec": 537.338,
+            "endSec": 537.718,
+            "text": "no"
+          },
+          {
+            "startSec": 537.718,
+            "endSec": 538.268,
+            "text": "finer"
+          },
+          {
+            "startSec": 538.268,
+            "endSec": 538.658,
+            "text": "boy"
+          },
+          {
+            "startSec": 538.738,
+            "endSec": 539.448,
+            "text": "anywhere."
+          }
+        ],
+        "sentenceId": "s004"
+      },
+      {
+        "id": "seg_056",
+        "sourceSegmentIndex": 55,
+        "startSec": 539.904,
+        "endSec": 544.259,
+        "subtitle": "Dursleys是姓氏的复数形式，指“德思礼夫妇”。",
+        "sourceText": "Dursleys是姓氏的复数形式，指“德思礼夫妇”。",
+        "type": "PHRASE_EXPLAIN",
+        "noteId": "n018",
+        "highlightMode": "focus",
+        "sentenceId": "s004",
+        "focusIndices": [
+          67,
+          68
+        ]
+      },
+      {
+        "id": "seg_057",
+        "sourceSegmentIndex": 56,
+        "startSec": 544.959,
+        "endSec": 556.479,
+        "subtitle": "姓氏后加 s，核心是表示“某一家人”或“夫妇二人”，比如 Smiths 就指“史密斯一家 / 史密斯夫妇”。",
+        "sourceText": "姓氏后加 s，核心是表示“某一家人”或“夫妇二人”，比如 Smiths 就指“史密斯一家 / 史密斯夫妇”。",
+        "type": "PHRASE_EXPLAIN",
+        "noteId": "n018",
+        "highlightMode": "focus",
+        "sentenceId": "s004",
+        "focusIndices": [
+          67,
+          68
+        ]
+      },
+      {
+        "id": "seg_058",
+        "sourceSegmentIndex": 57,
+        "startSec": 556.484,
+        "endSec": 565.469,
+        "subtitle": "no finer boy，finer是形容词good的比较级，意为“更好的、更优秀的”，no finer就是“没有更好的”；",
+        "sourceText": "no finer boy，finer是形容词good的比较级，意为“更好的、更优秀的”，no finer就是“没有更好的”；",
+        "type": "PHRASE_EXPLAIN",
+        "noteId": "n019",
+        "highlightMode": "focus",
+        "sentenceId": "s004",
+        "focusIndices": [
+          81,
+          82,
+          83,
+          84
+        ]
+      },
+      {
+        "id": "seg_059",
+        "sourceSegmentIndex": 58,
+        "startSec": 566.254,
+        "endSec": 584.534,
+        "subtitle": "anywhere是副词，“任何地方、到处”，no finer boy anywhere就是“世上再也没有比他更好的孩子了”，这是比较级的特殊用法，“no + 比较级 + 名词 + anywhere”，表示“世上没有比……",
+        "sourceText": "anywhere是副词，“任何地方、到处”，no finer boy anywhere就是“世上再也没有比他更好的孩子了”，这是比较级的特殊用法，“no + 比较级 + 名词 + anywhere”，表示“世上没有比……",
+        "type": "PHRASE_EXPLAIN",
+        "noteId": "n019",
+        "highlightMode": "focus",
+        "sentenceId": "s004",
+        "focusIndices": [
+          81,
+          82,
+          83,
+          84
+        ]
+      },
+      {
+        "id": "seg_060",
+        "sourceSegmentIndex": 59,
+        "startSec": 584.534,
+        "endSec": 590.789,
+        "subtitle": "“更……的”，比直接用最高级语气更强烈，更能体现德思礼夫妇对儿子的偏爱。",
+        "sourceText": "“更……的”，比直接用最高级语气更强烈，更能体现德思礼夫妇对儿子的偏爱。",
+        "type": "PHRASE_EXPLAIN",
+        "noteId": "n019",
+        "highlightMode": "focus",
+        "sentenceId": "s004",
+        "focusIndices": [
+          81,
+          82,
+          83,
+          84
+        ]
+      },
+      {
+        "id": "seg_061",
+        "sourceSegmentIndex": 60,
+        "startSec": 591.77,
+        "endSec": 605.97,
+        "subtitle": "接下来看下这句话的语法结构，主干是The Dursleys had a small son and there was no finer boy anywhere，意思是“德思礼夫妇有一个小儿子，世上没有比他更好的孩子”；",
+        "sourceText": "接下来看下这句话的语法结构，主干是The Dursleys had a small son and there was no finer boy anywhere，意思是“德思礼夫妇有一个小儿子，世上没有比他更好的孩子”；",
+        "type": "GRAMMAR_EXPLAIN",
+        "noteId": "n020",
+        "highlightMode": "grammar",
+        "sentenceId": "s004",
+        "grammarBlocks": [
+          {
+            "indices": [
+              67,
+              68,
+              69,
+              70,
+              71,
+              72,
+              75,
+              79,
+              80,
+              81,
+              82,
+              83,
+              84
+            ],
+            "label": "主干",
+            "color": "#E8D5B7"
+          },
+          {
+            "indices": [
+              73,
+              74
+            ],
+            "label": "后置定语",
+            "color": "#D4E8D4"
+          },
+          {
+            "indices": [
+              76,
+              77,
+              78
+            ],
+            "label": "插入语",
+            "color": "#D5E5F2"
+          }
+        ]
+      },
+      {
+        "id": "seg_062",
+        "sourceSegmentIndex": 61,
+        "startSec": 607.062,
+        "endSec": 613.632,
+        "subtitle": "补充成分有两个，一是called Dudley，作为后置定语，说明儿子的名字；",
+        "sourceText": "补充成分有两个，一是called Dudley，作为后置定语，说明儿子的名字；",
+        "type": "GRAMMAR_EXPLAIN",
+        "noteId": "n020",
+        "highlightMode": "grammar",
+        "sentenceId": "s004",
+        "grammarBlocks": [
+          {
+            "indices": [
+              67,
+              68,
+              69,
+              70,
+              71,
+              72,
+              75,
+              79,
+              80,
+              81,
+              82,
+              83,
+              84
+            ],
+            "label": "主干",
+            "color": "#E8D5B7"
+          },
+          {
+            "indices": [
+              73,
+              74
+            ],
+            "label": "后置定语",
+            "color": "#D4E8D4"
+          },
+          {
+            "indices": [
+              76,
+              77,
+              78
+            ],
+            "label": "插入语",
+            "color": "#D5E5F2"
+          }
+        ]
+      },
+      {
+        "id": "seg_063",
+        "sourceSegmentIndex": 62,
+        "startSec": 614.837,
+        "endSec": 621.112,
+        "subtitle": "二是in their opinion，作为插入语，引出德思礼夫妇的观点，修饰后面的分句。",
+        "sourceText": "二是in their opinion，作为插入语，引出德思礼夫妇的观点，修饰后面的分句。",
+        "type": "GRAMMAR_EXPLAIN",
+        "noteId": "n020",
+        "highlightMode": "grammar",
+        "sentenceId": "s004",
+        "grammarBlocks": [
+          {
+            "indices": [
+              67,
+              68,
+              69,
+              70,
+              71,
+              72,
+              75,
+              79,
+              80,
+              81,
+              82,
+              83,
+              84
+            ],
+            "label": "主干",
+            "color": "#E8D5B7"
+          },
+          {
+            "indices": [
+              73,
+              74
+            ],
+            "label": "后置定语",
+            "color": "#D4E8D4"
+          },
+          {
+            "indices": [
+              76,
+              77,
+              78
+            ],
+            "label": "插入语",
+            "color": "#D5E5F2"
+          }
+        ]
+      },
+      {
+        "id": "seg_064",
+        "sourceSegmentIndex": 63,
+        "startSec": 622.062,
+        "endSec": 631.272,
+        "subtitle": "这句话的意思是说：德思礼夫妇有一个小儿子，名叫达力，在他们看来，世上再也没有比达力更好的孩子了。",
+        "sourceText": "这句话的意思是说：德思礼夫妇有一个小儿子，名叫达力，在他们看来，世上再也没有比达力更好的孩子了。",
+        "type": "MEANING_EXPLAIN",
+        "noteId": "n021",
+        "highlightMode": "none",
+        "sentenceId": "s004"
+      },
+      {
+        "id": "seg_065",
+        "sourceSegmentIndex": 64,
+        "startSec": 631.716,
+        "endSec": 649.456,
+        "subtitle": "这段话主要介绍了德思礼夫妇及其儿子达力，描述了德思礼先生高大粗壮、几乎无颈却有浓密大胡子的外貌，德思礼夫人瘦削金发、颈长且爱窥探邻居的特点，以及夫妇二人对达力的极度溺爱。",
+        "sourceText": "这段话主要介绍了德思礼夫妇及其儿子达力，描述了德思礼先生高大粗壮、几乎无颈却有浓密大胡子的外貌，德思礼夫人瘦削金发、颈长且爱窥探邻居的特点，以及夫妇二人对达力的极度溺爱。",
+        "type": "SUMMARY",
+        "noteId": "n022",
+        "highlightMode": "none"
+      },
+      {
+        "id": "seg_066",
+        "sourceSegmentIndex": 65,
+        "startSec": 650.036,
+        "endSec": 658.706,
+        "subtitle": "通过他们的性格和家庭情况，为后续哈利·波特的到来、魔法世界与现实世界的碰撞埋下了更深的伏笔",
+        "sourceText": "通过他们的性格和家庭情况，为后续哈利·波特的到来、魔法世界与现实世界的碰撞埋下了更深的伏笔",
+        "type": "SUMMARY",
+        "noteId": "n022",
+        "highlightMode": "none"
+      }
+    ]
+  }
+}

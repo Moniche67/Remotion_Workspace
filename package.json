@@ -28,6 +28,8 @@
     "dev:log": "powershell -ExecutionPolicy Bypass -File scripts/dev-with-log.ps1",
     "dev:status": "powershell -ExecutionPolicy Bypass -File scripts/dev-status.ps1",
     "dev:stop": "powershell -ExecutionPolicy Bypass -File scripts/dev-stop.ps1",
+    "convert:schema-draft": "node scripts/convert-timeline-to-schema-draft.js",
+    "validate:schema-draft": "node scripts/validate-schema-draft.js",
     "build": "remotion bundle",
     "upgrade": "remotion upgrade",
     "lint": "eslint src && tsc"
